@@ -1,6 +1,6 @@
 # Solid Waste Datasets · 固體廢棄物資料集
 
-![Catalog](https://img.shields.io/badge/catalog-76%20entries-blue)
+![Catalog](https://img.shields.io/badge/catalog-100%20entries-blue)
 
 **Language**: [English](README.md) | [简体中文](README.zh-CN.md) | **繁體中文** | [日本語](README.ja.md)
 
@@ -8,21 +8,21 @@
 
 面向固體廢棄物科研、工程應用與人工智慧的公開資料資源索引，涵蓋環衛清運、智慧分選、處理處置、資源化利用及環境評估全流程。
 
-**更新日期: 2026-12-30 · 76 項資料資源 · 12 個技術類別 · 25 個業務情境.**
+**更新日期: 2026-12-30 · 100 項資料資源 · 12 個技術類別 · 29 個業務情境.**
 
 ## 分類目錄
 
 - [依任務快速選資料](#quick-start)
-- [固廢產生量、組成與清冊](#stats) (6)
-- [環衛清運、運輸與調度](#collection) (3)
-- [固廢識別與智慧分選](#sorting) (10)
-- [垃圾焚化與能源化](#wte) (7)
-- [有機固廢、厭氧消化與堆肥](#organic) (8)
-- [掩埋、滲濾液與掩埋場資源化](#landfill) (9)
+- [固廢產生量、組成與清冊](#stats) (8)
+- [環衛清運、運輸與調度](#collection) (4)
+- [固廢識別與智慧分選](#sorting) (13)
+- [垃圾焚化與能源化](#wte) (10)
+- [有機固廢、厭氧消化與堆肥](#organic) (10)
+- [掩埋、滲濾液與掩埋場資源化](#landfill) (13)
 - [資源回收與再生利用製程](#recycling) (8)
-- [灰渣、爐渣與工業固廢](#residue) (5)
-- [營建與拆除廢棄物](#construction) (5)
-- [有害廢棄物、醫療廢棄物與電子廢棄物](#hazard) (4)
+- [灰渣、爐渣與工業固廢](#residue) (12)
+- [營建與拆除廢棄物](#construction) (6)
+- [有害廢棄物、醫療廢棄物與電子廢棄物](#hazard) (5)
 - [環境監測與垃圾堆置識別](#environment) (4)
 - [生命週期評估、物質流與碳排放](#lca) (7)
 - [相關資源](#related)
@@ -45,57 +45,63 @@
 
 | 業務情境 | 推薦資料集 |
 | --- | --- |
-| 垃圾產生量預測與規劃 | [紐約環衛每月清運量](https://data.cityofnewyork.us/d/ebb7-mvp5) · [全球固體廢棄物資料庫](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) · [OECD 都市垃圾產生及處理](https://www.oecd.org/en/data/indicators/municipal-waste.html) · [中國337城市工業固廢清冊](https://doi.org/10.6084/m9.figshare.28504682) |
-| 垃圾組成與熱物性分析 | [紐約2023垃圾組成調查](https://data.cityofnewyork.us/dataset/DSNY-Waste-Characterization-2023-Main-Sort-Results/bpea-2i5q) · [垃圾熱物性及組成文獻資料庫](https://zenodo.org/records/18928774) · [全球固體廢棄物資料庫](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) |
-| 垃圾桶滿溢預測與清運需求 | [葡萄牙垃圾桶滿溢感測資料](https://zenodo.org/records/14988663) · [蒙特維多清運路線基準](https://data.mendeley.com/datasets/d2pw5j592y/1) |
-| 環衛車輛調度與清運事件識別 | [環衛車輛多感測器清運事件](https://github.com/AI4WASTE/Dataset) · [蒙特維多清運路線基準](https://data.mendeley.com/datasets/d2pw5j592y/1) |
-| 工業輸送帶目標偵測與分割 | [工業垃圾分選視覺基準](https://zenodo.org/records/6412647) · [工業回收分選廠影像資料](https://github.com/AIRI-Institute/WaRP) · [密集工業分選偵測資料](https://github.com/sarainacio/SortWaste) · [真實分選廠RGB與高光譜資料](https://zenodo.org/records/10880544) · [混合可回收物輸送帶影像](https://zenodo.org/records/10972941) |
-| 垃圾分類與光譜材質識別 | [真實分選廠RGB與高光譜資料](https://zenodo.org/records/10880544) · [真實掩埋場垃圾影像分類](https://doi.org/10.24432/C5SS4G) · [經典六類垃圾影像分類](https://github.com/garythung/trashnet) · [大型垃圾多光譜分類](https://zenodo.org/records/14616139) · [塑膠與基底混合光譜庫](https://zenodo.org/records/14419753) · [原生聚合物板材高光譜](https://zenodo.org/records/18641968) |
+| 垃圾產生量預測與規劃 | [紐約環衛每月清運量](https://data.cityofnewyork.us/d/ebb7-mvp5) · [OECD 都市垃圾產生及處理](https://www.oecd.org/en/data/indicators/municipal-waste.html) · [英格蘭廢棄物設施年度申報資料](https://www.gov.uk/guidance/how-to-access-waste-management-data-for-england) · [全球固體廢棄物資料庫](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) · [中國337城市工業固廢清冊](https://doi.org/10.6084/m9.figshare.28504682) · [中國城市COVID-19醫療廢棄物資料](https://github.com/logiczhl/COVID-19-Medical-Waste-Dataset) |
+| 垃圾組成與熱物性分析 | [美國掩埋廢棄物組成資料（v1）](https://catalog.data.gov/dataset/landfilled-waste-composition-dataset-version-1) · [紐約2023垃圾組成調查](https://data.cityofnewyork.us/dataset/DSNY-Waste-Characterization-2023-Main-Sort-Results/bpea-2i5q) · [垃圾熱物性及組成文獻資料庫](https://zenodo.org/records/18928774) · [全球固體廢棄物資料庫](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) |
+| 垃圾桶滿溢預測與清運需求 | [葡萄牙垃圾桶滿溢感測資料](https://zenodo.org/records/14988663) · [街景垃圾容器巡檢資料](https://streetview-waste.di.ubi.pt/) (須申請) · [蒙特維多清運路線基準](https://data.mendeley.com/datasets/d2pw5j592y/1) |
+| 環衛車輛調度與清運事件識別 | [環衛車輛多感測器清運事件](https://github.com/AI4WASTE/Dataset) · [街景垃圾容器巡檢資料](https://streetview-waste.di.ubi.pt/) (須申請) · [蒙特維多清運路線基準](https://data.mendeley.com/datasets/d2pw5j592y/1) |
+| 工業輸送帶目標偵測與分割 | [工業垃圾分選視覺基準](https://zenodo.org/records/6412647) · [工業回收分選廠影像資料](https://github.com/AIRI-Institute/WaRP) · [密集工業分選偵測資料](https://github.com/sarainacio/SortWaste) · [真實分選廠RGB與高光譜資料](https://zenodo.org/records/10880544) · [WS2工業垃圾分選分割](https://zenodo.org/records/14793518) · [廢電器電子設備RGB影像與粒子質量](https://doi.org/10.48328/tudatalib-1743) · [ThermalRGBTrash熱紅外與RGB垃圾影像](https://doi.org/10.5281/zenodo.20256622) · [混合可回收物輸送帶影像](https://zenodo.org/records/10972941) |
+| 垃圾分類與光譜材質識別 | [真實分選廠RGB與高光譜資料](https://zenodo.org/records/10880544) · [真實掩埋場垃圾影像分類](https://doi.org/10.24432/C5SS4G) · [WS2工業垃圾分選分割](https://zenodo.org/records/14793518) · [經典六類垃圾影像分類](https://github.com/garythung/trashnet) · [大型垃圾多光譜分類](https://zenodo.org/records/14616139) · [塑膠與基底混合光譜庫](https://zenodo.org/records/14419753) · [原生聚合物板材高光譜](https://zenodo.org/records/18641968) · [ThermalRGBTrash熱紅外與RGB垃圾影像](https://doi.org/10.5281/zenodo.20256622) |
+| 設施物料流及處理能力規劃 | [美國掩埋場與掩埋氣計畫清冊](https://www.epa.gov/lmop/landfill-technical-data) · [美國掩埋廢棄物組成資料（v1）](https://catalog.data.gov/dataset/landfilled-waste-composition-dataset-version-1) · [臺灣焚化廠營運月報](https://data.gov.tw/dataset/6366) · [英格蘭廢棄物設施年度申報資料](https://www.gov.uk/guidance/how-to-access-waste-management-data-for-england) · [全球尾礦庫資訊平臺](https://tailing.grida.no/) · [全球固體廢棄物資料庫](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) |
 
 ### 處理處置
 
 | 業務情境 | 推薦資料集 |
 | --- | --- |
-| 焚化爐製程建模與運轉最佳化 | [北京魯家山垃圾焚化運轉資料](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [北京高安屯CO排放建模資料](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [廢碳粉與污泥流化床煙氣資料](https://zenodo.org/records/19817367) |
-| 煙氣污染物與戴奧辛分析 | [北京高安屯CO排放建模資料](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [全中國生活垃圾焚化自動監測公開平臺](https://xxgk.envsc.cn/) · [有害廢棄物迴轉窯中試戴奧辛實驗](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) · [廢碳粉與污泥流化床煙氣資料](https://zenodo.org/records/19817367) |
-| 焚化發電效率與設施對標 | [北京魯家山垃圾焚化運轉資料](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [中國876座焚化廠資源與污染清冊](https://doi.org/10.6084/m9.figshare.30119083) · [中國焚化效率與能源最佳化研究資料](https://doi.org/10.6084/m9.figshare.30801542) |
-| 厭氧消化與產氣預測 | [農場沼氣裝置製程及氣象監測](https://data.mendeley.com/datasets/gk3f363sfg/1) · [廚餘與污泥協同消化實驗資料](https://zenodo.org/records/21079219) · [農業廢棄物中試厭氧消化](https://zenodo.org/records/15691684) · [廢酵母生物質厭氧消化](https://zenodo.org/records/3461520) |
-| 堆肥製程及產品品質 | [生物炭雞糞堆肥工藝資料](https://zenodo.org/records/4763775) · [北海地區119份堆肥性質](https://zenodo.org/records/17660929) · [家庭堆肥生物塑膠觀察資料](https://zenodo.org/records/4058568) |
-| 滲濾液產量、處理與滲漏 | [俄亥俄州掩埋場滲出水量及面積](https://data.mendeley.com/datasets/rmn843c3bk/3) · [垃圾滲濾液中試SBR長期硝化資料](https://data.mendeley.com/datasets/269yr8p4ch/2) · [掩埋場滲濾液滲漏穩定同位素資料庫](https://data.mendeley.com/datasets/bmf3snst4p/1) · [滲濾液兩級吹脫氨回收](https://data.mendeley.com/datasets/nr56kpzz4s/1) |
-| 掩埋氣與甲烷監測 | [美國掩埋場與掩埋氣計畫清冊](https://www.epa.gov/lmop/landfill-technical-data) · [美國掩埋場甲烷羽流與排放估計](https://zenodo.org/records/10642570) · [全球固廢甲烷超級排放源](https://zenodo.org/records/13643544) · [全球掩埋場GHGSat羽流觀測](https://zenodo.org/records/16641834) |
-| 掩埋場開採與區域資源化評估 | [中國掩埋場開採資源化策略資料](https://zenodo.org/records/17068980) · [美國掩埋場與掩埋氣計畫清冊](https://www.epa.gov/lmop/landfill-technical-data) |
+| 焚化爐製程建模與運轉最佳化 | [北京魯家山垃圾焚化運轉資料](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [北京高安屯CO排放建模資料](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [廢碳粉與污泥流化床煙氣資料](https://zenodo.org/records/19817367) · [火力發電與生活垃圾焚化煙氣線上監測資料](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) |
+| 煙氣污染物與戴奧辛分析 | [北京高安屯CO排放建模資料](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [全中國生活垃圾焚化自動監測公開平臺](https://xxgk.envsc.cn/) · [臺灣焚化廠空污監測資料](https://data.gov.tw/dataset/6368) · [有害廢棄物迴轉窯中試戴奧辛實驗](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) · [廢碳粉與污泥流化床煙氣資料](https://zenodo.org/records/19817367) · [火力發電與生活垃圾焚化煙氣線上監測資料](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) |
+| 焚化發電效率與設施對標 | [北京魯家山垃圾焚化運轉資料](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [臺灣焚化廠營運月報](https://data.gov.tw/dataset/6366) · [中國876座焚化廠資源與污染清冊](https://doi.org/10.6084/m9.figshare.30119083) · [中國焚化效率與能源最佳化研究資料](https://doi.org/10.6084/m9.figshare.30801542) |
+| 厭氧消化與產氣預測 | [農場沼氣裝置製程及氣象監測](https://data.mendeley.com/datasets/gk3f363sfg/1) · [美國Muscatine全規模共消化](https://doi.org/10.25820/data.006715) · [廚餘與污泥協同消化實驗資料](https://zenodo.org/records/21079219) · [農業廢棄物中試厭氧消化](https://zenodo.org/records/15691684) · [廢酵母生物質厭氧消化](https://zenodo.org/records/3461520) |
+| 堆肥製程及產品品質 | [生物炭雞糞堆肥工藝資料](https://zenodo.org/records/4763775) · [北海地區119份堆肥性質](https://zenodo.org/records/17660929) · [家庭堆肥生物塑膠觀察資料](https://zenodo.org/records/4058568) · [法國工業規模堆肥監測試驗](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) |
+| 滲濾液產量、處理與滲漏 | [異常升溫掩埋場滲出水](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) · [掩埋場一級與二級滲出水PFAS](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) · [掩埋氣冷凝液及其他水相PFAS](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) · [俄亥俄州掩埋場滲出水量及面積](https://data.mendeley.com/datasets/rmn843c3bk/4) · [垃圾滲濾液中試SBR長期硝化資料](https://data.mendeley.com/datasets/269yr8p4ch/2) · [滲濾液兩級吹脫氨回收](https://data.mendeley.com/datasets/nr56kpzz4s/1) · [掩埋場滲濾液滲漏穩定同位素資料庫](https://data.mendeley.com/datasets/bmf3snst4p/1) |
+| 掩埋氣與甲烷監測 | [美國掩埋場與掩埋氣計畫清冊](https://www.epa.gov/lmop/landfill-technical-data) · [異常升溫掩埋場掩埋氣特徵](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) · [美國掩埋場甲烷羽流與排放估計](https://zenodo.org/records/10642570) · [全球固廢甲烷超級排放源](https://zenodo.org/records/13643544) · [全球掩埋場GHGSat羽流觀測](https://zenodo.org/records/16641834) |
+| 掩埋場開採與區域資源化評估 | [美國掩埋場與掩埋氣計畫清冊](https://www.epa.gov/lmop/landfill-technical-data) · [中國掩埋場開採資源化策略資料](https://zenodo.org/records/17068980) |
+| 掩埋場異常升溫診斷 | [異常升溫掩埋場滲出水](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) · [異常升溫掩埋場掩埋氣特徵](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) |
 
 ### 資源化利用
 
 | 業務情境 | 推薦資料集 |
 | --- | --- |
 | 廢塑膠回收與流向分析 | [美國PET回收物質流與分選核算](https://catalog.data.gov/dataset/recycling-of-plastics-in-the-united-states-data-for-pet-flows-for-material-flow-analysis-a) · [OECD 塑膠廢棄物流估算](https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ENV.EEI&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_PW%40DF_PW&df%5Bvs%5D=1.0&lc=en) · [塑膠廢棄物處理生命週期清冊](https://doi.org/10.5281/zenodo.16728644) |
-| 熱解產率、動力學與製程最佳化 | [混合廢塑膠催化熱解實驗](https://data.mendeley.com/datasets/zjkmpf5hfz/3) · [木材與聚乙烯協同加氫熱解](https://data.mendeley.com/datasets/6xb48vg9rb/1) · [生物質與塑膠共熱解產油資料](https://data.mendeley.com/datasets/46935ny6vz/2) · [污泥熱解動力學與燃料產物](https://data.mendeley.com/datasets/r4tb4nbsbc/1) |
-| 廢電池與關鍵資源回收 | [廢鋰離子電池黑粉表徵](https://zenodo.org/records/14918160) · [回收18650電池性能表徵](https://zenodo.org/records/14878726) · [產品釹資源循環及物質流參數](https://zenodo.org/records/8370118) |
-| 焚化灰渣表徵與污染控制 | [焚化底渣EPMA及XRD資料](https://data.mendeley.com/datasets/8prbtpdstm/1) · [飛灰低溫熱處理戴奧辛文獻資料](https://data.mendeley.com/datasets/btdthtxhp2/1) · [生物質與煤燃燒灰渣性質](https://zenodo.org/records/20034038) |
+| 熱解產率、動力學與製程最佳化 | [混合廢塑膠催化熱解實驗](https://data.mendeley.com/datasets/zjkmpf5hfz/3) · [木材與聚乙烯協同加氫熱解](https://data.mendeley.com/datasets/6xb48vg9rb/1) · [污泥熱解動力學與燃料產物](https://data.mendeley.com/datasets/r4tb4nbsbc/1) · [生物質與塑膠共熱解產油資料](https://data.mendeley.com/datasets/46935ny6vz/2) |
+| 廢電池與關鍵資源回收 | [瑞士生活垃圾焚化底渣長期監測](https://doi.org/10.1016/j.dib.2020.106261) · [波蘭南部垃圾焚化飛灰關鍵元素](https://github.com/MonikaChu/CriticalElementsFlyAshMSWI_SouthernPoland) · [廢鋰離子電池黑粉表徵](https://zenodo.org/records/14918160) · [回收18650電池性能表徵](https://zenodo.org/records/14878726) · [FUTURAM灰渣及污泥組成](https://doi.org/10.5281/zenodo.20340605) · [產品釹資源循環及物質流參數](https://zenodo.org/records/8370118) |
+| 焚化灰渣表徵與污染控制 | [瑞士生活垃圾焚化底渣長期監測](https://doi.org/10.1016/j.dib.2020.106261) · [波蘭南部垃圾焚化飛灰關鍵元素](https://github.com/MonikaChu/CriticalElementsFlyAshMSWI_SouthernPoland) · [臺灣焚化廠底渣原始檢測](https://data.moenv.gov.tw/en/dataset/detail/FAC_S_07) · [臺灣焚化廠飛灰穩定化檢測](https://data.gov.tw/dataset/88283) · [焚化底渣EPMA及XRD資料](https://data.mendeley.com/datasets/8prbtpdstm/1) · [生物質與煤燃燒灰渣性質](https://zenodo.org/records/20034038) · [中國垃圾焚化底渣檢測與CTGAN擴增](https://github.com/JiayueZZZ1016/BA-CTGAN-ML) · [飛灰低溫熱處理戴奧辛文獻資料](https://data.mendeley.com/datasets/btdthtxhp2/1) · [FUTURAM灰渣及污泥組成](https://doi.org/10.5281/zenodo.20340605) |
 | 再生建材配比與性能預測 | [焚化底渣流態固化土力學實驗](https://data.mendeley.com/datasets/gkc753r7xm/1) · [粉煤灰及礦渣低熟料膠凝體系](https://zenodo.org/records/18758773) · [再生粒料混凝土抗壓實驗](https://data.mendeley.com/datasets/5wkxzmzwnz/2) · [生物質與煤燃燒灰渣性質](https://zenodo.org/records/20034038) |
-| 營建廢棄物分選與資源回收 | [營建拆除廢棄物視覺偵測](https://data.mendeley.com/datasets/wds85kt64j/3) · [營建廢棄物移動輸送帶追蹤](https://zenodo.org/records/17447590) · [營建廢棄物存量流量及資源回收模型](https://zenodo.org/records/20592828) · [混合營建廢棄物多標籤資料](https://zenodo.org/records/17874659) (須申請) |
+| 營建廢棄物分選與資源回收 | [北京營建廢棄物堆填場遙測影像](https://zenodo.org/records/10686118) · [營建拆除廢棄物視覺偵測](https://data.mendeley.com/datasets/wds85kt64j/3) · [營建廢棄物移動輸送帶追蹤](https://zenodo.org/records/17447590) · [營建廢棄物存量流量及資源回收模型](https://zenodo.org/records/20592828) · [混合營建廢棄物多標籤資料](https://zenodo.org/records/17874659) (須申請) |
+| 灰渣品質、溶出與穩定化合規 | [瑞士生活垃圾焚化底渣長期監測](https://doi.org/10.1016/j.dib.2020.106261) · [波蘭南部垃圾焚化飛灰關鍵元素](https://github.com/MonikaChu/CriticalElementsFlyAshMSWI_SouthernPoland) · [臺灣焚化廠底渣原始檢測](https://data.moenv.gov.tw/en/dataset/detail/FAC_S_07) · [臺灣焚化廠飛灰穩定化檢測](https://data.gov.tw/dataset/88283) · [焚化底渣EPMA及XRD資料](https://data.mendeley.com/datasets/8prbtpdstm/1) · [中國垃圾焚化底渣檢測與CTGAN擴增](https://github.com/JiayueZZZ1016/BA-CTGAN-ML) · [飛灰低溫熱處理戴奧辛文獻資料](https://data.mendeley.com/datasets/btdthtxhp2/1) · [FUTURAM灰渣及污泥組成](https://doi.org/10.5281/zenodo.20340605) |
 
 ### 環境監測與監管
 
 | 業務情境 | 推薦資料集 |
 | --- | --- |
-| 有害廢棄物申報監管與流向追蹤 | [美國有害廢棄物雙年度監管資料](https://rcrapublic.epa.gov/rcra-hwip/data-access/filter-datasets/details/9) · [有害廢棄物迴轉窯中試戴奧辛實驗](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) |
-| 醫療廢棄物與電子廢棄物識別 | [醫療廢棄物RGB與立體影像](https://zenodo.org/records/7709001) · [電子廢棄物識別影像集](https://data.mendeley.com/datasets/bndsgcspbx/1) · [全球電子廢棄物統計](https://globalewaste.org/) |
-| 違規堆置與散落垃圾識別 | [非法垃圾堆置遙測影像](https://zenodo.org/records/12607190) · [自然場景垃圾偵測與分割](https://github.com/pedropro/TACO) · [無人機低空垃圾識別](https://github.com/PUTvision/UAVVaste) · [全球大型塑膠污染排放清冊](https://doi.org/10.5061/dryad.8cz8w9gxb) |
+| 有害廢棄物申報監管與流向追蹤 | [美國有害廢棄物雙年度監管資料](https://rcrapublic.epa.gov/rcra-hwip/data-access/filter-datasets/details/9) · [臺灣焚化廠飛灰穩定化檢測](https://data.gov.tw/dataset/88283) · [全球尾礦庫資訊平臺](https://tailing.grida.no/) · [有害廢棄物迴轉窯中試戴奧辛實驗](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) · [中國城市COVID-19醫療廢棄物資料](https://github.com/logiczhl/COVID-19-Medical-Waste-Dataset) |
+| 醫療廢棄物與電子廢棄物識別 | [醫療廢棄物RGB與立體影像](https://zenodo.org/records/7709001) · [廢電器電子設備RGB影像與粒子質量](https://doi.org/10.48328/tudatalib-1743) · [電子廢棄物識別影像集](https://data.mendeley.com/datasets/bndsgcspbx/1) · [全球電子廢棄物統計](https://globalewaste.org/) |
+| 違規堆置與散落垃圾識別 | [非法垃圾堆置遙測影像](https://zenodo.org/records/12607190) · [自然場景垃圾偵測與分割](https://github.com/pedropro/TACO) · [無人機低空垃圾識別](https://github.com/PUTvision/UAVVaste) · [北京營建廢棄物堆填場遙測影像](https://zenodo.org/records/10686118) · [全球大型塑膠污染排放清冊](https://doi.org/10.5061/dryad.8cz8w9gxb) |
+| PFAS與跨介質污染監測 | [掩埋場一級與二級滲出水PFAS](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) · [掩埋氣冷凝液及其他水相PFAS](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) |
 
 ### 系統評估與低碳轉型
 
 | 業務情境 | 推薦資料集 |
 | --- | --- |
-| 生命週期清冊與環境效益比較 | [工業窯爐協同處置都市固廢LCA](https://nbsdc.cn/general/dataDetail?id=67424119195d262b8b446a81&type=1) · [固廢管理製程生命週期清冊](https://doi.org/10.1016/j.dib.2018.05.067) · [美國廚餘處理生命週期清冊工具](https://catalog.data.gov/dataset/food-waste-management-life-cycle-inventory-tool-v1-0-0) · [塑膠廢棄物處理生命週期清冊](https://doi.org/10.5281/zenodo.16728644) |
-| 碳排放清冊及減碳路徑 | [厭氧消化廠甲烷排放資料](https://zenodo.org/records/14165793) · [中國277城市固廢碳排放與轉型](https://zenodo.org/records/22045578) (須申請) · [日本垃圾焚化碳捕捉利用路徑](https://zenodo.org/records/21830688) · [中國焚化效率與能源最佳化研究資料](https://doi.org/10.6084/m9.figshare.30801542) |
+| 生命週期清冊與環境效益比較 | [法國工業規模堆肥監測試驗](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) · [工業窯爐協同處置都市固廢LCA](https://nbsdc.cn/general/dataDetail?id=67424119195d262b8b446a81&type=1) · [固廢管理製程生命週期清冊](https://doi.org/10.1016/j.dib.2018.05.067) · [美國廚餘處理生命週期清冊工具](https://catalog.data.gov/dataset/food-waste-management-life-cycle-inventory-tool-v1-0-0) · [塑膠廢棄物處理生命週期清冊](https://doi.org/10.5281/zenodo.16728644) |
+| 碳排放清冊及減碳路徑 | [厭氧消化廠甲烷排放資料](https://zenodo.org/records/14165793) · [中國277城市固廢碳排放與轉型](https://zenodo.org/records/22045578) (須申請) · [中國焚化效率與能源最佳化研究資料](https://doi.org/10.6084/m9.figshare.30801542) · [日本垃圾焚化碳捕捉利用路徑](https://zenodo.org/records/21830688) |
 
 <a id="stats"></a>
 ## 固廢產生量、組成與清冊
 
 - <a id="dataset-nyc-tonnage"></a>[紐約環衛每月清運量 (DSNY Monthly Tonnage Data)](https://data.cityofnewyork.us/d/ebb7-mvp5) — 紐約環衛部門過磅統計的居民及機構每月清運量。 `現場實測` `資料平臺` `CSV; API` · [論文 / 相關來源](https://www.nyc.gov/site/dsny/resources/statistics/dsny-monthly-curbside-collection.page)
 - <a id="dataset-oecd-municipal"></a>[OECD 都市垃圾產生及處理 (OECD Municipal Waste Generation and Treatment)](https://www.oecd.org/en/data/indicators/municipal-waste.html) — 都市垃圾年度產生及處理方式統計，提供 SDMX 介面。 `監管／官方統計` `資料平臺` `SDMX; CSV` · [論文 / 相關來源](https://sdmx.oecd.org/public/rest/data/OECD.ENV.EPI,DSD_MUNW@DF_MUNW,/.A.MUNICIPAL.T?startPeriod=2015&dimensionAtObservation=AllDimensions)
+- <a id="dataset-us-landfilled-composition"></a>[美國掩埋廢棄物組成資料（v1） (US landfilled waste composition (v1))](https://catalog.data.gov/dataset/landfilled-waste-composition-dataset-version-1) — 依各州申報資料彙編按廢棄物類別分類的掩埋量；並非設施過程遙測。 `監管／官方統計` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.23719/1532324)
+- <a id="dataset-england-waste-returns"></a>[英格蘭廢棄物設施年度申報資料 (England Waste Data Interrogator (annual series))](https://www.gov.uk/guidance/how-to-access-waste-management-data-for-england) — 許可廢棄物設施依廢棄物代碼、場址統計的年度進入及移出量；歷年版本依同一系列收錄。 `監管／官方統計` `資料平臺` `XLSX` · [論文 / 相關來源](https://www.data.gov.uk/dataset/b90c23d6-3bf7-4e6d-9d7b-304dc2640c27/2025-waste-data-interrogator)
 - <a id="dataset-what-a-waste"></a>[全球固體廢棄物資料庫 (What a Waste Global Database (3.0))](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) — 217個國家及經濟體、262個城市的產生量、組成、清運及處理統計，含估算及預測。 `混合來源` `資料平臺` `XLSX; API` · [論文 / 相關來源](https://www.worldbank.org/en/publication/what-a-waste)
 - <a id="dataset-china-industrial"></a>[中國337城市工業固廢清冊 (China Industrial Solid Waste Inventory (1990–2022))](https://doi.org/10.6084/m9.figshare.28504682) — 337城市1990—2022年工業廢棄物原始及機器學習補全資料，含2022年六大類。 `混合來源` `公開資料入口` `XLSX` · [論文 / 相關來源](https://www.nature.com/articles/s41597-025-05608-2)
 - <a id="dataset-nyc-composition"></a>[紐約2023垃圾組成調查 (DSNY Waste Characterization 2023 – Main Sort)](https://data.cityofnewyork.us/dataset/DSNY-Waste-Characterization-2023-Main-Sort-Results/bpea-2i5q) — 居民、學校、公屋、街道垃圾實物分選調查及數量推算。 `混合來源` `資料平臺` `CSV; API` · [論文 / 相關來源](https://www.nyc.gov/site/dsny/resources/statistics/waste-characterization-data.page)
@@ -106,6 +112,7 @@
 
 - <a id="dataset-portugal-bins"></a>[葡萄牙垃圾桶滿溢感測資料 (Ultra Sound Garbage Bin Sensor Reading Records)](https://zenodo.org/records/14988663) — 葡萄牙市政垃圾桶2021—2024年滿溢讀值、清運時間、容量、垃圾種類及位置，含原始與修正檔。 `現場實測` `公開資料入口` `CSV; ZIP`
 - <a id="dataset-ai4waste"></a>[環衛車輛多感測器清運事件 (Annotated IoT Dataset of Waste Collection Events)](https://github.com/AI4WASTE/Dataset) — 環衛車GPS、速度、雷達、升降臂加速度及RFID，含人工複核及影片驗證的清運事件標籤。 `現場實測` `公開資料入口` `sensor time series; labels` · [論文 / 相關來源](https://doi.org/10.3390/data11020038)
+- <a id="dataset-streetview-waste"></a>[街景垃圾容器巡檢資料 (StreetView-Waste)](https://streetview-waste.di.ubi.pt/) — 真實清運車輛雙魚眼街景影像，用於垃圾容器偵測、追蹤及滿溢辨識；須依學術資料協議申請。 `現場實測` `須申請` `Images; annotations` · [論文 / 相關來源](https://github.com/DiogoJPaulo/StreetView-Waste)
 - <a id="dataset-montevideo"></a>[蒙特維多清運路線基準 (SmartWaste MVD – Waste Management Routing Example)](https://data.mendeley.com/datasets/d2pw5j592y/1) — 10937個真實垃圾桶、134個清運分區及路徑矩陣；滿溢程度為模擬。 固定版本，其他版本見發佈平臺。 `混合來源` `公開資料入口` `data; code`
 
 <a id="sorting"></a>
@@ -116,10 +123,13 @@
 - <a id="dataset-warp"></a>[工業回收分選廠影像資料 (WaRP)](https://github.com/AIRI-Institute/WaRP) — 工業分選場景28類可回收物，含偵測、分類及分割子集。 `現場實測` `公開資料入口` `images; boxes; masks` · [論文 / 相關來源](https://doi.org/10.1016/j.engappai.2023.107542)
 - <a id="dataset-sortwaste"></a>[密集工業分選偵測資料 (SortWaste)](https://github.com/sarainacio/SortWaste) — 工業輸送帶俯視影像，含密集、重疊、變形可回收物偵測框。 `現場實測` `公開資料入口` `images; boxes` · [論文 / 相關來源](https://sortwaste.di.ubi.pt/)
 - <a id="dataset-realwaste"></a>[真實掩埋場垃圾影像分類 (RealWaste)](https://doi.org/10.24432/C5SS4G) — 掩埋場環境採集4752張、9類垃圾影像；UCI與作者倉庫授權聲明不同，使用前核對。 `現場實測` `公開資料入口` `images` · [論文 / 相關來源](https://github.com/sam-single/realwaste)
+- <a id="dataset-ws2"></a>[WS2工業垃圾分選分割 (WS2 waste sorting segmentation)](https://zenodo.org/records/14793518) — 真實垃圾分選前後影像；9,563張無標註訓練與驗證影像、1,497張附遮罩測試影像。 `現場實測` `公開資料入口` `Images; masks` · [論文 / 相關來源](https://arxiv.org/abs/2509.06485)
 - <a id="dataset-trashnet"></a>[經典六類垃圾影像分類 (TrashNet)](https://github.com/garythung/trashnet) — 白色背景2527張單物件影像、6類別，非工業輸送帶場景。 `實驗／中試` `公開資料入口` `images`
 - <a id="dataset-bulky"></a>[大型垃圾多光譜分類 (Bulky Waste Classification From a Distance)](https://zenodo.org/records/14616139) — 大型垃圾材質識別實驗室多光譜資料。 `實驗／中試` `公開資料入口` `multispectral data`
 - <a id="dataset-polymer-spectral"></a>[塑膠與基底混合光譜庫 (NIR/SWIR Spectral Library of Plastic-Substrate Mixtures)](https://zenodo.org/records/14419753) — PE、PET、PLA、PP、PVC、SBR等塑膠與基底混合物的反射/吸收光譜。 `實驗／中試` `公開資料入口` `CSV; ENVI`
 - <a id="dataset-virgin-polymer"></a>[原生聚合物板材高光譜 (VIS-NIR Hyperspectral Images of Virgin Polymer Plates)](https://zenodo.org/records/18641968) — 24個原生聚合物樣品VIS/NIR原始及融合光譜，為參考材料而非真實廢塑膠。 `實驗／中試` `公開資料入口` `HSI`
+- <a id="dataset-weee-rgb-mass"></a>[廢電器電子設備RGB影像與粒子質量 (WEEE RGB images and particle mass measurements)](https://doi.org/10.48328/tudatalib-1743) — 商業電子廢棄物處理產線的物料在工業規模感測分選機上量測；82,068筆秤重紀錄、1,976個萃取顆粒質量及關聯RGB影像。 `實驗／中試` `公開資料入口` `CSV; PNG` · [論文 / 相關來源](https://doi.org/10.1016/j.wasman.2025.114904)
+- <a id="dataset-thermalrgbtrash"></a>[ThermalRGBTrash熱紅外與RGB垃圾影像 (ThermalRGBTrash)](https://doi.org/10.5281/zenodo.20256622) — 分選試驗中透過軟體同步的四種材質RGB與長波紅外影像。 `實驗／中試` `公開資料入口` `Paired videos; annotations` · [論文 / 相關來源](https://doi.org/10.3390/s26165017)
 - <a id="dataset-mixed-recyclables"></a>[混合可回收物輸送帶影像 (Images of Mixed-Type Recyclable Waste)](https://zenodo.org/records/10972941) — RECLAIM計畫混合可回收物RGB輸送帶影像，含PET、HDPE、鋁等；採集工況待確認。 `採集來源待確認` `公開資料入口` `images`
 
 <a id="wte"></a>
@@ -128,28 +138,37 @@
 - <a id="dataset-lujiashan"></a>[北京魯家山垃圾焚化運轉資料 (Beijing Lujiashan MSWI Process Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) — 5761組60秒間隔實測，20個狀態變數，含爐溫、蒸汽流量、爐氧量及一次風。 `現場實測` `資料平臺` `XLSX` · [論文 / 相關來源](https://cstr.cn/16666.11.nbsdc.qdjYXIaE)
 - <a id="dataset-gaoantun"></a>[北京高安屯CO排放建模資料 (Beijing Gao'antun MSWI CO Modeling Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) — 實際DCS一秒取樣經5分鐘平均及異常值剔除，含CO排放及製程變數。 `現場實測` `資料平臺` `time series`
 - <a id="dataset-china-wte-cems"></a>[全中國生活垃圾焚化自動監測公開平臺 (China MSWI Automatic Monitoring Disclosure)](https://xxgk.envsc.cn/) — 公開五項煙氣污染物日平均值、爐溫曲線及資料標記；非完整DCS批次下載。 `監管／官方統計` `資料平臺` `web portal` · [論文 / 相關來源](https://ljgk.envsc.cn/index.html)
+- <a id="dataset-taiwan-wte-monthly"></a>[臺灣焚化廠營運月報 (Taiwan incinerator monthly operating reports)](https://data.gov.tw/dataset/6366) — 廠級每月申報焚化處理量、灰渣、活性碳、發售電量及操作停爐時數；八里廠補充入口含平均熱值。 `監管／官方統計` `資料平臺` `CSV; JSON; XML` · [論文 / 相關來源](https://data.gov.tw/dataset/123651)
+- <a id="dataset-taiwan-wte-emissions"></a>[臺灣焚化廠空污監測資料 (Taiwan incinerator air pollution monitoring)](https://data.gov.tw/dataset/6368) — 廠名、申報日期、NOx、SOx、COx、HCl、粒狀物、不透光率、分爐戴奧辛檢測及異常排放；每月更新，非秒級DCS。桃園市為補充入口。 `監管／官方統計` `資料平臺` `CSV; JSON; XML` · [論文 / 相關來源](https://data.gov.tw/en/datasets/76757)
 - <a id="dataset-hazwaste-dioxin"></a>[有害廢棄物迴轉窯中試戴奧辛實驗 (Pilot Rotary Kiln Hazardous Waste Dioxin Dataset)](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) — 有害廢棄物迴轉窯中試不同組成條件下戴奧辛生成與抑制實驗資料。 `實驗／中試` `資料平臺` `experimental data`
 - <a id="dataset-toner-sludge"></a>[廢碳粉與污泥流化床煙氣資料 (Fluidised Bed Combustion of Toner Powder with Sewage Sludge)](https://zenodo.org/records/19817367) — 流化床燃燒試驗40分鐘、10秒間隔的多組分煙氣濃度。 `實驗／中試` `公開資料入口` `time series`
 - <a id="dataset-china-wte-inventory"></a>[中國876座焚化廠資源與污染清冊 (China Sustainable Waste Incineration Inventory)](https://doi.org/10.6084/m9.figshare.30119083) — 2002—2022年876座焚化廠地理、工藝、運轉及副產物處理清冊與研究原始資料。 `混合來源` `公開資料入口` `data archive` · [論文 / 相關來源](https://www.nature.com/articles/s43247-025-02859-0)
+- <a id="dataset-china-flue-gas-online"></a>[火力發電與生活垃圾焚化煙氣線上監測資料 (China power and MSWI flue-gas online monitoring dataset)](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) — 次級資料集索引（連結國家基礎學科公共科學資料中心）描述約503 MB火力發電及垃圾焚化多爐DCS／煙氣紀錄，含氣體、溫度、流量等；須核實產業拆分與下載權限。 `混合來源` `資料平臺` `DCS tabular data (index)` · [論文 / 相關來源](https://www.selectdataset.com/dataset/c0784bae2778f977227c897883a69de0/%E7%83%9F%E6%B0%94%E6%B1%A1%E6%9F%93%E7%89%A9%E6%8E%92%E6%94%BE%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E9%9B%86)
 - <a id="dataset-china-wte-efficiency"></a>[中國焚化效率與能源最佳化研究資料 (Efficiency Hierarchy of Waste Incineration in China – Source Data)](https://doi.org/10.6084/m9.figshare.30801542) — 全中國焚化能源與污染評估的圖表來源資料及程式碼，原始監測平臺另列。 `推算／彙編` `公開資料入口` `source data; code` · [論文 / 相關來源](https://www.nature.com/articles/s41467-026-69897-w)
 
 <a id="organic"></a>
 ## 有機固廢、厭氧消化與堆肥
 
 - <a id="dataset-farm-biogas"></a>[農場沼氣裝置製程及氣象監測 (Process Monitoring and Weather Data on Farm-Scale Biogas Digesters)](https://data.mendeley.com/datasets/gk3f363sfg/1) — 農場規模消化器溫度、pH、停留時間、產氣量、甲烷含量、揮發性固體去除及天氣。 `現場實測` `公開資料入口` `ZIP`
+- <a id="dataset-muscatine-codigestion"></a>[美國Muscatine全規模共消化 (Muscatine full-scale anaerobic co-digestion)](https://doi.org/10.25820/data.006715) — 2020—2023年市政設施高濃度工業有機廢棄物與污泥共消化；分鐘級SCADA、沼氣及實驗室與操作紀錄。 `現場實測` `公開資料入口` `Tabular data` · [論文 / 相關來源](https://doi.org/10.1021/acsestengg.3c00435)
 - <a id="dataset-kalbro"></a>[廚餘與污泥協同消化實驗資料 (KALBRO Biodegradable Waste Recovery Dataset)](https://zenodo.org/records/21079219) — 廚餘與污泥批次、實驗室及中試協同消化，含BMP、成分、微生物及LCA。 `實驗／中試` `公開資料入口` `data archive`
 - <a id="dataset-agro-ad"></a>[農業廢棄物中試厭氧消化 (Pilot-Scale Anaerobic Digestion of On-Farm Agro-Residues)](https://zenodo.org/records/15691684) — 農業殘餘物中試厭氧消化與高溫後消化、消化殘餘物品質資料。 `實驗／中試` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.wmb.2025.100201)
 - <a id="dataset-yeast-ad"></a>[廢酵母生物質厭氧消化 (Biogas Production from Concentrated Yeast Biomass)](https://zenodo.org/records/3461520) — 2018—2019年濃縮酵母生物質中溫、高溫消化實驗紀錄。 `實驗／中試` `公開資料入口` `XLSX`
 - <a id="dataset-compost-manure"></a>[生物炭雞糞堆肥工藝資料 (Biochar-Poultry Manure Compost)](https://zenodo.org/records/4763775) — 雞糞與生物炭堆肥溫度，以及原料、混料和產品營養成分。 `實驗／中試` `公開資料入口` `CSV; XLSX`
 - <a id="dataset-northsea-compost"></a>[北海地區119份堆肥性質 (North Sea Region Compost Dataset)](https://zenodo.org/records/17660929) — 119份堆肥的67種物理、化學及生物性質測定。 `實驗／中試` `公開資料入口` `tabular`
 - <a id="dataset-bioplastic-compost"></a>[家庭堆肥生物塑膠觀察資料 (Bioplastic Compost Data)](https://zenodo.org/records/4058568) — 4臺家庭堆肥器的溫度、視覺及氣味觀察，公民科學資料。 `實驗／中試` `公開資料入口` `spreadsheet`
+- <a id="dataset-france-industrial-compost"></a>[法國工業規模堆肥監測試驗 (Full-scale industrial composting experiments)](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) — 工業規模受控堆肥試驗，約四個月監測溫度、含水率、堆肥品質、塑膠降解及水能消耗；13個子資料合併收錄。 `實驗／中試` `公開資料入口` `Tables; images` · [論文 / 相關來源](https://doi.org/10.1016/j.biortech.2024.130670)
 - <a id="dataset-ad-emission"></a>[厭氧消化廠甲烷排放資料 (Whole-Site Methane Emissions from Anaerobic Digestion Plants)](https://zenodo.org/records/14165793) — 按裝置配置研究廠區甲烷排放的原始及二手資料與排放係數。 `混合來源` `公開資料入口` `tabular`
 
 <a id="landfill"></a>
 ## 掩埋、滲濾液與掩埋場資源化
 
+- <a id="dataset-etlf-leachate"></a>[異常升溫掩埋場滲出水 (Elevated-temperature landfill leachate)](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) — 真實掩埋場地下放熱事件前後滲出水量與組成，可研究異常升溫及滲出水反應。 `現場實測` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.wasman.2023.10.001)
+- <a id="dataset-pfas-primary-secondary-leachate"></a>[掩埋場一級與二級滲出水PFAS (PFAS in primary and secondary landfill leachate)](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) — 一級與二級滲出水實測PFAS濃度；論文圖表支撐資料，非連續操作遙測。 `現場實測` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.jhazmat.2025.138705)
+- <a id="dataset-pfas-landfill-liquids"></a>[掩埋氣冷凝液及其他水相PFAS (PFAS in landfill gas condensate and aqueous liquids)](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) — 滲出水、掩埋氣冷凝液、雨水及地下水的PFAS實測；用於跨介質比較的論文圖表資料。 `現場實測` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.chemosphere.2023.137903)
 - <a id="dataset-epa-lmop"></a>[美國掩埋場與掩埋氣計畫清冊 (EPA LMOP Landfill Technical Data)](https://www.epa.gov/lmop/landfill-technical-data) — 美國2600多座生活垃圾掩埋場狀態、容量、存量、氣體收集及能源計畫。 `監管／官方統計` `資料平臺` `XLSX`
-- <a id="dataset-ohio-leachate"></a>[俄亥俄州掩埋場滲出水量及面積 (Ohio MSW Landfill Leachate Volumes and Surface Areas)](https://data.mendeley.com/datasets/rmn843c3bk/3) — 俄亥俄州掩埋場每月滲出水量、場地識別碼、面積及管理方式。 固定版本，其他版本見發佈平臺。 `監管／官方統計` `公開資料入口` `CSV` · [論文 / 相關來源](https://www.sciencedirect.com/science/article/pii/S2352340923000793)
+- <a id="dataset-ohio-leachate"></a>[俄亥俄州掩埋場滲出水量及面積 (Ohio MSW Landfill Leachate Volumes and Surface Areas)](https://data.mendeley.com/datasets/rmn843c3bk/4) — 俄亥俄州掩埋場每月滲出水量、場地識別碼、面積及管理方式。 第4版新增圖表支撐活頁簿，同一資源僅計一次。 `監管／官方統計` `公開資料入口` `CSV; XLSX` · [論文 / 相關來源](https://www.sciencedirect.com/science/article/pii/S2352340923000793)
+- <a id="dataset-etlf-gas"></a>[異常升溫掩埋場掩埋氣特徵 (Elevated-temperature landfill gas characteristics)](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) — 多個異常升溫掩埋場氣井監測值；營運方申報州監管部門、EPA進行二次分析，並非EPA原始遙測。 `監管／官方統計` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.23719/1527938)
 - <a id="dataset-leachate-sbr"></a>[垃圾滲濾液中試SBR長期硝化資料 (Long-Term Pilot SBR Nitrification of Landfill Leachate (V2))](https://data.mendeley.com/datasets/269yr8p4ch/2) — 61週中試SBR運轉、滲濾液水質、氧化速率及微生物定序資料。 `實驗／中試` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.jwpe.2024.106895)
 - <a id="dataset-leachate-ammonia"></a>[滲濾液兩級吹脫氨回收 (Integrated Two-Stage Stripping for Ammonia Recovery from Landfill Leachate)](https://data.mendeley.com/datasets/nr56kpzz4s/1) — 二氧化碳吹脫動力學、氨吹脫最佳化、GC-MS及運轉成本的實驗與模型圖表資料。 `混合來源` `公開資料入口` `XLSX`
 - <a id="dataset-us-landfill-methane"></a>[美國掩埋場甲烷羽流與排放估計 (Quantifying Methane Emissions from United States Landfills)](https://zenodo.org/records/10642570) — 航空遙測甲烷羽流影像、遮罩及事件表；關聯EPA表含反演排放率及不確定性。 `推算／彙編` `公開資料入口` `GeoTIFF; CSV; XLSX` · [論文 / 相關來源](https://catalog.data.gov/dataset/dataset-for-science-2024-publication)
@@ -173,15 +192,23 @@
 <a id="residue"></a>
 ## 灰渣、爐渣與工業固廢
 
+- <a id="dataset-zurich-ash-monitoring"></a>[瑞士生活垃圾焚化底渣長期監測 (Swiss MSWI bottom ash long-term monitoring)](https://doi.org/10.1016/j.dib.2020.106261) — 瑞士六座焚化廠十年期每月混合樣品、化學組成與溶出檢測資料；論文附表。 `現場實測` `公開資料入口` `XLSX` · [論文 / 相關來源](https://doi.org/10.1016/j.wasman.2020.07.038)
+- <a id="dataset-poland-fly-ash"></a>[波蘭南部垃圾焚化飛灰關鍵元素 (Critical elements in MSWI fly ash, Southern Poland)](https://github.com/MonikaChu/CriticalElementsFlyAshMSWI_SouthernPoland) — 焚化飛灰關鍵元素分析實測資料，30個樣品、24個分析變數。 `現場實測` `公開資料入口` `Tabular data` · [論文 / 相關來源](https://doi.org/10.3390/pr14193061)
+- <a id="dataset-taiwan-bottom-ash"></a>[臺灣焚化廠底渣原始檢測 (Taiwan incinerator bottom ash test records)](https://data.moenv.gov.tw/en/dataset/detail/FAC_S_07) — 底渣檢測日期與申報日期、設施名稱、重金屬與戴奧辛檢測結果；平臺每月更新。 `監管／官方統計` `資料平臺` `CSV; JSON; XML`
+- <a id="dataset-taiwan-flyash-stabilized"></a>[臺灣焚化廠飛灰穩定化檢測 (Taiwan stabilized fly ash test records)](https://data.gov.tw/dataset/88283) — 穩定化飛灰重金屬、戴奧辛與抗壓強度檢測值，含設施、申報及檢測日期；每月更新。 `監管／官方統計` `資料平臺` `CSV; JSON; XML`
+- <a id="dataset-global-tailings"></a>[全球尾礦庫資訊平臺 (Global Tailings Portal)](https://tailing.grida.no/) — 營運方揭露的1,800餘處尾礦設施清單，含位置、儲存及風險屬性；非即時監測。 `監管／官方統計` `資料平臺` `Interactive database` · [論文 / 相關來源](https://tailing.grida.no/about)
 - <a id="dataset-mswi-ash-epma"></a>[焚化底渣EPMA及XRD資料 (MSWI Bottom Ash EPMA and XRD Data)](https://data.mendeley.com/datasets/8prbtpdstm/1) — 焚化底渣電子探針微區分析、XRD及礦物/化學相組成。 `實驗／中試` `公開資料入口` `EPMA; XRD` · [論文 / 相關來源](https://doi.org/10.1016/j.hazadv.2026.101134)
 - <a id="dataset-bottom-ash-soil"></a>[焚化底渣流態固化土力學實驗 (MSWI Bottom Ash Premixed Fluidized Solidified Soil)](https://data.mendeley.com/datasets/gkc753r7xm/1) — 複合焚化底渣預拌流態固化土力學性質測試。 `實驗／中試` `公開資料入口` `tabular`
 - <a id="dataset-coal-biomass-ash"></a>[生物質與煤燃燒灰渣性質 (Fly and Bottom Ash from Biomass and Coal)](https://zenodo.org/records/20034038) — 爐排爐與流化床生物質、煤飛灰及底灰性質，用於建材利用評估。 `實驗／中試` `公開資料入口` `data archive`
 - <a id="dataset-low-clinker-cement"></a>[粉煤灰及礦渣低熟料膠凝體系 (Low-Clinker Ternary Cementitious Systems with Fly Ash and Slag)](https://zenodo.org/records/18758773) — 粉煤灰、高爐礦渣低熟料膠凝體系性能及水化實驗資料。 `實驗／中試` `公開資料入口` `data archive`
+- <a id="dataset-china-bottom-ash-ctgan"></a>[中國垃圾焚化底渣檢測與CTGAN擴增 (MSWI bottom ash measurements and CTGAN augmentation)](https://github.com/JiayueZZZ1016/BA-CTGAN-ML) — 儲存庫提供底渣實測表格與獨立CTGAN生成資料；原始量測與合成擴增須區分。 `混合來源` `公開資料入口` `XLSX; CSV`
 - <a id="dataset-flyash-dioxin"></a>[飛灰低溫熱處理戴奧辛文獻資料 (Fly Ash Dioxin Thermal Treatment ML Dataset)](https://data.mendeley.com/datasets/btdthtxhp2/1) — 12篇文獻彙整102筆飛灰低溫熱處理樣本，含組成、工況及戴奧辛相關資料。 `推算／彙編` `公開資料入口` `tabular`
+- <a id="dataset-futuram-ash-slag-sludge"></a>[FUTURAM灰渣及污泥組成 (FUTURAM ash, slag and sludge composition)](https://doi.org/10.5281/zenodo.20340605) — 文獻標準化彙編：8,546個資料點、518個樣品、183個來源、11類工業廢棄物流；非單廠連續監測。 `推算／彙編` `公開資料入口` `Tabular data` · [論文 / 相關來源](https://www.sciencedirect.com/science/article/pii/S2352340926009613)
 
 <a id="construction"></a>
 ## 營建與拆除廢棄物
 
+- <a id="dataset-beijing-cwd-landfills"></a>[北京營建廢棄物堆填場遙測影像 (Beijing construction and demolition waste landfill imagery)](https://zenodo.org/records/10686118) — 北京市昌平、大興營建廢棄物堆填場真實高解析度衛星影像及標註，用於遙測分割。 `現場實測` `公開資料入口` `ZIP; images` · [論文 / 相關來源](https://doi.org/10.1038/s41597-024-03240-0)
 - <a id="dataset-codd"></a>[營建拆除廢棄物視覺偵測 (Construction and Demolition Waste Object Detection Dataset (CODD V3))](https://data.mendeley.com/datasets/wds85kt64j/3) — 3129張RGB、16545個標註物件、10類營建廢棄物，適合偵測及分割；受控分選平臺。 `實驗／中試` `公開資料入口` `images; boxes; masks` · [論文 / 相關來源](https://doi.org/10.1016/j.wasman.2024.02.017)
 - <a id="dataset-recycled-concrete"></a>[再生粒料混凝土抗壓實驗 (Experimental Recycled Aggregate Concrete Dataset (V2))](https://data.mendeley.com/datasets/5wkxzmzwnz/2) — 188種混凝土實驗配比，以再生粒料抗壓強度預測為目標。 `實驗／中試` `公開資料入口` `tabular`
 - <a id="dataset-cdw-tracking"></a>[營建廢棄物移動輸送帶追蹤 (Construction and Demolition Waste Dynamic Tracking Dataset)](https://zenodo.org/records/17447590) — 受控實驗室移動輸送帶採集1630張高解析度營建廢棄物影像。 `實驗／中試` `公開資料入口` `images; models`
@@ -195,6 +222,7 @@
 - <a id="dataset-medical-waste"></a>[醫療廢棄物RGB與立體影像 (Medical-Waste-4.0)](https://zenodo.org/records/7709001) — 醫療廢棄物初分的RGB及雙目影像，含手套、紗布、防護用品等。 `實驗／中試` `公開資料入口` `RGB; stereo images` · [論文 / 相關來源](https://github.com/cnr-isti-silab/Medical-Waste-4.0-Dataset)
 - <a id="dataset-etid"></a>[電子廢棄物識別影像集 (E-Tadweer Image Dataset (ETID))](https://data.mendeley.com/datasets/bndsgcspbx/1) — 整合公開場景電子廢棄物影像及智慧回收終端採集影像，須注意與來源資料重疊。 `混合來源` `公開資料入口` `images`
 - <a id="dataset-global-ewaste"></a>[全球電子廢棄物統計 (Global E-waste Statistics Partnership)](https://globalewaste.org/) — 各國家地區電子廢棄物產生、收集及回收指標，含統計與估算。 `混合來源` `資料平臺` `data portal`
+- <a id="dataset-china-covid-medical"></a>[中國城市COVID-19醫療廢棄物資料 (Chinese city-level COVID-19 medical waste dataset)](https://github.com/logiczhl/COVID-19-Medical-Waste-Dataset) — 343個城市醫療廢棄物產生量、處置能力及疫情檢測等輸入資料；含應急能力估算，非設施即時監測。 `混合來源` `公開資料入口` `XLSX` · [論文 / 相關來源](https://www.nature.com/articles/s41893-025-01550-8)
 
 <a id="environment"></a>
 ## 環境監測與垃圾堆置識別

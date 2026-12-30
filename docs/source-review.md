@@ -12,10 +12,12 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 - China MSWI disclosure portal refers to official emissions reporting; nationwide analytical deposits are separate derived/mixed outputs, not duplicate raw DCS archives.
 - RealWaste: UCI and the author repository display different license notices; resolve before reuse.
 - MM-CDWaste and the 277-city Chinese decarbonization deposit: restricted files, listed for discovery and permission requests, not open downloads.
-- Montevideo: real bin locations but simulated fill. Ohio: version pinned; consult upstream version selector.
+- Montevideo: real bin locations but simulated fill. Ohio: upgraded from v3 to v4; the same dataset is counted once.
 - China landfill-mining: figure/source data, not raw site sampling; upstream version selector available.
 - Excluded the Taman Beringin leachate paper (Zenodo 10036243) and a magnet-recovery candidate (Zenodo 22123519) because standalone data files were not established. The Lapite dumpsite paper (Zenodo 18045009) was excluded for the same reason. Substituted documented pilot SBR, ammonia stripping and neodymium material-flow data.
 - Related links are a paper, mirror, documentation or complementary source; they do not add to the count. Dataset-specific licenses are only recorded when identified; no blanket license applied to upstream materials.
+
+- See [v0.2.0 supplementary source review / 第二轮深度核查](source-review-v0.2.0.md) for evidence, deduplication and pending candidates.
 
 ## Inventory / 资源清单
 
@@ -23,40 +25,55 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | --- | --- | --- | --- | --- |
 | [nyc-tonnage](https://data.cityofnewyork.us/d/ebb7-mvp5) | field | portal | check portal terms | [source](https://www.nyc.gov/site/dsny/resources/statistics/dsny-monthly-curbside-collection.page) |
 | [oecd-municipal](https://www.oecd.org/en/data/indicators/municipal-waste.html) | administrative | portal | check upstream | [source](https://sdmx.oecd.org/public/rest/data/OECD.ENV.EPI,DSD_MUNW@DF_MUNW,/.A.MUNICIPAL.T?startPeriod=2015&dimensionAtObservation=AllDimensions) |
+| [us-landfilled-composition](https://catalog.data.gov/dataset/landfilled-waste-composition-dataset-version-1) | administrative | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1532324) |
+| [england-waste-returns](https://www.gov.uk/guidance/how-to-access-waste-management-data-for-england) | administrative | portal | check portal terms | [source](https://www.data.gov.uk/dataset/b90c23d6-3bf7-4e6d-9d7b-304dc2640c27/2025-waste-data-interrogator) |
 | [what-a-waste](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) | mixed | portal | CC BY 4.0 | [source](https://www.worldbank.org/en/publication/what-a-waste) |
 | [china-industrial](https://doi.org/10.6084/m9.figshare.28504682) | mixed | public | check upstream | [source](https://www.nature.com/articles/s41597-025-05608-2) |
 | [nyc-composition](https://data.cityofnewyork.us/dataset/DSNY-Waste-Characterization-2023-Main-Sort-Results/bpea-2i5q) | mixed | portal | check portal terms | [source](https://www.nyc.gov/site/dsny/resources/statistics/waste-characterization-data.page) |
 | [waste-properties](https://zenodo.org/records/18928774) | mixed | public | check upstream | — |
 | [portugal-bins](https://zenodo.org/records/14988663) | field | public | check upstream | — |
 | [ai4waste](https://github.com/AI4WASTE/Dataset) | field | public | CC BY 4.0 | [source](https://doi.org/10.3390/data11020038) |
+| [streetview-waste](https://streetview-waste.di.ubi.pt/) | field | request | Data access agreement | [source](https://github.com/DiogoJPaulo/StreetView-Waste) |
 | [montevideo](https://data.mendeley.com/datasets/d2pw5j592y/1) | mixed | public | check upstream | — |
 | [spectralwaste](https://zenodo.org/records/10880544) | field | public | check upstream | [source](https://doi.org/10.1109/IROS58592.2024.10801797) |
 | [zerowaste](https://zenodo.org/records/6412647) | field | public | check upstream | [source](https://ai.bu.edu/zerowaste/) |
 | [warp](https://github.com/AIRI-Institute/WaRP) | field | public | check upstream | [source](https://doi.org/10.1016/j.engappai.2023.107542) |
 | [sortwaste](https://github.com/sarainacio/SortWaste) | field | public | check upstream | [source](https://sortwaste.di.ubi.pt/) |
 | [realwaste](https://doi.org/10.24432/C5SS4G) | field | public | conflicting notices; verify upstream | [source](https://github.com/sam-single/realwaste) |
+| [ws2](https://zenodo.org/records/14793518) | field | public | check upstream | [source](https://arxiv.org/abs/2509.06485) |
 | [trashnet](https://github.com/garythung/trashnet) | experimental | public | check upstream | — |
 | [bulky](https://zenodo.org/records/14616139) | experimental | public | check upstream | — |
 | [polymer-spectral](https://zenodo.org/records/14419753) | experimental | public | check upstream | — |
 | [virgin-polymer](https://zenodo.org/records/18641968) | experimental | public | check upstream | — |
+| [weee-rgb-mass](https://doi.org/10.48328/tudatalib-1743) | experimental | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2025.114904) |
+| [thermalrgbtrash](https://doi.org/10.5281/zenodo.20256622) | experimental | public | CC BY 4.0 | [source](https://doi.org/10.3390/s26165017) |
 | [mixed-recyclables](https://zenodo.org/records/10972941) | unspecified | public | check upstream | — |
 | [lujiashan](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) | field | portal | check portal terms; download not tested | [source](https://cstr.cn/16666.11.nbsdc.qdjYXIaE) |
 | [gaoantun](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) | field | portal | check portal terms; download not tested | — |
 | [china-wte-cems](https://xxgk.envsc.cn/) | administrative | portal | check portal terms | [source](https://ljgk.envsc.cn/index.html) |
+| [taiwan-wte-monthly](https://data.gov.tw/dataset/6366) | administrative | portal | Open Government Data License 1.0 | [source](https://data.gov.tw/dataset/123651) |
+| [taiwan-wte-emissions](https://data.gov.tw/dataset/6368) | administrative | portal | Open Government Data License 1.0 | [source](https://data.gov.tw/en/datasets/76757) |
 | [hazwaste-dioxin](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) | experimental | portal | check portal terms | — |
 | [toner-sludge](https://zenodo.org/records/19817367) | experimental | public | check upstream | — |
 | [china-wte-inventory](https://doi.org/10.6084/m9.figshare.30119083) | mixed | public | check upstream | [source](https://www.nature.com/articles/s43247-025-02859-0) |
+| [china-flue-gas-online](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) | mixed | portal | check portal terms | [source](https://www.selectdataset.com/dataset/c0784bae2778f977227c897883a69de0/%E7%83%9F%E6%B0%94%E6%B1%A1%E6%9F%93%E7%89%A9%E6%8E%92%E6%94%BE%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E9%9B%86) |
 | [china-wte-efficiency](https://doi.org/10.6084/m9.figshare.30801542) | derived | public | check upstream | [source](https://www.nature.com/articles/s41467-026-69897-w) |
 | [farm-biogas](https://data.mendeley.com/datasets/gk3f363sfg/1) | field | public | CC BY 4.0 | — |
+| [muscatine-codigestion](https://doi.org/10.25820/data.006715) | field | public | check upstream | [source](https://doi.org/10.1021/acsestengg.3c00435) |
 | [kalbro](https://zenodo.org/records/21079219) | experimental | public | check upstream | — |
 | [agro-ad](https://zenodo.org/records/15691684) | experimental | public | check upstream | [source](https://doi.org/10.1016/j.wmb.2025.100201) |
 | [yeast-ad](https://zenodo.org/records/3461520) | experimental | public | check upstream | — |
 | [compost-manure](https://zenodo.org/records/4763775) | experimental | public | check upstream | — |
 | [northsea-compost](https://zenodo.org/records/17660929) | experimental | public | check upstream | — |
 | [bioplastic-compost](https://zenodo.org/records/4058568) | experimental | public | check upstream | — |
+| [france-industrial-compost](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) | experimental | public | Etalab Open Licence 2.0 | [source](https://doi.org/10.1016/j.biortech.2024.130670) |
 | [ad-emission](https://zenodo.org/records/14165793) | mixed | public | check upstream | — |
+| [etlf-leachate](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) | field | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.wasman.2023.10.001) |
+| [pfas-primary-secondary-leachate](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) | field | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.jhazmat.2025.138705) |
+| [pfas-landfill-liquids](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) | field | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.chemosphere.2023.137903) |
 | [epa-lmop](https://www.epa.gov/lmop/landfill-technical-data) | administrative | portal | check portal terms | — |
-| [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/3) | administrative | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
+| [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/4) | administrative | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
+| [etlf-gas](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) | administrative | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1527938) |
 | [leachate-sbr](https://data.mendeley.com/datasets/269yr8p4ch/2) | experimental | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.jwpe.2024.106895) |
 | [leachate-ammonia](https://data.mendeley.com/datasets/nr56kpzz4s/1) | mixed | public | CC BY 4.0 | — |
 | [us-landfill-methane](https://zenodo.org/records/10642570) | derived | public | check upstream | [source](https://catalog.data.gov/dataset/dataset-for-science-2024-publication) |
@@ -72,11 +89,19 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [pet-mfa](https://catalog.data.gov/dataset/recycling-of-plastics-in-the-united-states-data-for-pet-flows-for-material-flow-analysis-a) | derived | portal | check portal terms | — |
 | [copyrolysis-condensation](https://data.mendeley.com/datasets/46935ny6vz/2) | derived | public | check upstream | — |
 | [neodymium-flows](https://zenodo.org/records/8370118) | model | public | check upstream | — |
+| [zurich-ash-monitoring](https://doi.org/10.1016/j.dib.2020.106261) | field | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2020.07.038) |
+| [poland-fly-ash](https://github.com/MonikaChu/CriticalElementsFlyAshMSWI_SouthernPoland) | field | public | check upstream | [source](https://doi.org/10.3390/pr14193061) |
+| [taiwan-bottom-ash](https://data.moenv.gov.tw/en/dataset/detail/FAC_S_07) | administrative | portal | Open Government Data License | — |
+| [taiwan-flyash-stabilized](https://data.gov.tw/dataset/88283) | administrative | portal | Open Government Data License 1.0 | — |
+| [global-tailings](https://tailing.grida.no/) | administrative | portal | check portal terms | [source](https://tailing.grida.no/about) |
 | [mswi-ash-epma](https://data.mendeley.com/datasets/8prbtpdstm/1) | experimental | public | check upstream | [source](https://doi.org/10.1016/j.hazadv.2026.101134) |
 | [bottom-ash-soil](https://data.mendeley.com/datasets/gkc753r7xm/1) | experimental | public | check upstream | — |
 | [coal-biomass-ash](https://zenodo.org/records/20034038) | experimental | public | check upstream | — |
 | [low-clinker-cement](https://zenodo.org/records/18758773) | experimental | public | check upstream | — |
+| [china-bottom-ash-ctgan](https://github.com/JiayueZZZ1016/BA-CTGAN-ML) | mixed | public | check upstream | — |
 | [flyash-dioxin](https://data.mendeley.com/datasets/btdthtxhp2/1) | derived | public | check upstream | — |
+| [futuram-ash-slag-sludge](https://doi.org/10.5281/zenodo.20340605) | derived | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340926009613) |
+| [beijing-cwd-landfills](https://zenodo.org/records/10686118) | field | public | check upstream | [source](https://doi.org/10.1038/s41597-024-03240-0) |
 | [codd](https://data.mendeley.com/datasets/wds85kt64j/3) | experimental | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2024.02.017) |
 | [recycled-concrete](https://data.mendeley.com/datasets/5wkxzmzwnz/2) | experimental | public | check upstream | — |
 | [cdw-tracking](https://zenodo.org/records/17447590) | experimental | public | check upstream | — |
@@ -86,6 +111,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [medical-waste](https://zenodo.org/records/7709001) | experimental | public | check upstream | [source](https://github.com/cnr-isti-silab/Medical-Waste-4.0-Dataset) |
 | [etid](https://data.mendeley.com/datasets/bndsgcspbx/1) | mixed | public | check upstream | — |
 | [global-ewaste](https://globalewaste.org/) | mixed | portal | check portal terms | — |
+| [china-covid-medical](https://github.com/logiczhl/COVID-19-Medical-Waste-Dataset) | mixed | public | check upstream | [source](https://www.nature.com/articles/s41893-025-01550-8) |
 | [aerialwaste](https://zenodo.org/records/12607190) | field | public | CC BY-NC-ND 4.0; imagery terms | [source](https://github.com/rnt-pmi/AerialWaste) |
 | [taco](https://github.com/pedropro/TACO) | field | public | check upstream | [source](https://zenodo.org/records/3587843) |
 | [uavvaste](https://github.com/PUTvision/UAVVaste) | field | public | check upstream | [source](https://www.mdpi.com/2072-4292/13/5/965) |

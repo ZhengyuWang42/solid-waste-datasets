@@ -14,9 +14,11 @@
         "ja": "発生量予測・計画",
         "dataset_ids": [
           "nyc-tonnage",
-          "what-a-waste",
           "oecd-municipal",
-          "china-industrial"
+          "england-waste-returns",
+          "what-a-waste",
+          "china-industrial",
+          "china-covid-medical"
         ]
       },
       {
@@ -26,6 +28,7 @@
         "tw": "垃圾組成與熱物性分析",
         "ja": "組成・熱物性分析",
         "dataset_ids": [
+          "us-landfilled-composition",
           "nyc-composition",
           "waste-properties",
           "what-a-waste"
@@ -39,6 +42,7 @@
         "ja": "容器充填率・収集需要",
         "dataset_ids": [
           "portugal-bins",
+          "streetview-waste",
           "montevideo"
         ]
       },
@@ -50,6 +54,7 @@
         "ja": "収集車配車・イベント認識",
         "dataset_ids": [
           "ai4waste",
+          "streetview-waste",
           "montevideo"
         ]
       },
@@ -64,6 +69,9 @@
           "warp",
           "sortwaste",
           "spectralwaste",
+          "ws2",
+          "weee-rgb-mass",
+          "thermalrgbtrash",
           "mixed-recyclables"
         ]
       },
@@ -76,10 +84,27 @@
         "dataset_ids": [
           "spectralwaste",
           "realwaste",
+          "ws2",
           "trashnet",
           "bulky",
           "polymer-spectral",
-          "virgin-polymer"
+          "virgin-polymer",
+          "thermalrgbtrash"
+        ]
+      },
+      {
+        "id": "facility-material-flows",
+        "en": "Facility waste flows & capacity planning",
+        "zh": "设施物料流及处理能力规划",
+        "tw": "設施物料流及處理能力規劃",
+        "ja": "施設別物質フロー・処理能力計画",
+        "dataset_ids": [
+          "epa-lmop",
+          "us-landfilled-composition",
+          "taiwan-wte-monthly",
+          "england-waste-returns",
+          "global-tailings",
+          "what-a-waste"
         ]
       }
     ]
@@ -100,7 +125,8 @@
         "dataset_ids": [
           "lujiashan",
           "gaoantun",
-          "toner-sludge"
+          "toner-sludge",
+          "china-flue-gas-online"
         ]
       },
       {
@@ -112,8 +138,10 @@
         "dataset_ids": [
           "gaoantun",
           "china-wte-cems",
+          "taiwan-wte-emissions",
           "hazwaste-dioxin",
-          "toner-sludge"
+          "toner-sludge",
+          "china-flue-gas-online"
         ]
       },
       {
@@ -124,6 +152,7 @@
         "ja": "発電効率・施設比較",
         "dataset_ids": [
           "lujiashan",
+          "taiwan-wte-monthly",
           "china-wte-inventory",
           "china-wte-efficiency"
         ]
@@ -136,6 +165,7 @@
         "ja": "嫌気消化・ガス生成予測",
         "dataset_ids": [
           "farm-biogas",
+          "muscatine-codigestion",
           "kalbro",
           "agro-ad",
           "yeast-ad"
@@ -150,7 +180,8 @@
         "dataset_ids": [
           "compost-manure",
           "northsea-compost",
-          "bioplastic-compost"
+          "bioplastic-compost",
+          "france-industrial-compost"
         ]
       },
       {
@@ -160,10 +191,13 @@
         "tw": "滲濾液產量、處理與滲漏",
         "ja": "浸出水発生量・処理・漏出",
         "dataset_ids": [
+          "etlf-leachate",
+          "pfas-primary-secondary-leachate",
+          "pfas-landfill-liquids",
           "ohio-leachate",
           "leachate-sbr",
-          "leachate-isotopes",
-          "leachate-ammonia"
+          "leachate-ammonia",
+          "leachate-isotopes"
         ]
       },
       {
@@ -174,6 +208,7 @@
         "ja": "埋立地ガス・メタン監視",
         "dataset_ids": [
           "epa-lmop",
+          "etlf-gas",
           "us-landfill-methane",
           "global-hsi-methane",
           "ghgsat-landfill"
@@ -186,8 +221,19 @@
         "tw": "掩埋場開採與區域資源化評估",
         "ja": "埋立地採掘・地域評価",
         "dataset_ids": [
-          "china-landfill-mining",
-          "epa-lmop"
+          "epa-lmop",
+          "china-landfill-mining"
+        ]
+      },
+      {
+        "id": "landfill-thermal",
+        "en": "Elevated-temperature landfill diagnosis",
+        "zh": "填埋场异常升温诊断",
+        "tw": "掩埋場異常升溫診斷",
+        "ja": "埋立地異常昇温診断",
+        "dataset_ids": [
+          "etlf-leachate",
+          "etlf-gas"
         ]
       }
     ]
@@ -220,8 +266,8 @@
         "dataset_ids": [
           "plastic-pyrolysis",
           "co-hydropyrolysis",
-          "copyrolysis-condensation",
-          "sludge-pyrolysis"
+          "sludge-pyrolysis",
+          "copyrolysis-condensation"
         ]
       },
       {
@@ -231,8 +277,11 @@
         "tw": "廢電池與關鍵資源回收",
         "ja": "廃電池・重要資源回収",
         "dataset_ids": [
+          "zurich-ash-monitoring",
+          "poland-fly-ash",
           "battery-blackmass",
           "recycled-cells",
+          "futuram-ash-slag-sludge",
           "neodymium-flows"
         ]
       },
@@ -243,9 +292,15 @@
         "tw": "焚化灰渣表徵與污染控制",
         "ja": "焼却灰の性状・汚染制御",
         "dataset_ids": [
+          "zurich-ash-monitoring",
+          "poland-fly-ash",
+          "taiwan-bottom-ash",
+          "taiwan-flyash-stabilized",
           "mswi-ash-epma",
+          "coal-biomass-ash",
+          "china-bottom-ash-ctgan",
           "flyash-dioxin",
-          "coal-biomass-ash"
+          "futuram-ash-slag-sludge"
         ]
       },
       {
@@ -268,10 +323,28 @@
         "tw": "營建廢棄物分選與資源回收",
         "ja": "建設廃棄物選別・資源回収",
         "dataset_ids": [
+          "beijing-cwd-landfills",
           "codd",
           "cdw-tracking",
           "cdw-stock-flow",
           "mmcdwaste"
+        ]
+      },
+      {
+        "id": "ash-quality",
+        "en": "Ash quality, leaching & stabilization compliance",
+        "zh": "灰渣质量、浸出与稳定化合规",
+        "tw": "灰渣品質、溶出與穩定化合規",
+        "ja": "焼却灰品質・溶出・安定化適合性",
+        "dataset_ids": [
+          "zurich-ash-monitoring",
+          "poland-fly-ash",
+          "taiwan-bottom-ash",
+          "taiwan-flyash-stabilized",
+          "mswi-ash-epma",
+          "china-bottom-ash-ctgan",
+          "flyash-dioxin",
+          "futuram-ash-slag-sludge"
         ]
       }
     ]
@@ -291,7 +364,10 @@
         "ja": "有害廃棄物管理・追跡",
         "dataset_ids": [
           "epa-rcra",
-          "hazwaste-dioxin"
+          "taiwan-flyash-stabilized",
+          "global-tailings",
+          "hazwaste-dioxin",
+          "china-covid-medical"
         ]
       },
       {
@@ -302,6 +378,7 @@
         "ja": "医療・電子廃棄物識別",
         "dataset_ids": [
           "medical-waste",
+          "weee-rgb-mass",
           "etid",
           "global-ewaste"
         ]
@@ -316,7 +393,19 @@
           "aerialwaste",
           "taco",
           "uavvaste",
+          "beijing-cwd-landfills",
           "macroplastics"
+        ]
+      },
+      {
+        "id": "pfas-monitoring",
+        "en": "PFAS and cross-media pollution monitoring",
+        "zh": "PFAS与跨介质污染监测",
+        "tw": "PFAS與跨介質污染監測",
+        "ja": "PFAS・媒体間汚染監視",
+        "dataset_ids": [
+          "pfas-primary-secondary-leachate",
+          "pfas-landfill-liquids"
         ]
       }
     ]
@@ -335,6 +424,7 @@
         "tw": "生命週期清冊與環境效益比較",
         "ja": "LCI・環境効果比較",
         "dataset_ids": [
+          "france-industrial-compost",
           "kiln-coprocess-lca",
           "msw-lci",
           "food-waste-lci",
@@ -350,8 +440,8 @@
         "dataset_ids": [
           "ad-emission",
           "china-city-decarbon",
-          "japan-wte-carbon",
-          "china-wte-efficiency"
+          "china-wte-efficiency",
+          "japan-wte-carbon"
         ]
       }
     ]
