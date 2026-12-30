@@ -1,0 +1,18 @@
+name: Suggest or correct a dataset
+description: Propose a dataset or report an issue with an existing entry.
+body:
+  - type: input
+    attributes:
+      label: Dataset name / 数据集名称
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Original data URL / 原始数据链接
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Description, provenance, access, license, related paper and task / 简介、来源、获取、许可、论文及任务
+    validations:
+      required: true

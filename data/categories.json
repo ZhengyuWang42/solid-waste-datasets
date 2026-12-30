@@ -1,0 +1,14 @@
+[
+ {"id":"stats","en":"Waste generation, composition & inventories","zh":"固废产生量、组分与清单","tw":"固廢產生量、組成與清冊","ja":"廃棄物発生量・組成・インベントリ"},
+ {"id":"collection","en":"Collection, transport & sanitation","zh":"环卫收集、运输与调度","tw":"環衛清運、運輸與調度","ja":"収集・運搬・配車"},
+ {"id":"sorting","en":"Waste identification & intelligent sorting","zh":"固废识别与智能分选","tw":"固廢識別與智慧分選","ja":"廃棄物識別・スマート選別"},
+ {"id":"wte","en":"Incineration & waste-to-energy","zh":"垃圾焚烧与能源化","tw":"垃圾焚化與能源化","ja":"焼却・廃棄物発電"},
+ {"id":"organic","en":"Organic waste, digestion & composting","zh":"有机固废、厌氧消化与堆肥","tw":"有機固廢、厭氧消化與堆肥","ja":"有機性廃棄物・嫌気消化・堆肥化"},
+ {"id":"landfill","en":"Landfills, leachate & landfill mining","zh":"填埋、渗滤液与填埋场资源化","tw":"掩埋、滲濾液與掩埋場資源化","ja":"埋立・浸出水・埋立地採掘"},
+ {"id":"recycling","en":"Material recovery & recycling processes","zh":"资源回收与再生利用工艺","tw":"資源回收與再生利用製程","ja":"資源回収・再生プロセス"},
+ {"id":"residue","en":"Ash, slag & industrial solid residues","zh":"灰渣、炉渣与工业固废","tw":"灰渣、爐渣與工業固廢","ja":"灰・スラグ・産業残渣"},
+ {"id":"construction","en":"Construction & demolition waste","zh":"建筑与拆除垃圾","tw":"營建與拆除廢棄物","ja":"建設・解体廃棄物"},
+ {"id":"hazard","en":"Hazardous, medical & electronic waste","zh":"危险废物、医疗废物与电子废物","tw":"有害廢棄物、醫療廢棄物與電子廢棄物","ja":"有害・医療・電子廃棄物"},
+ {"id":"environment","en":"Environmental monitoring & litter detection","zh":"环境监测与垃圾堆放识别","tw":"環境監測與垃圾堆置識別","ja":"環境監視・不法投棄検出"},
+ {"id":"lca","en":"Life-cycle assessment, material flow & carbon","zh":"生命周期评价、物质流与碳排放","tw":"生命週期評估、物質流與碳排放","ja":"ライフサイクル評価・物質フロー・炭素"}
+]

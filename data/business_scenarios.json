@@ -1,0 +1,359 @@
+[
+  {
+    "id": "upstream",
+    "en": "Source & collection",
+    "zh": "源头与收运",
+    "tw": "源頭與清運",
+    "ja": "発生・収集",
+    "scenarios": [
+      {
+        "id": "generation",
+        "en": "Waste generation forecasting & planning",
+        "zh": "垃圾产生量预测与规划",
+        "tw": "垃圾產生量預測與規劃",
+        "ja": "発生量予測・計画",
+        "dataset_ids": [
+          "nyc-tonnage",
+          "what-a-waste",
+          "oecd-municipal",
+          "china-industrial"
+        ]
+      },
+      {
+        "id": "composition",
+        "en": "Composition & calorific-property analysis",
+        "zh": "垃圾组分与热物性分析",
+        "tw": "垃圾組成與熱物性分析",
+        "ja": "組成・熱物性分析",
+        "dataset_ids": [
+          "nyc-composition",
+          "waste-properties",
+          "what-a-waste"
+        ]
+      },
+      {
+        "id": "bin-fill",
+        "en": "Bin fill level & collection demand",
+        "zh": "垃圾桶满溢预测与清运需求",
+        "tw": "垃圾桶滿溢預測與清運需求",
+        "ja": "容器充填率・収集需要",
+        "dataset_ids": [
+          "portugal-bins",
+          "montevideo"
+        ]
+      },
+      {
+        "id": "routing",
+        "en": "Vehicle routing & collection event recognition",
+        "zh": "环卫车辆调度与收运事件识别",
+        "tw": "環衛車輛調度與清運事件識別",
+        "ja": "収集車配車・イベント認識",
+        "dataset_ids": [
+          "ai4waste",
+          "montevideo"
+        ]
+      },
+      {
+        "id": "conveyor",
+        "en": "Industrial conveyor detection & segmentation",
+        "zh": "工业输送带目标检测与分割",
+        "tw": "工業輸送帶目標偵測與分割",
+        "ja": "産業コンベヤ検出・分割",
+        "dataset_ids": [
+          "zerowaste",
+          "warp",
+          "sortwaste",
+          "spectralwaste",
+          "mixed-recyclables"
+        ]
+      },
+      {
+        "id": "classification",
+        "en": "Waste classification & spectral material identification",
+        "zh": "垃圾分类与光谱材质识别",
+        "tw": "垃圾分類與光譜材質識別",
+        "ja": "分類・分光材質識別",
+        "dataset_ids": [
+          "spectralwaste",
+          "realwaste",
+          "trashnet",
+          "bulky",
+          "polymer-spectral",
+          "virgin-polymer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "treatment",
+    "en": "Treatment & disposal",
+    "zh": "处理处置",
+    "tw": "處理處置",
+    "ja": "処理・処分",
+    "scenarios": [
+      {
+        "id": "wte-control",
+        "en": "Incinerator process modeling & control",
+        "zh": "焚烧炉过程建模与运行优化",
+        "tw": "焚化爐製程建模與運轉最佳化",
+        "ja": "焼却炉プロセスモデル・運転最適化",
+        "dataset_ids": [
+          "lujiashan",
+          "gaoantun",
+          "toner-sludge"
+        ]
+      },
+      {
+        "id": "wte-emissions",
+        "en": "Flue gas & dioxin analysis",
+        "zh": "烟气污染物与二噁英分析",
+        "tw": "煙氣污染物與戴奧辛分析",
+        "ja": "排ガス・ダイオキシン分析",
+        "dataset_ids": [
+          "gaoantun",
+          "china-wte-cems",
+          "hazwaste-dioxin",
+          "toner-sludge"
+        ]
+      },
+      {
+        "id": "wte-performance",
+        "en": "Waste-to-energy efficiency & fleet benchmarking",
+        "zh": "焚烧发电效率与设施对标",
+        "tw": "焚化發電效率與設施對標",
+        "ja": "発電効率・施設比較",
+        "dataset_ids": [
+          "lujiashan",
+          "china-wte-inventory",
+          "china-wte-efficiency"
+        ]
+      },
+      {
+        "id": "digestion",
+        "en": "Anaerobic digestion & biogas prediction",
+        "zh": "厌氧消化与产气预测",
+        "tw": "厭氧消化與產氣預測",
+        "ja": "嫌気消化・ガス生成予測",
+        "dataset_ids": [
+          "farm-biogas",
+          "kalbro",
+          "agro-ad",
+          "yeast-ad"
+        ]
+      },
+      {
+        "id": "compost",
+        "en": "Composting process & product quality",
+        "zh": "堆肥过程及产品质量",
+        "tw": "堆肥製程及產品品質",
+        "ja": "堆肥化・製品品質",
+        "dataset_ids": [
+          "compost-manure",
+          "northsea-compost",
+          "bioplastic-compost"
+        ]
+      },
+      {
+        "id": "leachate",
+        "en": "Leachate volume, treatment & leakage",
+        "zh": "渗滤液产量、处理与渗漏",
+        "tw": "滲濾液產量、處理與滲漏",
+        "ja": "浸出水発生量・処理・漏出",
+        "dataset_ids": [
+          "ohio-leachate",
+          "leachate-sbr",
+          "leachate-isotopes",
+          "leachate-ammonia"
+        ]
+      },
+      {
+        "id": "landfill-gas",
+        "en": "Landfill gas & methane monitoring",
+        "zh": "填埋气与甲烷监测",
+        "tw": "掩埋氣與甲烷監測",
+        "ja": "埋立地ガス・メタン監視",
+        "dataset_ids": [
+          "epa-lmop",
+          "us-landfill-methane",
+          "global-hsi-methane",
+          "ghgsat-landfill"
+        ]
+      },
+      {
+        "id": "landfill-mining",
+        "en": "Landfill mining & regional assessment",
+        "zh": "填埋场开采与区域资源化评估",
+        "tw": "掩埋場開採與區域資源化評估",
+        "ja": "埋立地採掘・地域評価",
+        "dataset_ids": [
+          "china-landfill-mining",
+          "epa-lmop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resources",
+    "en": "Resource recovery",
+    "zh": "资源化利用",
+    "tw": "資源化利用",
+    "ja": "資源回収",
+    "scenarios": [
+      {
+        "id": "plastic",
+        "en": "Plastic recycling & material flows",
+        "zh": "废塑料回收与流向分析",
+        "tw": "廢塑膠回收與流向分析",
+        "ja": "廃プラスチック再生・フロー",
+        "dataset_ids": [
+          "pet-mfa",
+          "oecd-plastic-flows",
+          "plastic-lci"
+        ]
+      },
+      {
+        "id": "pyrolysis",
+        "en": "Pyrolysis yield, kinetics & optimization",
+        "zh": "热解产率、动力学与工艺优化",
+        "tw": "熱解產率、動力學與製程最佳化",
+        "ja": "熱分解収率・反応速度・最適化",
+        "dataset_ids": [
+          "plastic-pyrolysis",
+          "co-hydropyrolysis",
+          "copyrolysis-condensation",
+          "sludge-pyrolysis"
+        ]
+      },
+      {
+        "id": "critical-metals",
+        "en": "Waste batteries & critical resource recovery",
+        "zh": "废电池与关键资源回收",
+        "tw": "廢電池與關鍵資源回收",
+        "ja": "廃電池・重要資源回収",
+        "dataset_ids": [
+          "battery-blackmass",
+          "recycled-cells",
+          "neodymium-flows"
+        ]
+      },
+      {
+        "id": "ash",
+        "en": "Ash characterization & contaminant control",
+        "zh": "焚烧灰渣表征与污染控制",
+        "tw": "焚化灰渣表徵與污染控制",
+        "ja": "焼却灰の性状・汚染制御",
+        "dataset_ids": [
+          "mswi-ash-epma",
+          "flyash-dioxin",
+          "coal-biomass-ash"
+        ]
+      },
+      {
+        "id": "building-materials",
+        "en": "Recycled building materials & performance",
+        "zh": "再生建材配比与性能预测",
+        "tw": "再生建材配比與性能預測",
+        "ja": "再生建材配合・性能予測",
+        "dataset_ids": [
+          "bottom-ash-soil",
+          "low-clinker-cement",
+          "recycled-concrete",
+          "coal-biomass-ash"
+        ]
+      },
+      {
+        "id": "cdw",
+        "en": "Construction waste sorting & material recovery",
+        "zh": "建筑垃圾分选与资源回收",
+        "tw": "營建廢棄物分選與資源回收",
+        "ja": "建設廃棄物選別・資源回収",
+        "dataset_ids": [
+          "codd",
+          "cdw-tracking",
+          "cdw-stock-flow",
+          "mmcdwaste"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "management",
+    "en": "Environment & management",
+    "zh": "环境监测与监管",
+    "tw": "環境監測與監管",
+    "ja": "環境監視・管理",
+    "scenarios": [
+      {
+        "id": "hazard-management",
+        "en": "Hazardous waste oversight & tracking",
+        "zh": "危废申报监管与流向追踪",
+        "tw": "有害廢棄物申報監管與流向追蹤",
+        "ja": "有害廃棄物管理・追跡",
+        "dataset_ids": [
+          "epa-rcra",
+          "hazwaste-dioxin"
+        ]
+      },
+      {
+        "id": "special-sorting",
+        "en": "Medical & e-waste recognition",
+        "zh": "医疗废物与电子废物识别",
+        "tw": "醫療廢棄物與電子廢棄物識別",
+        "ja": "医療・電子廃棄物識別",
+        "dataset_ids": [
+          "medical-waste",
+          "etid",
+          "global-ewaste"
+        ]
+      },
+      {
+        "id": "litter",
+        "en": "Illegal dumping & litter detection",
+        "zh": "违规堆放与散落垃圾识别",
+        "tw": "違規堆置與散落垃圾識別",
+        "ja": "不法投棄・散乱ごみ検出",
+        "dataset_ids": [
+          "aerialwaste",
+          "taco",
+          "uavvaste",
+          "macroplastics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assessment",
+    "en": "Life cycle & systems assessment",
+    "zh": "系统评价与低碳转型",
+    "tw": "系統評估與低碳轉型",
+    "ja": "システム評価・脱炭素",
+    "scenarios": [
+      {
+        "id": "lca",
+        "en": "Life-cycle inventory & environmental comparison",
+        "zh": "生命周期清单与环境效益比较",
+        "tw": "生命週期清冊與環境效益比較",
+        "ja": "LCI・環境効果比較",
+        "dataset_ids": [
+          "kiln-coprocess-lca",
+          "msw-lci",
+          "food-waste-lci",
+          "plastic-lci"
+        ]
+      },
+      {
+        "id": "carbon",
+        "en": "Carbon inventory & decarbonization",
+        "zh": "碳排放清单及减碳路径",
+        "tw": "碳排放清冊及減碳路徑",
+        "ja": "炭素インベントリ・脱炭素経路",
+        "dataset_ids": [
+          "ad-emission",
+          "china-city-decarbon",
+          "japan-wte-carbon",
+          "china-wte-efficiency"
+        ]
+      }
+    ]
+  }
+]
