@@ -298,7 +298,9 @@
           "europe-ad-80",
           "lux-bel-ad-20",
           "nbs-wet-ad",
-          "nbs-food-demo"
+          "nbs-food-demo",
+          "ecotrace-kiambu",
+          "dbfz-biogas-scr"
         ]
       },
       {
@@ -330,7 +332,11 @@
           "leachate-isotopes",
           "nbs-leachate-pfas-ghg",
           "nbs-lanzhou-landfill-control",
-          "quebec-landfill-cover"
+          "quebec-landfill-cover",
+          "epa-landfill-liner",
+          "nl-landfill-in-situ",
+          "chemung-landfill-settlement",
+          "levin-landfill-settlement"
         ]
       },
       {
@@ -347,7 +353,9 @@
           "ghgsat-landfill",
           "nbs-lanzhou-landfill-control",
           "nbs-leachate-pfas-ghg",
-          "nj-landfill-methane"
+          "nj-landfill-methane",
+          "nl-landfill-in-situ",
+          "levin-landfill-settlement"
         ]
       },
       {
@@ -369,7 +377,8 @@
         "ja": "埋立地異常昇温診断",
         "dataset_ids": [
           "etlf-leachate",
-          "etlf-gas"
+          "etlf-gas",
+          "nl-landfill-in-situ"
         ]
       },
       {
@@ -386,7 +395,12 @@
           "nbs-food-demo",
           "nbs-dry-ad",
           "spectralwaste",
-          "ai4waste"
+          "ai4waste",
+          "biogas-incidents-uk",
+          "dbfz-biogas-scr",
+          "ecotrace-kiambu",
+          "biogas-component-methane-loss",
+          "muscatine-codigestion"
         ]
       },
       {
@@ -400,7 +414,13 @@
           "brazil-cdw-landfill-geotech",
           "nbs-lanzhou-landfill-control",
           "global-tailings",
-          "etlf-leachate"
+          "etlf-leachate",
+          "nl-landfill-in-situ",
+          "nl-landfill-cover-wieringermeer",
+          "nl-landfill-ert",
+          "epa-landfill-liner",
+          "chemung-landfill-settlement",
+          "levin-landfill-settlement"
         ]
       },
       {
@@ -437,7 +457,53 @@
         "tw": "掩埋場覆蓋層水量平衡與滲透風險",
         "ja": "埋立地覆土の水収支・浸透リスク",
         "dataset_ids": [
-          "quebec-landfill-cover"
+          "quebec-landfill-cover",
+          "nl-landfill-cover-wieringermeer",
+          "epa-landfill-liner",
+          "nl-landfill-ert"
+        ]
+      },
+      {
+        "id": "ad-high-frequency-monitoring",
+        "en": "AD high-frequency telemetry & anomaly detection",
+        "zh": "厌氧消化高频时序与异常识别",
+        "tw": "厭氧消化高頻時序與異常辨識",
+        "ja": "嫌気性消化の高頻度時系列・異常検知",
+        "dataset_ids": [
+          "muscatine-codigestion",
+          "ecotrace-kiambu",
+          "nbs-dry-ad",
+          "nbs-food-demo"
+        ]
+      },
+      {
+        "id": "equipment-condition-incidents",
+        "en": "Equipment condition, incidents & leakage diagnostics",
+        "zh": "设备状态评估、故障事件与泄漏诊断",
+        "tw": "設備狀態評估、故障事件與逸漏診斷",
+        "ja": "設備状態評価・故障事例・漏洩診断",
+        "dataset_ids": [
+          "ecotrace-kiambu",
+          "biogas-incidents-uk",
+          "dbfz-biogas-scr",
+          "biogas-component-methane-loss",
+          "muscatine-codigestion",
+          "china-wte-efficiency"
+        ]
+      },
+      {
+        "id": "landfill-settlement-survey",
+        "en": "Landfill settlement surveys & subsurface water diagnostics",
+        "zh": "填埋场沉降测量与内部水分诊断",
+        "tw": "掩埋場沉陷量測與內部水分診斷",
+        "ja": "埋立地沈下測量・内部水分診断",
+        "dataset_ids": [
+          "chemung-landfill-settlement",
+          "levin-landfill-settlement",
+          "nl-landfill-in-situ",
+          "nl-landfill-ert",
+          "nl-landfill-cover-wieringermeer",
+          "epa-landfill-liner"
         ]
       }
     ]

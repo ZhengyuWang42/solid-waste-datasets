@@ -22,6 +22,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 
 ## Inventory / 资源清单
 
+- See [v0.6.0 focused engineering review](engineering-operation-review-v0.6.0.md) and [publisher MD5 evidence](../data/file-digest-audit-v0.6.0.json): two equal-digest groups; no independent bytes or complete record-level deduplication.
 - See [v0.5.0 engineering data and digest review](engineering-operation-review-v0.5.0.md) and [file-digest evidence](../data/file-digest-audit-v0.5.0.json).
 - See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.
 - See [dataset roadmap](dataset-roadmap.md).
@@ -92,11 +93,12 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [china-wte-inventory](https://doi.org/10.6084/m9.figshare.30119083) | mixed | mixed | public | check upstream | [source](https://www.nature.com/articles/s43247-025-02859-0) |
 | [china-wte-efficiency](https://doi.org/10.6084/m9.figshare.30801542) | derived | compiled | public | check upstream | [source](https://www.nature.com/articles/s41467-026-69897-w) |
 | [nbs-wte-200-facilities](https://www.nbsdc.cn/general/dataDetail?id=64edc8fcbb16e07753c357b0&type=1) | derived | compiled | request | check upstream | — |
-| [farm-biogas](https://data.mendeley.com/datasets/gk3f363sfg/1) | field | operational_timeseries | public | CC BY 4.0 | — |
+| [farm-biogas](https://data.mendeley.com/datasets/gk3f363sfg/1) | field | mixed | public | CC BY 4.0 | — |
 | [muscatine-codigestion](https://doi.org/10.25820/data.006715) | field | operational_timeseries | public | check upstream | [source](https://doi.org/10.1021/acsestengg.3c00435) |
 | [china-food-ad-7](https://github.com/yedeng-lab/Phylogeny-of-Methanogenic-Genes-in-Anaerobic-Digestion) | field | field_observation | public | check upstream | [source](https://doi.org/10.1093/ismejo/wrag083) |
 | [europe-ad-80](https://link.springer.com/article/10.1186/s13068-024-02525-1) | field | field_observation | public | CC0 for article data unless otherwise stated | [source](https://doi.org/10.1186/s13068-024-02525-1) |
 | [lux-bel-ad-20](https://link.springer.com/article/10.1186/s13068-018-1195-8) | field | field_observation | public | check upstream | [source](https://doi.org/10.1186/s13068-018-1195-8) |
+| [ecotrace-kiambu](https://zenodo.org/records/23414472) | field | operational_timeseries | public | CC BY 4.0 | [source](https://github.com/ghe-bomad/ecotrace-pilot-data-kiambu/tree/v1.1.1) |
 | [kalbro](https://zenodo.org/records/21079219) | experimental | engineering_trial | public | check upstream | — |
 | [agro-ad](https://zenodo.org/records/15691684) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.wmb.2025.100201) |
 | [yeast-ad](https://zenodo.org/records/3461520) | experimental | lab_experiment | public | check upstream | — |
@@ -106,8 +108,11 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [france-industrial-compost](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) | experimental | engineering_trial | public | Etalab Open Licence 2.0 | [source](https://doi.org/10.1016/j.biortech.2024.130670) |
 | [nbs-dry-ad](https://www.nbsdc.cn/general/dataDetail?id=67fb650f195d265448044b96&type=1) | experimental | engineering_trial | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.iHKoCX4U) |
 | [nbs-wet-ad](https://www.nbsdc.cn/general/dataDetail?id=67fb6512195d265448044b9e&type=1) | experimental | engineering_trial | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.Qt5nmW6A) |
+| [dbfz-biogas-scr](https://data.mendeley.com/datasets/tfzxxfsdt6/1) | experimental | engineering_trial | public | CC BY 4.0 | — |
 | [ad-emission](https://zenodo.org/records/14165793) | mixed | mixed | public | check upstream | — |
 | [nbs-food-demo](https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1) | mixed | mixed | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.sLmUONDB) |
+| [biogas-component-methane-loss](https://zenodo.org/records/7474206) | mixed | mixed | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.wasman.2022.12.012) |
+| [biogas-incidents-uk](https://data.mendeley.com/datasets/znffspfdbk/1) | derived | compiled | public | CC BY 4.0 | [source](https://openresearch.surrey.ac.uk/esploro/outputs/dataset/Historical-Incidents-data-Interpretation/991154295102346) |
 | [etlf-leachate](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.wasman.2023.10.001) |
 | [pfas-primary-secondary-leachate](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.jhazmat.2025.138705) |
 | [pfas-landfill-liquids](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.chemosphere.2023.137903) |
@@ -115,17 +120,23 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [nanjing-flyash-landfill](https://data.mendeley.com/datasets/w9bytmcp6v/2) | field | field_observation | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.enggeo.2019.04.019) |
 | [quebec-landfill-cover](https://zenodo.org/records/10582140) | field | field_observation | public | check upstream | [source](https://doi.org/10.1002/hyp.70119) |
 | [nj-landfill-methane](https://doi.org/10.5061/dryad.ghx3ffc34) | field | field_observation | request | CC0 1.0 | [source](https://doi.org/10.1021/acs.est.5c16757) |
+| [nl-landfill-cover-wieringermeer](https://research.tudelft.nl/en/datasets/dataset-of-measurements-of-a-lysimeter-containg-a-landfill-cover-/) | field | engineering_trial | portal | check upstream | [source](https://doi.org/10.1016/j.wasman.2024.07.002) |
 | [epa-lmop](https://www.epa.gov/lmop/landfill-technical-data) | administrative | regulatory_records | portal | check portal terms | — |
 | [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/4) | administrative | regulatory_records | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
 | [etlf-gas](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) | administrative | regulatory_records | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1527938) |
+| [chemung-landfill-settlement](https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R8/08D04_Chemung_County_Area_3_cdd_R8_2024.2025-02-28.AR.pdf) | administrative | operational_reports | public | check upstream | — |
+| [levin-landfill-settlement](https://www.horowhenua.govt.nz/Growth-Projects/Projects/Levin-Landfill) | administrative | operational_reports | portal | check upstream | — |
 | [leachate-sbr](https://data.mendeley.com/datasets/269yr8p4ch/2) | experimental | engineering_trial | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.jwpe.2024.106895) |
 | [leachate-ammonia](https://data.mendeley.com/datasets/nr56kpzz4s/1) | mixed | mixed | public | CC BY 4.0 | — |
 | [nbs-leachate-pfas-ghg](https://www.nbsdc.cn/general/dataDetail?id=69dbc189f175606608ebb481&type=1) | mixed | mixed | request | check upstream | [source](https://cstr.cn/16666.11.nbsdc.OsWf2pDi) |
+| [nl-landfill-in-situ](https://research.tudelft.nl/en/datasets/research-data-supporting-the-phd-dissertation-landfill-response-t/) | mixed | mixed | portal | check upstream | [source](https://doi.org/10.4233/uuid:0c8dd8ff-f5cb-4b15-bd9a-1c9252f0c9e5) |
+| [nl-landfill-ert](https://research.tudelft.nl/en/datasets/data-and-scripts-underlying-the-manuscript-quantifying-water-cont/) | mixed | mixed | portal | check upstream | [source](https://doi.org/10.1029/2025GL117384) |
 | [us-landfill-methane](https://zenodo.org/records/10642570) | derived | compiled | public | check upstream | [source](https://catalog.data.gov/dataset/dataset-for-science-2024-publication) |
 | [global-hsi-methane](https://zenodo.org/records/13643544) | derived | compiled | public | check upstream | [source](https://doi.org/10.1021/acs.est.4c14196) |
 | [ghgsat-landfill](https://zenodo.org/records/16641834) | derived | compiled | public | check upstream | [source](https://www.nature.com/articles/s41586-025-09683-8) |
 | [china-landfill-mining](https://zenodo.org/records/17068980) | derived | compiled | public | check upstream | — |
 | [leachate-isotopes](https://data.mendeley.com/datasets/bmf3snst4p/1) | derived | compiled | public | CC BY 4.0 | — |
+| [epa-landfill-liner](https://catalog.data.gov/dataset/head-on-liner-raw-data) | derived | compiled | public | EPA ScienceHub license (see provider) | [source](https://doi.org/10.1061/joeedu.eeeng-7218) |
 | [plastic-pyrolysis](https://data.mendeley.com/datasets/zjkmpf5hfz/3) | experimental | lab_experiment | public | check upstream | — |
 | [co-hydropyrolysis](https://data.mendeley.com/datasets/6xb48vg9rb/1) | experimental | lab_experiment | public | check upstream | — |
 | [battery-blackmass](https://zenodo.org/records/14918160) | experimental | lab_experiment | public | check upstream | — |

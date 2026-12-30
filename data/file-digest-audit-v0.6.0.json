@@ -1,0 +1,200 @@
+{
+  "version": "v0.6.0",
+  "review_date": "2026-12-30",
+  "scope": "Publisher-listed file objects only; no independent bytes, no unpacking or record-level deduplication.",
+  "files": [
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Glossary.csv",
+      "algorithm": "md5",
+      "digest": "37d36bbf21a5ec651cf1459dc220804c",
+      "publisher_size": "2.7 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2022_supplement.zip",
+      "algorithm": "md5",
+      "digest": "69c875796ac9c27eea1c95a84f9f1f02",
+      "publisher_size": "16.7 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2023_data.csv",
+      "algorithm": "md5",
+      "digest": "d35a0df634b1000bb936eee46aa7a3cb",
+      "publisher_size": "138.5 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2023_data_v2.csv",
+      "algorithm": "md5",
+      "digest": "d35a0df634b1000bb936eee46aa7a3cb",
+      "publisher_size": "138.5 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2023_R_code.Rmd",
+      "algorithm": "md5",
+      "digest": "fd31bc06ed0aecdcdfe22e7ff7cfbcd5",
+      "publisher_size": "4.0 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2023_supplement.zip",
+      "algorithm": "md5",
+      "digest": "c21be54cb27d278b0138e982b544da87",
+      "publisher_size": "15.8 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474131",
+      "path": "Wechselberger_et_al_2023_supplement_v2.zip",
+      "algorithm": "md5",
+      "digest": "9fe35171112d3df24ca0226bb3288925",
+      "publisher_size": "15.8 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474206",
+      "path": "Glossary.csv",
+      "algorithm": "md5",
+      "digest": "37d36bbf21a5ec651cf1459dc220804c",
+      "publisher_size": "2.7 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474206",
+      "path": "Wechselberger_et_al_2023_data.csv",
+      "algorithm": "md5",
+      "digest": "d35a0df634b1000bb936eee46aa7a3cb",
+      "publisher_size": "138.5 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474206",
+      "path": "Wechselberger_et_al_2023_R_code.Rmd",
+      "algorithm": "md5",
+      "digest": "47c53939bc683071d8cb35a0db41b430",
+      "publisher_size": "4.0 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "release_url": "https://zenodo.org/records/7474206",
+      "path": "Wechselberger_et_al_2023_supplement.zip",
+      "algorithm": "md5",
+      "digest": "cd69fe54b32bc5dfed9d159e6e5adcbe",
+      "publisher_size": "16.7 kB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    },
+    {
+      "dataset_id": "ecotrace-kiambu",
+      "release_url": "https://zenodo.org/records/23414472",
+      "path": "ghe-bomad/ecotrace-pilot-data-kiambu-v1.1.1.zip",
+      "algorithm": "md5",
+      "digest": "2af6101144cb6da206f52749995e00fa",
+      "publisher_size": "142.2 MB",
+      "source": "publisher_file_listing",
+      "independent_sha256": null
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "digest": "37d36bbf21a5ec651cf1459dc220804c",
+      "occurrences": [
+        {
+          "release_url": "https://zenodo.org/records/7474131",
+          "path": "Glossary.csv"
+        },
+        {
+          "release_url": "https://zenodo.org/records/7474206",
+          "path": "Glossary.csv"
+        }
+      ],
+      "preferred": {
+        "release_url": "https://zenodo.org/records/7474206",
+        "path": "Glossary.csv"
+      }
+    },
+    {
+      "digest": "d35a0df634b1000bb936eee46aa7a3cb",
+      "occurrences": [
+        {
+          "release_url": "https://zenodo.org/records/7474131",
+          "path": "Wechselberger_et_al_2023_data.csv"
+        },
+        {
+          "release_url": "https://zenodo.org/records/7474131",
+          "path": "Wechselberger_et_al_2023_data_v2.csv"
+        },
+        {
+          "release_url": "https://zenodo.org/records/7474206",
+          "path": "Wechselberger_et_al_2023_data.csv"
+        }
+      ],
+      "preferred": {
+        "release_url": "https://zenodo.org/records/7474206",
+        "path": "Wechselberger_et_al_2023_data.csv"
+      }
+    }
+  ],
+  "counts": {
+    "file_objects": 12,
+    "distinct_md5": 9,
+    "duplicate_groups": 2,
+    "redundant_occurrences": 3,
+    "independent_sha256": 0
+  },
+  "family_decisions": [
+    {
+      "dataset_id": "biogas-component-methane-loss",
+      "decision": "Use latest 7474206 only; v2 companion, two exact publisher MD5 duplicate groups. ZIP is a bundle; contents not unpacked. Possible overlap with ad-emission (14165793); do not sum independent measurements."
+    },
+    {
+      "dataset_id": "ecotrace-kiambu",
+      "decision": "One dataset family for Zenodo version 1.1.1 and same GitHub release. No byte comparison of GitHub trees or ZIP members."
+    },
+    {
+      "dataset_id": "chemung-landfill-settlement",
+      "decision": "One report family; repeated historical tables keyed by benchmark and survey date. Not yet extracted/row-deduplicated."
+    },
+    {
+      "dataset_id": "levin-landfill-settlement",
+      "decision": "One annual compliance report family; keep original and post-recap surveys separate; no raw hashes."
+    },
+    {
+      "dataset_id": "nl-landfill-in-situ",
+      "decision": "One chapter 3–5 dissertation release covering three pilots; separate cover lysimeter experiment measured different processes. Possible shared site/weather, no independent hashes."
+    },
+    {
+      "dataset_id": "biogas-incidents-uk",
+      "decision": "One Mendeley DOI and Surrey mirror, PDF bytes not compared."
+    }
+  ]
+}

@@ -31,7 +31,7 @@ flowchart TD
   I --> J[工程验证与AI应用反馈 / Application feedback]
 ```
 
-The six roadmap areas are conceptual lenses. The existing [technical taxonomy](../data/categories.json) (12 categories) and [task index](../data/business_scenarios.json) (43 scenarios as of v0.5.0) remain the operational machine-readable indexes; no resource is duplicated simply because it supports multiple areas.
+The six roadmap areas are conceptual lenses. The existing [technical taxonomy](../data/categories.json) (12 categories) and [task index](../data/business_scenarios.json) (46 scenarios as of v0.6.0) remain the operational machine-readable indexes; no resource is duplicated simply because it supports multiple areas.
 
 ## 2. Business scenarios and target data / 业务场景与目标数据
 
@@ -86,3 +86,11 @@ The six roadmap areas are conceptual lenses. The existing [technical taxonomy](.
 - [Actual collection events](https://data.gov.lt/datasets/3897/) and [vehicle GPS](https://data.gov.lt/datasets/2918/): align asset and event keys, actual versus scheduled service and sensor timestamps.
 - [Landfill cover monitoring](https://zenodo.org/records/10582140): pair infiltration and meteorology; settlement, slope and pore-pressure instrumentation remain gaps.
 - [Food-waste monitoring platform](https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1): seek historian, equipment identifiers, alarm/failure and maintenance logs, not just software screenshots. Access restricted; failure labels not verified. See [verification review](engineering-operation-review-v0.5.0.md).
+
+
+### v0.6.0 targeted gaps / 专项工程数据缺口
+
+- Predictive maintenance: connect real equipment state/fault observations to maintenance work orders and lifetime; [ecoTrace](https://zenodo.org/records/23414472) provides minute telemetry and a real sensor-firmware fault but is household scale. [UK incidents](https://data.mendeley.com/datasets/znffspfdbk/1) provide incident interpretations, not raw sensor traces.
+- AD: [Muscatine](https://doi.org/10.25820/data.006715) is full-scale municipal co-digestion (minute SCADA, not a dedicated food-waste facility). Dedicated second-level food-waste historian remains a priority gap.
+- Landfill safety: combine settlement surveys, internal moisture/ERT, cover drainage, leachate and pore pressure, e.g. [Chemung annual report](https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R8/08D04_Chemung_County_Area_3_cdd_R8_2024.2025-02-28.AR.pdf), [Wieringermeer cover trial](https://doi.org/10.4121/1900C71A-9980-4848-81BB-6815E4478B2C) and [ERT measurements](https://doi.org/10.4121/3D08EE40-04F3-4B8F-94C1-018090AD2A09); ensure monitoring point IDs and survey baselines. Continuous pore-pressure/displacement plus failure annotation is still an identified gap.
+- [v0.6.0 review](engineering-operation-review-v0.6.0.md): evidence, file-family decisions and pending literature.

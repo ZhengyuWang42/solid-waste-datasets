@@ -80,3 +80,8 @@ The canonical data file preserves separate `provenance` and `access` fields; `re
 ## v0.5.0 file-digest evidence / 文件校验凭据
 
 [File-level digest manifest](../data/file-digest-audit-v0.5.0.json) records dataset ID, source path, byte length where exposed, algorithm, publisher digest, independent SHA-256 where retrieved, and observed tabular dimensions where checked. Git blob SHA-1 includes the Git object header and is not interchangeable with raw-file SHA-1 or MD5. Comparisons are made only within the same algorithm; a different hash does not exclude semantically duplicate or reformatted data. See [engineering review](engineering-operation-review-v0.5.0.md).
+
+
+### v0.6.0 verification evidence
+
+[data/file-digest-audit-v0.6.0.json](../data/file-digest-audit-v0.6.0.json) records publisher MD5 by release URL and path, publisher-displayed size, repeated hash groups, preferred occurrence and source-family decisions. Independent SHA-256 is null for all new audited objects. Current-release file count includes published ZIP bundles but never multiplies catalog or measurement counts. Survey benchmark counts, event counts and engineered rows are identified explicitly in textual metadata, not interpreted as independently confirmed tabular rows. Earlier v0.5.0 digest manifest remains historical.

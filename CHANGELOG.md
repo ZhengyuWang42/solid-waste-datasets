@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.0 — 2026-12-30
+
+- Added 10 distinct source families (147 → 157) across equipment condition/events, biogas telemetry, landfill settlement, cover seepage, ERT and liner performance. Retained 12 technical categories; expanded 43 → 46 scenarios.
+- Prioritized field and official engineering records and journal-linked deposits; distinguished household biogas from dedicated food-waste factory SCADA, incident documents and discrete tests from failure/RUL series, and survey reports from continuous instruments.
+- Enriched Muscatine minute-level SCADA with period, 25 source tags and 500,884 reported minute observations, plus the derived record count; clarified farm digester cadence and existing whole-site methane emission overlap.
+- Followed the EvEmBi latest-version link, grouping 7474131/7474206 and comparing 12 publisher MD5 file objects across these releases and ecoTrace: 2 duplicate groups / 3 redundant occurrences, no newly independently downloaded or hashed binary files. Grouped annual reports and mirrors conservatively; no claim of full archive or row-level deduplication.
+- Published [focused engineering review and deferred journal leads](docs/engineering-operation-review-v0.6.0.md) and [digest evidence](data/file-digest-audit-v0.6.0.json). Updated four READMEs, CSV/JSON, task index, roadmap, source review, data dictionary and generator validation.
+
 ## v0.5.0 — 2026-12-30
 
 - Added 9 distinct catalog resources (138 → 147): 5 journal-linked full-scale or field-monitoring studies, 2 NBS food-waste source families, and 2 official real collection/GPS resources. Retained 12 technical categories; expanded 40 → 43 business scenarios.
