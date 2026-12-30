@@ -37,3 +37,42 @@
 | license, verification, notes | Upstream rights label, evidence level, access limitations and uncertainty |
 
 See [DCS/CEMS source review](wte-dcs-cems-review.md). The generator validates catalog joins, unique publisher identifiers and reports; raw file validation is not claimed.
+
+## v0.4.0 metadata extension / 工程与采样元数据
+
+All catalog rows retain the original fields and carry the following flat columns. JSON uses `null` and CSV uses an empty cell for unknown or inapplicable values. Values with units, date ranges, multi-facility counts or qualifiers are text except `file_count` (integer). The raw files have not been generally downloaded; what the publisher describes is not a recomputed statistic.
+
+| Field | Meaning / 含义 |
+| --- | --- |
+| data_kind | Operational data type distinct from origin / 数据类型，与来源独立 |
+| sampling_period | Observed, experimental or reported period/age range (when known) / 采样、观测或统计时间跨度 |
+| acquisition_interval | Original raw acquisition/transfer interval and qualifiers, not necessarily the released timestep / 原始采集或传输间隔 |
+| released_interval | Released timestep or aggregation interval; may differ from raw sampling / 发布采样或聚合间隔 |
+| reporting_interval | Reporting or update cadence, not sensor rate / 报告或更新周期 |
+| engineering_scale | Documented equipment capacity, facility count or trial scale / 工程规模、设施范围 |
+| variable_count | Provider-reported feature/variable count or measurement-point description / 变量或测点数量 |
+| record_count | Provider-reported samples/records, with unit; counts may have overlapping samples / 记录或样本数 |
+| archive_size, file_count | Published archive size and file count (including documentation); for grouped sources primary archive only / 发布档案大小及文件数，系列仅主档，不累加 |
+| paper_doi, dataset_doi | DOI for associated **article** vs **data deposit**, without DOI URL prefix; known only / 论文 DOI 与数据集 DOI 分列，不把存储 DOI 误作论文 DOI |
+| publisher_id | Provider persistent identifier, e.g., CSTR / 发布方持久标识 |
+| campaign_id | Research/project/site overlap indicator; may be a conservative group rather than confirmed identical campaign / 项目、采样活动或潜在重叠关联标识 |
+| companion_urls | Semicolon + space separated URLs for companion releases, not counted separately / 关联数据入口 |
+| dedup_status | `catalog_only`, `directory_reviewed`, `family_grouped`, `pending_file_hashes` (reserved `hash_verified` requires actual reviewed file evidence) / 去重证据级别 |
+| metadata_note | Provenance of added fields, review limitations and important qualifiers / 元数据证据及限制 |
+
+### data_kind vocabulary
+
+| Value | Meaning |
+| --- | --- |
+| operational_timeseries | Real operation or sensor/event telemetry, including processed released series; not necessarily full-scale |
+| operational_reports | Real operating ledgers, plant reports, acceptance documentation where appropriate; not assumed continuous |
+| field_observation | Physical site sampling, imaging, surveys, geotechnical monitoring |
+| regulatory_records | Regulatory, administrative or municipal operational reporting data |
+| lab_experiment | Controlled material / laboratory measurements |
+| engineering_trial | Pilot, industrial experiment or field equipment test, not routine operation |
+| model_simulation | Modeled inventory, simulation or estimates; not measured plant telemetry |
+| compiled | Derived or compiled records, e.g., publication and literature synthesis |
+| mixed | More than one data type and/or measured + simulated components |
+| unverified | Data acquisition type not established |
+
+The canonical data file preserves separate `provenance` and `access` fields; `request` includes repositories requiring login/application before the file delivery workflow. See [roadmap](dataset-roadmap.md), [deduplication review](deduplication-v0.4.0.md) and [NBS file evidence inventory](../data/nbs-file-audit.json).

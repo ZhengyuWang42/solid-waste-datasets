@@ -1,0 +1,81 @@
+# Solid waste high-quality dataset roadmap / 固体废弃物高质量数据集建设路径
+
+This is a **proposed, non-official** roadmap for this catalog, synthesized from public standards, guidance and documented research, rather than a claim that every dataset or AI-ready collection already exists.
+
+本文件依据国内外公开标准、行业资料、数据资源与工程业务，提出固体废弃物高质量数据集建设建议。**这是本项目归纳的建议路径，不是官方发布的统一目录。** 技术分类用于唯一收录，业务场景用于跨类别检索，不等同于独立样本计数。
+
+## 1. Roadmap / 建设路径
+
+```mermaid
+flowchart TD
+  A[固体废弃物业务全链条 / Solid waste lifecycle]
+  A --> B[源头与环卫收运]
+  A --> C[智能分类与分选]
+  A --> D[处理与安全处置]
+  A --> E[资源化利用]
+  A --> F[环境与监管]
+  A --> G[低碳与综合运营]
+  B --> B1[产生量、投放称重、清运、转运、保洁]
+  C --> C1[RGB/NIR、输送带、分选质量、设备]
+  D --> D1[焚烧DCS/CEMS、厌氧/堆肥、填埋安全]
+  E --> E1[再生材料、灰渣、建筑与工业固废]
+  F --> F1[危废联单、非法倾倒、污染物、恶臭]
+  G --> G1[物质流、能耗、碳、成本、绩效]
+  B1 --> H[标准化元数据与数据质量评估 / Data quality]
+  C1 --> H
+  D1 --> H
+  E1 --> H
+  F1 --> H
+  G1 --> H
+  H --> I[数据发布、版本与溯源 / FAIR-oriented release]
+  I --> J[工程验证与AI应用反馈 / Application feedback]
+```
+
+The six roadmap areas are conceptual lenses. The existing [technical taxonomy](../data/categories.json) (12 categories) and [task index](../data/business_scenarios.json) (40 scenarios as of v0.4.0) remain the operational machine-readable indexes; no resource is duplicated simply because it supports multiple areas.
+
+## 2. Business scenarios and target data / 业务场景与目标数据
+
+| Area / 板块 | Desired collections / 数据集建设方向 | Existing starting resources (not exhaustive) |
+| --- | --- | --- |
+| Source & sanitation / 源头与环卫 | Waste composition, household/community classification, RFID mass, bin fill, vehicle dispatch, cleaning and transfer, weighbridge receipts | [Community digital supervision](https://www.nbsdc.cn/general/dataDetail?id=66bca1e5195d262dd2a08c16&type=1), [Korean RFID](https://www.data.go.kr/data/15127528/fileData.do), [SweepNYC](https://data.cityofnewyork.us/d/c23c-uwsm), [AI4WASTE](https://github.com/AI4WASTE/Dataset) |
+| Sorting / 智能分选 | Optical/NIR/hyperspectral, segmentation, contamination and purity, belt throughput, robotics, motor failure | [SpectralWaste](https://zenodo.org/records/10880544), [ZeroWaste](https://zenodo.org/records/6412647), [community equipment test](https://www.nbsdc.cn/general/dataDetail?id=675f82bb195d2602b17dabdf&type=1) |
+| Treatment / 处理与安全处置 | Furnace DCS and CEMS alignment, pollutant emissions, heat value, feed characteristics, digestion, composting, landfill gas, leachate, settlement/slope/cover, alarms | [WtE focused review](wte-dcs-cems-review.md), [Muscatine SCADA](https://doi.org/10.25820/data.006715), [Lanzhou site control](https://www.nbsdc.cn/general/dataDetail?id=64edc5bbbb16e07753c33dc9&type=1), [Nanjing fly ash geotechnical data](https://data.mendeley.com/datasets/w9bytmcp6v/2) |
+| Recovery / 资源化利用 | Recycled product quality, process yield, metallurgy, plastics, batteries, ash/leaching, recycled aggregates, construction and industrial residues | [Jiaxing characterization](https://www.nbsdc.cn/general/dataDetail?id=66606fc9195d266d328f4376&type=1), [demolition/recycled products](https://www.nbsdc.cn/general/dataDetail?id=6a96f68cf17560735848d365&type=1), [Zurich ash](https://doi.org/10.1016/j.dib.2020.106261) |
+| Environmental management / 环境与监管 | Hazardous waste manifests, transfer chain, site imagery/verified locations, enforcement and cleanup, pollutant tracing, leachate PFAS and odor | [EPA e-Manifest](https://rcrapublic.epa.gov/rcra-public-export/?outputType=CSV), [Taizhou](https://data.mendeley.com/datasets/353mxrnnjz/1), [LA cleanup](https://catalog.data.gov/dataset/lasan-solid-resources-abandoned-waste-collection-activity), [leachate PFAS/greenhouse gas family](https://www.nbsdc.cn/general/dataDetail?id=69dbc189f175606608ebb481&type=1) |
+| Evaluation / 低碳与运营 | Material flow, capacity and load, per-tonne cost, energy, carbon and environmental lifecycle, O&M cost | [NYC facility flows](https://data.cityofnewyork.us/City-Government/DSNY-Disposal-Facilities-Used-by-Year/6r9j-qrwz/about_data), [200 MSWI facilities](https://www.nbsdc.cn/general/dataDetail?id=64edc8fcbb16e07753c357b0&type=1), [Japan facility survey](https://www.e-stat.go.jp/stat-search/files?cycle=7&layout=datalist&tclass1=000001245404&tclass2=000001245405&toukei=00650101&tstat=000001245431) |
+
+**Priority research gaps / 优先建设缺口:** Full-scale, synchronised operation and maintenance/failure logs; transfer-station minute/hourly weighbridge data; continuous gas/settlement/slope alarms; high-frequency AD operational data; plant-level product quality and mass/energy balance. Existing acceptance tests, inventories, field samples or management reports are useful proxies but are not substitutes for the corresponding continuous telemetry.
+
+## 3. Chinese public references / 国内参考文件
+
+| Document | Role in this roadmap | Official source |
+| --- | --- | --- |
+| 城镇环卫收运数字化信息系统建设与运维规范 DB3307/T 143—2025 | 环卫收运数字化架构、基础数据、业务系统与运维；参考第5章总体架构 | [PDF](https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3582/site/attach/0/46a37eb7d6514a94a2d8fd376acf065d.pdf) |
+| 固体废物信息化管理通则（2024年版） | 固废产生、贮存、转移、利用处置的信息管理 | [生态环境部固管中心](https://www.meescc.cn/zhxx/tzgg/202407/t20240705_1080942.shtml) |
+| 城市环境卫生基础数据 DB4401/T 250—2024 | 城市环卫基础数据组织 | [国家标准信息公共服务平台](https://std.samr.gov.cn/db/search/stdDBDetailed?id=14C7AFCBB5B45389E06397BE0A0A3D7D) |
+| 社区厨余垃圾收运数据智能采集规范 DB4401/T 249—2024 | 智能采集、称重与清运数据 | [国家标准信息公共服务平台](https://std.samr.gov.cn/db/search/stdDBDetailed?id=14C7AFCBB5B35389E06397BE0A0A3D7D) |
+| 固体废物分类与代码目录、固体废物污染环境防治信息发布指南 | 分类、代码及公开信息框架 | [生态环境部](https://www.mee.gov.cn/ywgz/gtfwyhxpgl/gtfw/202404/t20240403_1070030.shtml) |
+| “无废城市”建设项目指导目录（2025年） | 业务场景和工程建设项目参考，不是公开数据集目录 | [生态环境部固管中心](https://www.meescc.cn/zhxx/tzgg/202412/t20241216_1098647.shtml) |
+| 上海市生活垃圾智慧收运线路建设工作指引（2025版试行） | 收运线路、智能称重、作业监督；公开报道，非完整标准原文 | [上海市政府报道](https://www.shanghai.gov.cn/nw31406/20251209/bab92ca65cb14287b9721aca7f06e7a0.html) |
+| 江苏省固体废物AI应用研究专题研讨会（2026年） | 遥感、电子标签、非现场监管等高质量数据集建设方向；会议报道，非正式目录 | [江苏省生态环境厅](https://sthjt.jiangsu.gov.cn/art/2026/10/26/art_84029_11848047.html) |
+| 固定污染源“一套数”建设有关成果 | 跨监管系统数据标准化与统一要素思路；报道 | [生态环境部信息中心](https://www.eicmee.cn/zxdt/202612/t20261201_1188021.html) |
+| 智慧环卫数字化平台建设探讨 | 上海环境卫生工程设计院报告，运营与监管平台参考；行业报道 | [报告介绍](https://www.solidwaste.com.cn/news/359162.html) |
+| 高质量数据集建设有关政策 | 场景牵引、供需对接、质量反馈参考 | [国家数据局](https://www.nda.gov.cn/sjj/zwgk/zcfb/0608/20260608172117399715004_pc.html) |
+
+## 4. International references / 国际参考
+
+| Reference | Application | Source |
+| --- | --- | --- |
+| UN-Habitat Waste Wise Cities Tool (WaCT) | Household waste survey, collection, recovery chain and controlled facility assessment; field data collection methodology, not a ready-made training corpus | [Publication](https://unhabitat.org/knowledge/publications/waste-wise-cities-tool) · [PDF](https://unhabitat.org/sites/default/files/2021-10/Waste%20wise%20cities%20tool%20-%20EN%2013.pdf) |
+| US EPA RCRA electronic manifest system | Waste shipment, transporter, receiving facility, waste code and manifest linkage, disclosure rules | [EPA e-Manifest](https://www.epa.gov/e-manifest/learn-about-hazardous-waste-electronic-manifest-system-e-manifest) |
+| Japan General Waste Treatment Survey | Facility-level annual infrastructure and treatment capacity data | [e-Stat facility tables](https://www.e-stat.go.jp/stat-search/files?cycle=7&layout=datalist&tclass1=000001245404&tclass2=000001245405&toukei=00650101&tstat=000001245431) |
+| World Bank What a Waste | Cross-country waste indicators, urban waste survey and comparisons | [Global Database](https://datacatalog.worldbank.org/search/dataset/0039597/what-a-waste-global-database) |
+
+## 5. Dataset quality and publication / 数据质量及发布
+
+1. **Define the application and unit of observation / 确定业务与观测单元:** facility, furnace, vehicle, community, reporting event, image, specimen, sample location or simulation condition.
+2. **Separate types / 识别数据类型:** operational time series, operational reports, field observations, regulatory records, engineering trials, laboratory experiments, model/simulation, compiled or mixed data. Preserve source provenance separately.
+3. **Document measurement / 记录采集条件:** timestamps/time zone, acquisition interval vs released/averaged frequency vs reporting cadence, operating period, equipment/scale, field definitions and units, sample/variable counts, quality flags, missing values.
+4. **Link evidence / 证据可追溯:** original source, dataset DOI/CSTR distinct from paper DOI, access route, license, version and data dictionary.
+5. **Avoid double-counting / 关联与去重:** map provider IDs, project/campaign and overlapping time/site spans; compare actual file hashes and normalized record keys after legitimate retrieval. Same project does not imply equal files or independent samples. See [file audit](deduplication-v0.4.0.md).
+6. **Release and validate / 发布与验证:** machine-readable catalog, examples and reproducible validation; evaluation using the intended data type and application. Unknown metadata stays null; do not invent granularity.

@@ -5,6 +5,7 @@ import csv
 import io
 import json
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -24,10 +25,29 @@ PROV={
  'derived':['Derived/compiled','推算/汇编','推算／彙編','推計・集約'],
  'model':['Model/inventory','模型/清单','模型／清冊','モデル・インベントリ'],
  'unspecified':['Unconfirmed origin','采集来源待确认','採集來源待確認','取得条件未確認']}
+DATA_KIND={
+ 'operational_timeseries':['Operational telemetry','真实工程运行时序 / 传感记录','真實工程運轉時序／感測紀錄','現場運転時系列・センサー'],
+ 'operational_reports':['Operational reports / ledgers','工程运行报表 / 台账','工程運轉報表／臺帳','運転報告・台帳'],
+ 'field_observation':['Field sampling / observations','现场采样 / 实测','現場採樣／實測','現地採取・観測'],
+ 'regulatory_records':['Regulatory / administrative records','监管业务 / 行政记录','監管業務／行政紀錄','行政・規制記録'],
+ 'lab_experiment':['Laboratory experiments','实验室实验','實驗室實驗','室内実験'],
+ 'engineering_trial':['Engineering / pilot trials','工程 / 中试试验','工程／中試試驗','実証・パイロット試験'],
+ 'model_simulation':['Models / simulations / inventories','模型 / 仿真 / 推算清单','模型／模擬／推算清冊','モデル・シミュレーション・推計'],
+ 'compiled':['Compiled / derived data','整理汇编 / 衍生数据','整理彙編／衍生資料','整理・派生データ'],
+ 'mixed':['Mixed data types','混合数据','混合資料','混合データ'],
+ 'unverified':['Unverified','类型待核实','類型待查核','種別未確認']}
+META_FIELDS=['data_kind','sampling_period','acquisition_interval','released_interval','reporting_interval','engineering_scale','variable_count','record_count','archive_size','file_count','paper_doi','dataset_doi','publisher_id','campaign_id','companion_urls','dedup_status','metadata_note']
+DEDUP={'catalog_only','directory_reviewed','family_grouped','pending_file_hashes','hash_verified'}
 ACCESS={'public':['Public data entry','公开数据入口','公開資料入口','公開データ入口'],'portal':['Data portal','数据平台','資料平臺','データポータル'],'request':['Request required','需申请','須申請','要申請']}
 def load(name): return json.loads((ROOT/'data'/name).read_text(encoding='utf-8'))
 def valid_url(url): return urlsplit(url).scheme=='https' and bool(urlsplit(url).netloc) and ' ' not in url
-def normalized(url): return url.lower().rstrip('/').removeprefix('https://doi.org/').removeprefix('https://dx.doi.org/')
+def normalized(url):
+ u=urlsplit(url)
+ if u.netloc.lower().removeprefix('www.')=='nbsdc.cn':
+  from urllib.parse import parse_qs
+  q=parse_qs(u.query)
+  if 'id' in q: return 'nbsdc:'+q['id'][0].lower()
+ return url.lower().rstrip('/').removeprefix('https://doi.org/').removeprefix('https://dx.doi.org/')
 def validate(ds, cats, groups):
  ids=[d['id'] for d in ds]; ci=[c['id'] for c in cats]
  assert len(ids)==len(set(ids)), 'duplicate dataset id'
@@ -42,6 +62,20 @@ def validate(ds, cats, groups):
   assert valid_url(d['url']) and (not d['related_url'] or valid_url(d['related_url']))
   assert d['format'] and d['license'] and d['source_reviewed'] and d['review_level']=='metadata'
   for k in LANG: assert d['name_'+k] and d['description_'+k], d['id']
+  assert set(META_FIELDS)<=set(d), d['id']
+  assert d['data_kind'] in DATA_KIND and d['dedup_status'] in DEDUP
+  assert d['metadata_note']
+  for field in META_FIELDS:
+   if field not in ('file_count',): assert d[field] is None or isinstance(d[field],str), (d['id'],field)
+  assert d['file_count'] is None or isinstance(d['file_count'],int) and d['file_count']>0
+  for field in ('paper_doi','dataset_doi'):
+   assert d[field] is None or re.fullmatch(r'10\.\d{4,9}/\S+',d[field]), (d['id'],field)
+  for u in (d['companion_urls'] or '').split('; '):
+   if u: assert valid_url(u) and normalized(u) not in {normalized(x['url']) for x in ds}, (d['id'],u)
+  if d['dedup_status']=='hash_verified':
+   raise AssertionError('Catalog cannot claim hash verification without a reviewed file manifest')
+ doi=[d['dataset_doi'].lower() for d in ds if d['dataset_doi']]
+ assert len(doi)==len(set(doi)), 'duplicate dataset DOI' 
  scids=[]; groupids=[]; used=set()
  for g in groups:
   groupids.append(g['id']);assert all(g[k] for k in LANG)
@@ -55,7 +89,9 @@ def validate(ds, cats, groups):
 def esc(s): return str(s).replace('|',r'\|').replace('\n',' ')
 def link(label,url): return f'[{esc(label)}]({url})'
 def label(d,k):
- return d['name_en'] if k in ('ja','en') else f"{d['name_zh' if k=='zh' else 'name_tw']} ({d['name_en']})"
+ if k=='en': return d['name_en']
+ name=d['name_'+k]
+ return name if name==d['name_en'] else f"{name} ({d['name_en']})" 
 def table(headers, rows):
  return ['| '+' | '.join(headers)+' |','| '+' | '.join('---' for _ in headers)+' |']+['| '+' | '.join(row)+' |' for row in rows]+['']
 def validate_wte(ds, rows):
@@ -72,6 +108,23 @@ def validate_wte(ds, rows):
   assert r['source_interval'] and r['released_interval'] and r['campaign'] and r['verification']
   if r['persistent_id']:
    assert r['related_url']=='https://cstr.cn/'+r['persistent_id'] and r['archive_size']
+def validate_file_audit(ds, manifest):
+ lookup={d['id']:d for d in ds if 'nbsdc.cn/' in d['url']}
+ assert len(manifest)==len(lookup) and set(r['dataset_id'] for r in manifest)==set(lookup), 'NBS audit coverage'
+ name_index={}
+ for r in manifest:
+  raw=r['provider_file_directory_evidence'] or ''
+  observed=[v.strip() for v in raw.split(';') if re.search(r'\.(xlsx|xls|rar|zip|accdb|docx|csv|pdf)$',v.strip(),re.I)]
+  assert r['observed_filenames']==observed
+  for n in observed: name_index.setdefault(unicodedata.normalize('NFKC',n).casefold(),set()).add(r['dataset_id'])
+ for r in manifest:
+  assert r['filename_collision_keys']==[unicodedata.normalize('NFKC',n).casefold() for n in r['observed_filenames'] if len(name_index[unicodedata.normalize('NFKC',n).casefold()])>1]
+  d=lookup[r['dataset_id']]
+  for key in ('campaign_id','publisher_id','companion_urls','archive_size','file_count'):
+   assert r[key]==d[key], (r['dataset_id'],key)
+  assert r['landing_url']==d['url'] and r['status']==d['dedup_status']
+  assert not r['raw_files_retrieved'] and r['sha256'] is None, 'unverified content-hash claim'
+
 def generate(ds,cats,groups,wte):
  lookup={d['id']:d for d in ds}; n=sum(len(g['scenarios']) for g in groups)
  idxs={d['id']:[s['id'] for g in groups for s in g['scenarios'] if d['id'] in s['dataset_ids']] for d in ds}
@@ -85,10 +138,19 @@ def generate(ds,cats,groups,wte):
  task_note={'en':'Choose from five business areas. Each resource is counted once in the technical index; cross-scenario recommendations do not increase the total.', 'zh':'覆盖源头与收运、处理处置、资源化利用、环境监测与监管、系统评价与低碳转型五个板块。每项资源在技术分类中仅收录一次，跨场景推荐不重复计数。', 'tw':'涵蓋源頭與清運、處理處置、資源化利用、環境監測與監管、系統評估與低碳轉型五個板塊。每項資源在技術分類中僅收錄一次，跨情境推薦不重複計數。', 'ja':'発生・収集、処理・処分、資源回収、環境監視・管理、システム評価・脱炭素の5分野から選択できます。各資源は技術分類で一度だけ集計します。'}
  wte_title={'en':'Incinerator DCS/CEMS source verification','zh':'垃圾焚烧DCS/CEMS专项核查','tw':'垃圾焚化DCS/CEMS專項查核','ja':'廃棄物焼却DCS/CEMS出典確認'}
  wte_note={'en':'Plant data: distinguish original acquisition/transfer interval, released interval and reporting cadence; same-campaign files may overlap. NBS file directories verified, login required for retrieval; raw files not downloaded.', 'zh':'区别原始采集/传输间隔、发布数据间隔与报表周期；同厂同期文件可能重叠。国家基础学科公共科学数据中心已核查文件目录，获取需登录，尚未下载原始文件。', 'tw':'區分原始採集／傳輸間隔、發布資料間隔及報表週期；同廠同期檔案可能重疊。國家基礎學科公共科學資料中心已查核檔案目錄，取得需登入，尚未下載原始檔案。', 'ja':'元の計測・伝送間隔、公開間隔、報告周期を区別し、同一観測期間の重複に注意。国家基礎学科公共科学データセンターのファイル一覧を確認済み、取得にはログインが必要。実ファイル未ダウンロード。'}
+ roadmap_title={'en':'Dataset construction roadmap','zh':'高质量数据集建设路径','tw':'高品質資料集建設路徑','ja':'高品質データセット整備ロードマップ'}
+ audit_title={'en':'Source-family and file deduplication audit','zh':'关联资源与文件级去重核查','tw':'關聯資源與檔案級去重查核','ja':'関連資料・ファイル重複確認'}
+ kind_title={'en':'Data type','zh':'数据类型','tw':'資料類型','ja':'データ種別'}
+ meta_title={'en':'Sampling and engineering metadata','zh':'采样与工程元数据','tw':'採樣與工程中繼資料','ja':'サンプリング・設備メタデータ'}
+ meta_note={
+ 'en':'The machine-readable catalog distinguishes original acquisition, released interval and reporting frequency, observation period, facility scale, variables/records, dataset and paper DOI, and related release families. Missing metadata stays null (blank in CSV); a reporting interval is not a sensor interval.',
+ 'zh':'JSON/CSV 区分原始采集、发布数据间隔及报告周期，提供采样时间跨度、工程规模、变量/记录数量、数据集及论文 DOI、关联发布系列等字段；未知值留空。报表频率不是传感器采样频率。',
+ 'tw':'JSON/CSV 區分原始採集、發布資料間隔及報告週期，提供採樣時間跨度、工程規模、變數／紀錄數量、資料集及論文 DOI、關聯發布系列等欄位；未知值留空。報表頻率不是感測器採樣頻率。',
+ 'ja':'JSON/CSVでは原計測間隔、公開間隔、報告周期、観測期間、施設規模、変数・レコード数、データ・論文DOI、関連公開を区別します。不明値はnull（CSVは空欄）とし、報告周期を測定間隔と混同しません。'}
  for i,(k,l) in enumerate(LANG.items()):
-  out=[f'# {titles[k]}','',f'![Catalog](https://img.shields.io/badge/catalog-{len(ds)}%20entries-blue)','',"**Language**: "+' | '.join(f'**{NAV[x]}**' if x==k else link(NAV[x],LANG[x]['file']) for x in LANG),'',f"[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [{contribute_labels[k]}](CONTRIBUTING.md) | [{l['review']}](docs/source-review.md)",'',l['intro'],'',f"**{l['updated']}: {max(d['source_reviewed'] for d in ds)} · {len(ds)} {l['counts'].format(c=len(cats),s=n)}.**",'',f"## {contents[k]}",'','- '+link(l['quick'],'#quick-start')]
+  out=[f'# {titles[k]}','',f'![Catalog](https://img.shields.io/badge/catalog-{len(ds)}%20entries-blue)','',"**Language**: "+' | '.join(f'**{NAV[x]}**' if x==k else link(NAV[x],LANG[x]['file']) for x in LANG),'',f"[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [{roadmap_title[k]}](docs/dataset-roadmap.md) | [{audit_title[k]}](docs/deduplication-v0.4.0.md) | [{contribute_labels[k]}](CONTRIBUTING.md) | [{l['review']}](docs/source-review.md)",'',l['intro'],'',f"**v0.4.0 · {l['updated']}: {max(d['source_reviewed'] for d in ds)} · {len(ds)} {l['counts'].format(c=len(cats),s=n)}.**",'',f"## {contents[k]}",'','- '+link(l['quick'],'#quick-start')]
   out += ['- '+link(c[k],f"#{c['id']}")+f" ({sum(d['category']==c['id'] for d in ds)})" for c in cats]
-  out += ['- '+link(related_labels[k],'#related'),'- '+link(l['contribution'],'#contribute'),'','<a id="data-types"></a>',f"## {l['legends']}",'',f"- **{l['origin']}**: "+' / '.join(v[i] for v in PROV.values())+'.',f"- **{l['access']}**: "+' / '.join(v[i] for v in ACCESS.values())+'.',f"- **{l['license']} / {l['fmt']}**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). "+l['restrict'],'','<a id="quick-start"></a>',f"## {l['quick']}",'',task_note[k],f"[{l['quick']} (JSON)](data/business_scenarios.json)",'']
+  out += ['- '+link(related_labels[k],'#related'),'- '+link(l['contribution'],'#contribute'),'','<a id="data-types"></a>',f"## {l['legends']}",'',f"- **{kind_title[k]}**: "+' / '.join(v[i] for v in DATA_KIND.values())+'.',f"- **{l['origin']}**: "+' / '.join(v[i] for v in PROV.values())+'.',f"- **{l['access']}**: "+' / '.join(v[i] for v in ACCESS.values())+'.',f"- **{l['license']} / {l['fmt']}**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). "+l['restrict'],f"- **[{meta_title[k]}](docs/data-dictionary.md)**: "+meta_note[k],'','<a id="quick-start"></a>',f"## {l['quick']}",'',task_note[k],f"[{l['quick']} (JSON)](data/business_scenarios.json)",'']
   def recommendation(x):
    d=lookup[x]
    return link(d['name_'+k],d['url']) + (f" ({ACCESS['request'][i]})" if d['access']=='request' else '')
@@ -102,11 +164,16 @@ def generate(ds,cats,groups,wte):
     if d['category']!=c['id']: continue
     a=f'<a id="dataset-{d["id"]}"></a>'+link(label(d,k),d['url'])
     desc=esc(d['description_'+k])
-    tags=f"`{PROV[d['provenance']][i]}` `{ACCESS[d['access']][i]}` `{esc(d['format'])}`"
+    tags=f"`{DATA_KIND[d['data_kind']][i]}` `{ACCESS[d['access']][i]}` `{esc(d['format'])}`"
     related=' · '+link(l['related'],d['related_url']) if d['related_url'] else ''
+    companion_label={'en':'Companion','zh':'关联发布','tw':'關聯發布','ja':'関連公開'}[k]
+    for j,u in enumerate((d['companion_urls'] or '').split('; '),1):
+     if u and u!=d['related_url']: related+=' · '+link(f'{companion_label} {j}',u)
+    if d['paper_doi'] and d['related_url']!='https://doi.org/'+d['paper_doi']:
+     related+=' · '+link('DOI: '+d['paper_doi'],'https://doi.org/'+d['paper_doi'])
     out += [f'- {a} — {desc} {tags}{related}']
    out += ['']
-  out+=['<a id="related"></a>',f"## {related_labels[k]}",'',l['sibling'],f"- [{l['review']}](docs/source-review.md)",f"- [{l['more']} / data dictionary](docs/data-dictionary.md)",'','<a id="contribute"></a>',f"## {l['contribution']}",'',l['end'],'']
+  out+=['<a id="related"></a>',f"## {related_labels[k]}",'',l['sibling'],f"- [{l['review']}](docs/source-review.md)",f"- [{l['more']} / data dictionary](docs/data-dictionary.md)",f"- [{roadmap_title[k]}](docs/dataset-roadmap.md)",f"- [{audit_title[k]}](docs/deduplication-v0.4.0.md)",'','<a id="contribute"></a>',f"## {l['contribution']}",'',l['end'],'']
   rendered='\n'.join(out)
   anchors=set(re.findall(r'<a id="([^"]+)"></a>',rendered))
   assert all(ref in anchors for ref in re.findall(r'\]\(#([^)]*)\)',rendered)), l['file']
@@ -120,13 +187,14 @@ def generate(ds,cats,groups,wte):
  wte_buf=io.StringIO(newline=''); wte_writer=csv.DictWriter(wte_buf,fieldnames=list(wte[0]),lineterminator='\n'); wte_writer.writeheader(); wte_writer.writerows(wte)
  outputs['data/wte-operational-sources.csv']=wte_buf.getvalue()
  audit=['# Source review / 来源核查','','Reviewed: '+max(d['source_reviewed'] for d in ds),'','The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; files were not downloaded or inspected. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.','', '本目录以独立发布资源为计数单位，不收录仅有论文摘要、没有可确认数据入口的项目；通过发布元数据、论文数据可用性说明或官方平台核查，尚未逐文件下载或验证。公开访问不代表开放许可，未知许可按上游要求核对。','','## Review decisions / 核查记录','','- NBS incineration resources: original publisher file directories and CSTR identifiers confirmed, login requirement observed; file contents and post-login retrieval untested. Lujiashan and Gao’antun sub-releases are kept separately but marked for campaign overlap.','- China MSWI disclosure portal refers to official emissions reporting; nationwide analytical deposits are separate derived/mixed outputs, not duplicate raw DCS archives.','- RealWaste: UCI and the author repository display different license notices; resolve before reuse.','- MM-CDWaste and the 277-city Chinese decarbonization deposit: restricted files, listed for discovery and permission requests, not open downloads.','- Montevideo: real bin locations but simulated fill. Ohio: upgraded from v3 to v4; the same dataset is counted once.','- China landfill-mining: figure/source data, not raw site sampling; upstream version selector available.','- Excluded the Taman Beringin leachate paper (Zenodo 10036243) and a magnet-recovery candidate (Zenodo 22123519) because standalone data files were not established. The Lapite dumpsite paper (Zenodo 18045009) was excluded for the same reason. Substituted documented pilot SBR, ammonia stripping and neodymium material-flow data.','- Related links are a paper, mirror, documentation or complementary source; they do not add to the count. Dataset-specific licenses are only recorded when identified; no blanket license applied to upstream materials.','','- See [v0.2.0 supplementary source review / 第二轮深度核查](source-review-v0.2.0.md) for evidence, deduplication and pending candidates.','- See [DCS/CEMS focused review / 焚烧专项核查](wte-dcs-cems-review.md) and [structured metadata CSV](../data/wte-operational-sources.csv) for v0.3.0 size, file count, period, acquisition/released interval, and retrieval entry.','','## Inventory / 资源清单','']
- audit+=table(['ID / source','Origin','Access','License','Related source'],[[link(d['id'],d['url']),d['provenance'],d['access'],esc(d['license']),link('source',d['related_url']) if d['related_url'] else '—'] for d in ds])
+ audit+=['- See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.','- See [dataset roadmap](dataset-roadmap.md).','']
+ audit+=table(['ID / source','Origin','Type','Access','License','Related source'],[[link(d['id'],d['url']),d['provenance'],d['data_kind'],d['access'],esc(d['license']),link('source',d['related_url']) if d['related_url'] else '—'] for d in ds])
  outputs['docs/source-review.md']='\n'.join(audit)
  return outputs
 def main():
  p=argparse.ArgumentParser();p.add_argument('--check',action='store_true'); a=p.parse_args()
  ds,cats,groups=load('datasets.json'),load('categories.json'),load('business_scenarios.json')
- wte=load('wte-operational-sources.json');validate(ds,cats,groups);validate_wte(ds,wte);outputs=generate(ds,cats,groups,wte)
+ wte=load('wte-operational-sources.json');validate(ds,cats,groups);validate_wte(ds,wte);validate_file_audit(ds,load('nbs-file-audit.json'));outputs=generate(ds,cats,groups,wte)
  for filename,content in outputs.items():
   path=ROOT/filename
   if a.check:

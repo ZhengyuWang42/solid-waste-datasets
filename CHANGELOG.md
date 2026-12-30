@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0 — 2026-12-30
+
+- Reviewed 25 candidate resources; added 22 catalog entries (116 → 138), merging community survey/material-flow and Jiaxing material-property/heavy-metal companion releases, deferring the food-waste coupled AD operating-indicator candidate. Grouped the three leachate releases and NYC companion tables without counting links as separate resources. Existing records retained.
+- Expanded the task index from 31 to 40 scenarios across the existing 12 technical categories: smart weighing/traceability, street cleaning, transfer logistics, equipment tests/O&M, landfill safety, WtE feedstock quality, hazardous waste manifests, illegal-dumping verification, facility economics and operations benchmarking.
+- Added [solid-waste dataset roadmap](docs/dataset-roadmap.md) and public standards/references; classified each resource by data type, separate from provenance and access.
+- Extended canonical JSON and CSV with acquisition/release/reporting intervals, observed period, engineering scale, variable and record counts, archive size/count, paper and dataset DOI, provider/campaign identifiers, companions and deduplication evidence. Unknown values are null/blank.
+- Added [source-family review](docs/deduplication-v0.4.0.md), [NBS file evidence inventory](data/nbs-file-audit.json), read-only SHA-256 audit utility and tests. Actual NBS files were not obtained; no claim of completed content/row-level deduplication.
+- Regenerated all four READMEs and CSV; updated schema dictionary and CI validation.
+
 ## v0.3.0 — 2026-12-30
 
 - Added 16 distinct resources (100 → 116): 13 NBS releases and 3 overseas plant emissions disclosure resources; refined 3 existing NBS entries and retained 12 technical categories.

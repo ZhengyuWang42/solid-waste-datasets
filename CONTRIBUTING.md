@@ -9,3 +9,5 @@ Contributions of real-world engineering data are especially welcome. Submit a pu
 - Run `python scripts/build_catalog.py` and `python scripts/build_catalog.py --check`. Update `CHANGELOG.md`; submit metadata, not copies of third-party data.
 
 欢迎提交真实运行数据、项目监测数据及论文关联数据集。请提交原始发布地址、数据类型、访问方式、许可和适用任务，并提供四语简介；不要把仿真、推导数据或仅有论文摘要的资源写成工程实测或公开数据。遵循上述流程生成索引，勿上传第三方数据文件。
+
+For v0.4.0, classify the resource's `data_kind` separately from origin, and provide sampling period, acquisition vs release/reporting interval, engineering scale, variable/record counts and article/data DOI where established. Use null for unknown metadata. For NBS or other related releases, provide persistent IDs, companion URLs and a conservative family review. Only mark byte-level deduplication after obtaining and comparing actual files; see [the audit workflow](docs/deduplication-v0.4.0.md). Do not upload raw or restricted data to this public catalog.
