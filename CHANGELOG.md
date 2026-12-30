@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.0 — 2026-12-30
+
+- Added 16 distinct resources (100 → 116): 13 NBS releases and 3 overseas plant emissions disclosure resources; refined 3 existing NBS entries and retained 12 technical categories.
+- Confirmed NBS detail pages, CSTR identifiers, publisher file lists, archive sizes and disclosed intervals for 16 engineering-data releases. Distinguished transmission/acquisition interval from released averages and report periods; login/authorization and raw files remain unverified.
+- Grouped same-campaign Lujiashan releases and possible Gao’antun overlaps without double-counting mirrors or assuming independent underlying samples.
+- Added DCS/CEMS alignment & soft sensing and full-scale co-incineration/operating trials scenarios (29 → 31).
+- Added [focused evidence review](docs/wte-dcs-cems-review.md), [structured CSV](data/wte-operational-sources.csv) and [JSON](data/wte-operational-sources.json); synchronized all four README editions, canonical catalog/CSV and validation generator.
+
 ## v0.2.0 — 2026-12-30
 
 - Added 24 distinct resources (76 → 100); retained 12 technical categories and expanded the task index from 25 to 29 business scenarios.

@@ -19,7 +19,7 @@ NAV={'en':'English','zh':'简体中文','tw':'繁體中文','ja':'日本語'}
 PROV={
  'field':['Field measurement','现场实测','現場實測','現場測定'],
  'administrative':['Official reporting','监管/官方统计','監管／官方統計','行政報告・統計'],
- 'experimental':['Lab/pilot experiment','实验/中试','實驗／中試','実験・パイロット'],
+ 'experimental':['Experiment / field trial','实验/工程试验','實驗／工程試驗','実験・現場試験'],
  'mixed':['Mixed sources','混合来源','混合來源','混合資料'],
  'derived':['Derived/compiled','推算/汇编','推算／彙編','推計・集約'],
  'model':['Model/inventory','模型/清单','模型／清冊','モデル・インベントリ'],
@@ -58,7 +58,21 @@ def label(d,k):
  return d['name_en'] if k in ('ja','en') else f"{d['name_zh' if k=='zh' else 'name_tw']} ({d['name_en']})"
 def table(headers, rows):
  return ['| '+' | '.join(headers)+' |','| '+' | '.join('---' for _ in headers)+' |']+['| '+' | '.join(row)+' |' for row in rows]+['']
-def generate(ds,cats,groups):
+def validate_wte(ds, rows):
+ lookup={d['id']:d for d in ds}
+ assert rows and len({r['dataset_id'] for r in rows})==len(rows)
+ identifiers=[r['persistent_id'] for r in rows if r['persistent_id']]
+ assert len(identifiers)==len(set(identifiers)), 'duplicate publisher identifier'
+ for r in rows:
+  d=lookup[r['dataset_id']]
+  assert d['category']=='wte' and r['landing_url']==d['url'] and r['related_url']==d['related_url']
+  assert r['license']==d['license'] and r['format']==d['format']
+  assert r['file_count'] is None or isinstance(r['file_count'], int) and r['file_count']>0
+  assert (r['archive_size'] is None)==(r['file_count'] is None)
+  assert r['source_interval'] and r['released_interval'] and r['campaign'] and r['verification']
+  if r['persistent_id']:
+   assert r['related_url']=='https://cstr.cn/'+r['persistent_id'] and r['archive_size']
+def generate(ds,cats,groups,wte):
  lookup={d['id']:d for d in ds}; n=sum(len(g['scenarios']) for g in groups)
  idxs={d['id']:[s['id'] for g in groups for s in g['scenarios'] if d['id'] in s['dataset_ids']] for d in ds}
  rank={'field':0,'administrative':1,'experimental':2,'mixed':3,'derived':4,'model':5,'unspecified':6}
@@ -69,6 +83,8 @@ def generate(ds,cats,groups):
  contribute_labels={'en':'Contributing','zh':'贡献指南','tw':'貢獻指南','ja':'貢献ガイド'}
  related_labels={'en':'Related resources','zh':'相关资源','tw':'相關資源','ja':'関連資料'}
  task_note={'en':'Choose from five business areas. Each resource is counted once in the technical index; cross-scenario recommendations do not increase the total.', 'zh':'覆盖源头与收运、处理处置、资源化利用、环境监测与监管、系统评价与低碳转型五个板块。每项资源在技术分类中仅收录一次，跨场景推荐不重复计数。', 'tw':'涵蓋源頭與清運、處理處置、資源化利用、環境監測與監管、系統評估與低碳轉型五個板塊。每項資源在技術分類中僅收錄一次，跨情境推薦不重複計數。', 'ja':'発生・収集、処理・処分、資源回収、環境監視・管理、システム評価・脱炭素の5分野から選択できます。各資源は技術分類で一度だけ集計します。'}
+ wte_title={'en':'Incinerator DCS/CEMS source verification','zh':'垃圾焚烧DCS/CEMS专项核查','tw':'垃圾焚化DCS/CEMS專項查核','ja':'廃棄物焼却DCS/CEMS出典確認'}
+ wte_note={'en':'Plant data: distinguish original acquisition/transfer interval, released interval and reporting cadence; same-campaign files may overlap. NBS file directories verified, login required for retrieval; raw files not downloaded.', 'zh':'区别原始采集/传输间隔、发布数据间隔与报表周期；同厂同期文件可能重叠。国家基础学科公共科学数据中心已核查文件目录，获取需登录，尚未下载原始文件。', 'tw':'區分原始採集／傳輸間隔、發布資料間隔及報表週期；同廠同期檔案可能重疊。國家基礎學科公共科學資料中心已查核檔案目錄，取得需登入，尚未下載原始檔案。', 'ja':'元の計測・伝送間隔、公開間隔、報告周期を区別し、同一観測期間の重複に注意。国家基礎学科公共科学データセンターのファイル一覧を確認済み、取得にはログインが必要。実ファイル未ダウンロード。'}
  for i,(k,l) in enumerate(LANG.items()):
   out=[f'# {titles[k]}','',f'![Catalog](https://img.shields.io/badge/catalog-{len(ds)}%20entries-blue)','',"**Language**: "+' | '.join(f'**{NAV[x]}**' if x==k else link(NAV[x],LANG[x]['file']) for x in LANG),'',f"[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [{contribute_labels[k]}](CONTRIBUTING.md) | [{l['review']}](docs/source-review.md)",'',l['intro'],'',f"**{l['updated']}: {max(d['source_reviewed'] for d in ds)} · {len(ds)} {l['counts'].format(c=len(cats),s=n)}.**",'',f"## {contents[k]}",'','- '+link(l['quick'],'#quick-start')]
   out += ['- '+link(c[k],f"#{c['id']}")+f" ({sum(d['category']==c['id'] for d in ds)})" for c in cats]
@@ -80,6 +96,8 @@ def generate(ds,cats,groups):
    out += [f"### {g[k]}",'']+table([l['task'],l['rec']],[[esc(s[k]),' · '.join(recommendation(x) for x in s['dataset_ids'])] for s in g['scenarios']])
   for c in cats:
    out += [f'<a id="{c["id"]}"></a>',f"## {c[k]}",'']
+   if c['id']=='wte':
+    out += [f"**[{wte_title[k]}](docs/wte-dcs-cems-review.md)** · [CSV](data/wte-operational-sources.csv) · [JSON](data/wte-operational-sources.json)",'',wte_note[k],'']
    for d in ds:
     if d['category']!=c['id']: continue
     a=f'<a id="dataset-{d["id"]}"></a>'+link(label(d,k),d['url'])
@@ -99,14 +117,16 @@ def generate(ds,cats,groups):
  buf=io.StringIO(newline=''); w=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');w.writeheader()
  for d in ds: w.writerow({**d,'scenario_ids':';'.join(idxs[d['id']])})
  outputs['data/datasets.csv']=buf.getvalue()
- audit=['# Source review / 来源核查','','Reviewed: '+max(d['source_reviewed'] for d in ds),'','The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; files were not downloaded or inspected. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.','', '本目录以独立发布资源为计数单位，不收录仅有论文摘要、没有可确认数据入口的项目；通过发布元数据、论文数据可用性说明或官方平台核查，尚未逐文件下载或验证。公开访问不代表开放许可，未知许可按上游要求核对。','','## Review decisions / 核查记录','','- Cite the Lujiashan and Gao’antun plant records individually. NBS metadata describes engineering operation; download/account and file contents remain untested.','- China MSWI disclosure portal refers to official emissions reporting; nationwide analytical deposits are separate derived/mixed outputs, not duplicate raw DCS archives.','- RealWaste: UCI and the author repository display different license notices; resolve before reuse.','- MM-CDWaste and the 277-city Chinese decarbonization deposit: restricted files, listed for discovery and permission requests, not open downloads.','- Montevideo: real bin locations but simulated fill. Ohio: upgraded from v3 to v4; the same dataset is counted once.','- China landfill-mining: figure/source data, not raw site sampling; upstream version selector available.','- Excluded the Taman Beringin leachate paper (Zenodo 10036243) and a magnet-recovery candidate (Zenodo 22123519) because standalone data files were not established. The Lapite dumpsite paper (Zenodo 18045009) was excluded for the same reason. Substituted documented pilot SBR, ammonia stripping and neodymium material-flow data.','- Related links are a paper, mirror, documentation or complementary source; they do not add to the count. Dataset-specific licenses are only recorded when identified; no blanket license applied to upstream materials.','','- See [v0.2.0 supplementary source review / 第二轮深度核查](source-review-v0.2.0.md) for evidence, deduplication and pending candidates.','','## Inventory / 资源清单','']
+ wte_buf=io.StringIO(newline=''); wte_writer=csv.DictWriter(wte_buf,fieldnames=list(wte[0]),lineterminator='\n'); wte_writer.writeheader(); wte_writer.writerows(wte)
+ outputs['data/wte-operational-sources.csv']=wte_buf.getvalue()
+ audit=['# Source review / 来源核查','','Reviewed: '+max(d['source_reviewed'] for d in ds),'','The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; files were not downloaded or inspected. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.','', '本目录以独立发布资源为计数单位，不收录仅有论文摘要、没有可确认数据入口的项目；通过发布元数据、论文数据可用性说明或官方平台核查，尚未逐文件下载或验证。公开访问不代表开放许可，未知许可按上游要求核对。','','## Review decisions / 核查记录','','- NBS incineration resources: original publisher file directories and CSTR identifiers confirmed, login requirement observed; file contents and post-login retrieval untested. Lujiashan and Gao’antun sub-releases are kept separately but marked for campaign overlap.','- China MSWI disclosure portal refers to official emissions reporting; nationwide analytical deposits are separate derived/mixed outputs, not duplicate raw DCS archives.','- RealWaste: UCI and the author repository display different license notices; resolve before reuse.','- MM-CDWaste and the 277-city Chinese decarbonization deposit: restricted files, listed for discovery and permission requests, not open downloads.','- Montevideo: real bin locations but simulated fill. Ohio: upgraded from v3 to v4; the same dataset is counted once.','- China landfill-mining: figure/source data, not raw site sampling; upstream version selector available.','- Excluded the Taman Beringin leachate paper (Zenodo 10036243) and a magnet-recovery candidate (Zenodo 22123519) because standalone data files were not established. The Lapite dumpsite paper (Zenodo 18045009) was excluded for the same reason. Substituted documented pilot SBR, ammonia stripping and neodymium material-flow data.','- Related links are a paper, mirror, documentation or complementary source; they do not add to the count. Dataset-specific licenses are only recorded when identified; no blanket license applied to upstream materials.','','- See [v0.2.0 supplementary source review / 第二轮深度核查](source-review-v0.2.0.md) for evidence, deduplication and pending candidates.','- See [DCS/CEMS focused review / 焚烧专项核查](wte-dcs-cems-review.md) and [structured metadata CSV](../data/wte-operational-sources.csv) for v0.3.0 size, file count, period, acquisition/released interval, and retrieval entry.','','## Inventory / 资源清单','']
  audit+=table(['ID / source','Origin','Access','License','Related source'],[[link(d['id'],d['url']),d['provenance'],d['access'],esc(d['license']),link('source',d['related_url']) if d['related_url'] else '—'] for d in ds])
  outputs['docs/source-review.md']='\n'.join(audit)
  return outputs
 def main():
  p=argparse.ArgumentParser();p.add_argument('--check',action='store_true'); a=p.parse_args()
  ds,cats,groups=load('datasets.json'),load('categories.json'),load('business_scenarios.json')
- validate(ds,cats,groups);outputs=generate(ds,cats,groups)
+ wte=load('wte-operational-sources.json');validate(ds,cats,groups);validate_wte(ds,wte);outputs=generate(ds,cats,groups,wte)
  for filename,content in outputs.items():
   path=ROOT/filename
   if a.check:

@@ -1,6 +1,6 @@
 # Solid Waste Datasets · 固体废弃物数据集
 
-![Catalog](https://img.shields.io/badge/catalog-100%20entries-blue)
+![Catalog](https://img.shields.io/badge/catalog-116%20entries-blue)
 
 **Language**: [English](README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
@@ -8,7 +8,7 @@
 
 面向固体废弃物科研、工程应用与人工智能的公开数据资源索引，覆盖环卫收运、智能分选、处理处置、资源化利用及环境评价全链条。
 
-**更新日期: 2026-12-30 · 100 项数据资源 · 12 个技术类别 · 29 个业务场景.**
+**更新日期: 2026-12-30 · 116 项数据资源 · 12 个技术类别 · 31 个业务场景.**
 
 ## 分类目录
 
@@ -16,7 +16,7 @@
 - [固废产生量、组分与清单](#stats) (8)
 - [环卫收集、运输与调度](#collection) (4)
 - [固废识别与智能分选](#sorting) (13)
-- [垃圾焚烧与能源化](#wte) (10)
+- [垃圾焚烧与能源化](#wte) (26)
 - [有机固废、厌氧消化与堆肥](#organic) (10)
 - [填埋、渗滤液与填埋场资源化](#landfill) (13)
 - [资源回收与再生利用工艺](#recycling) (8)
@@ -31,7 +31,7 @@
 <a id="data-types"></a>
 ## 数据类型与访问方式
 
-- **数据来源**: 现场实测 / 监管/官方统计 / 实验/中试 / 混合来源 / 推算/汇编 / 模型/清单 / 采集来源待确认.
+- **数据来源**: 现场实测 / 监管/官方统计 / 实验/工程试验 / 混合来源 / 推算/汇编 / 模型/清单 / 采集来源待确认.
 - **访问方式**: 公开数据入口 / 数据平台 / 需申请.
 - **许可 / 格式**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). 受限文件须向数据提供方申请。
 
@@ -57,9 +57,11 @@
 
 | 业务场景 | 推荐数据集 |
 | --- | --- |
-| 焚烧炉过程建模与运行优化 | [北京鲁家山垃圾焚烧运行数据](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [北京高安屯CO排放建模数据](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [废墨粉与污泥流化床烟气数据](https://zenodo.org/records/19817367) · [火电与生活垃圾焚烧烟气在线监测数据](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) |
-| 烟气污染物与二噁英分析 | [北京高安屯CO排放建模数据](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [全国生活垃圾焚烧自动监测公开平台](https://xxgk.envsc.cn/) · [台湾焚烧厂烟气排放监测](https://data.gov.tw/dataset/6368) · [危废回转窑中试二噁英实验](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) · [废墨粉与污泥流化床烟气数据](https://zenodo.org/records/19817367) · [火电与生活垃圾焚烧烟气在线监测数据](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) |
-| 焚烧发电效率与设施对标 | [北京鲁家山垃圾焚烧运行数据](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [台湾焚烧厂月度运行报告](https://data.gov.tw/dataset/6366) · [中国876座焚烧厂资源与污染清单](https://doi.org/10.6084/m9.figshare.30119083) · [中国焚烧效率与能源优化研究数据](https://doi.org/10.6084/m9.figshare.30801542) |
+| 焚烧炉过程建模与运行优化 | [浙江大学炉排炉与循环流化床焚烧DCS](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) · [北京鲁家山垃圾焚烧运行数据](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [北京鲁家山数字孪生系统数据](https://www.nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799cb&type=1) · [北京高安屯CO排放建模数据](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [北京高安屯烟气含氧量数据](https://www.nbsdc.cn/general/dataDetail?id=69a705ae195d2650b5d799c5&type=1) · [北京高安屯炉膛温度建模数据](https://www.nbsdc.cn/general/dataDetail?id=69a705ad195d2650b5d799c3&type=1) · [北京高安屯二氧化碳排放浓度数据](https://www.nbsdc.cn/general/dataDetail?id=69a705af195d2650b5d799c7&type=1) · [火电与生活垃圾焚烧烟气在线监测数据](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) · [1000 t/d有机固废流化床示范试运行数据](https://www.nbsdc.cn/general/dataDetail?id=64edc8fbbb16e07753c357ad&type=1) · [废墨粉与污泥流化床烟气数据](https://zenodo.org/records/19817367) |
+| 烟气污染物与二噁英分析 | [北京鲁家山烟气污染物检测数据](https://www.nbsdc.cn/general/dataDetail?id=69a705b2195d2650b5d799cf&type=1) · [北京高安屯CO排放建模数据](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [北京高安屯烟气含氧量数据](https://www.nbsdc.cn/general/dataDetail?id=69a705ae195d2650b5d799c5&type=1) · [北京高安屯二氧化碳排放浓度数据](https://www.nbsdc.cn/general/dataDetail?id=69a705af195d2650b5d799c7&type=1) · [赣州中国恩菲3号炉烟气排放数据库](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd0bb16e07b0603a824&type=1) · [火电与生活垃圾焚烧烟气在线监测数据](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) · [全国生活垃圾焚烧自动监测公开平台](https://xxgk.envsc.cn/) · [台湾焚烧厂烟气排放监测](https://data.gov.tw/dataset/6368) · [加拿大大温哥华垃圾焚烧厂CEMS排放](https://metrovancouver.org/services/solid-waste/reports-and-operational-certificate) · [英国Beddington焚烧厂排放监测报告](https://www.beddingtonerf.info/emissions-archive.html) · [爱尔兰都柏林焚烧厂DCS/CEMS临时公开数据](https://dublinwastetoenergy.ie/emissions-data/) · [嘉兴嘉源康恒炉排炉HCl/HF实测](https://www.nbsdc.cn/general/dataDetail?id=66606fca195d266d328f437e&type=1) · [危废回转窑中试二噁英实验](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) · [废墨粉与污泥流化床烟气数据](https://zenodo.org/records/19817367) |
+| 焚烧发电效率与设施对标 | [浙江大学炉排炉与循环流化床焚烧DCS](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) · [北京鲁家山垃圾焚烧运行数据](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [三河与嘉兴焚烧示范工程稳定运行报表](https://www.nbsdc.cn/general/dataDetail?id=66606fd0195d266d328f4395&type=1) · [1000 t/d有机固废流化床示范试运行数据](https://www.nbsdc.cn/general/dataDetail?id=64edc8fbbb16e07753c357ad&type=1) · [吴江垃圾焚烧发电扩建工程锅炉汽机性能试验](https://www.nbsdc.cn/general/dataDetail?id=64edc8e1bb16e07753c356e4&type=1) · [台湾焚烧厂月度运行报告](https://data.gov.tw/dataset/6366) · [中国876座焚烧厂资源与污染清单](https://doi.org/10.6084/m9.figshare.30119083) · [中国焚烧效率与能源优化研究数据](https://doi.org/10.6084/m9.figshare.30801542) |
+| DCS/CEMS关联建模与软测量 | [浙江大学炉排炉与循环流化床焚烧DCS](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) · [北京鲁家山垃圾焚烧运行数据](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) · [北京鲁家山烟气污染物检测数据](https://www.nbsdc.cn/general/dataDetail?id=69a705b2195d2650b5d799cf&type=1) · [北京鲁家山数字孪生系统数据](https://www.nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799cb&type=1) · [北京高安屯CO排放建模数据](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) · [北京高安屯烟气含氧量数据](https://www.nbsdc.cn/general/dataDetail?id=69a705ae195d2650b5d799c5&type=1) · [北京高安屯炉膛温度建模数据](https://www.nbsdc.cn/general/dataDetail?id=69a705ad195d2650b5d799c3&type=1) · [北京高安屯二氧化碳排放浓度数据](https://www.nbsdc.cn/general/dataDetail?id=69a705af195d2650b5d799c7&type=1) · [火电与生活垃圾焚烧烟气在线监测数据](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) |
+| 协同焚烧与示范工程运行试验 | [600 t/d炉排炉有机固废协同焚烧试验](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd2bb16e07b0603a834&type=1) · [源头分类工业有机固废协同焚烧实测](https://www.nbsdc.cn/general/dataDetail?id=66606fd7195d266d328f43b5&type=1) · [1000 t/d有机固废流化床示范试运行数据](https://www.nbsdc.cn/general/dataDetail?id=64edc8fbbb16e07753c357ad&type=1) · [三河与嘉兴焚烧示范工程稳定运行报表](https://www.nbsdc.cn/general/dataDetail?id=66606fd0195d266d328f4395&type=1) · [吴江垃圾焚烧发电扩建工程锅炉汽机性能试验](https://www.nbsdc.cn/general/dataDetail?id=64edc8e1bb16e07753c356e4&type=1) · [嘉兴嘉源康恒炉排炉HCl/HF实测](https://www.nbsdc.cn/general/dataDetail?id=66606fca195d266d328f437e&type=1) |
 | 厌氧消化与产气预测 | [农场沼气装置过程及气象监测](https://data.mendeley.com/datasets/gk3f363sfg/1) · [美国Muscatine全规模协同厌氧消化](https://doi.org/10.25820/data.006715) · [餐厨垃圾与污泥协同消化实验数据](https://zenodo.org/records/21079219) · [农业废弃物中试厌氧消化](https://zenodo.org/records/15691684) · [废酵母生物质厌氧消化](https://zenodo.org/records/3461520) |
 | 堆肥过程及产品质量 | [生物炭鸡粪堆肥工艺数据](https://zenodo.org/records/4763775) · [北海地区119份堆肥性质](https://zenodo.org/records/17660929) · [家庭堆肥生物塑料观察数据](https://zenodo.org/records/4058568) · [法国工业规模堆肥监测试验](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) |
 | 渗滤液产量、处理与渗漏 | [异常升温填埋场渗滤液](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) · [填埋场一级与二级渗滤液PFAS](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) · [填埋气冷凝液及其他水相PFAS](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) · [俄亥俄州填埋场渗滤液量及面积](https://data.mendeley.com/datasets/rmn843c3bk/4) · [垃圾渗滤液中试SBR长期硝化数据](https://data.mendeley.com/datasets/269yr8p4ch/2) · [渗滤液两级吹脱氨回收](https://data.mendeley.com/datasets/nr56kpzz4s/1) · [填埋场渗滤液渗漏稳定同位素数据库](https://data.mendeley.com/datasets/bmf3snst4p/1) |
@@ -124,26 +126,46 @@
 - <a id="dataset-sortwaste"></a>[密集工业分选检测数据 (SortWaste)](https://github.com/sarainacio/SortWaste) — 工业输送带俯视图像，含密集、重叠、变形可回收物的检测框。 `现场实测` `公开数据入口` `images; boxes` · [论文 / 相关来源](https://sortwaste.di.ubi.pt/)
 - <a id="dataset-realwaste"></a>[真实填埋场垃圾图像分类 (RealWaste)](https://doi.org/10.24432/C5SS4G) — 填埋场环境采集4752张、9类垃圾图像；UCI与作者仓库许可声明不一致，使用前核对。 `现场实测` `公开数据入口` `images` · [论文 / 相关来源](https://github.com/sam-single/realwaste)
 - <a id="dataset-ws2"></a>[WS2工业垃圾分选分割 (WS2 waste sorting segmentation)](https://zenodo.org/records/14793518) — 真实垃圾分选前后图像；9,563张无标注训练与验证图像、1,497张带掩膜测试图像。 `现场实测` `公开数据入口` `Images; masks` · [论文 / 相关来源](https://arxiv.org/abs/2509.06485)
-- <a id="dataset-trashnet"></a>[经典六类垃圾图像分类 (TrashNet)](https://github.com/garythung/trashnet) — 白色背景2527张单物体图像、6类别，非工业传送带场景。 `实验/中试` `公开数据入口` `images`
-- <a id="dataset-bulky"></a>[大件垃圾多光谱分类 (Bulky Waste Classification From a Distance)](https://zenodo.org/records/14616139) — 大件垃圾材质识别实验室多光谱数据。 `实验/中试` `公开数据入口` `multispectral data`
-- <a id="dataset-polymer-spectral"></a>[塑料与基底混合光谱库 (NIR/SWIR Spectral Library of Plastic-Substrate Mixtures)](https://zenodo.org/records/14419753) — PE、PET、PLA、PP、PVC、SBR等塑料及基底混合物的反射/吸收光谱。 `实验/中试` `公开数据入口` `CSV; ENVI`
-- <a id="dataset-virgin-polymer"></a>[原生聚合物板材高光谱 (VIS-NIR Hyperspectral Images of Virgin Polymer Plates)](https://zenodo.org/records/18641968) — 24个原生聚合物样品VIS/NIR原始及融合光谱，为参考材料而非真实废塑料。 `实验/中试` `公开数据入口` `HSI`
-- <a id="dataset-weee-rgb-mass"></a>[废弃电器电子设备RGB图像与粒子质量 (WEEE RGB images and particle mass measurements)](https://doi.org/10.48328/tudatalib-1743) — 商业电子废物处理产线的物料在工业规模传感分选机上测量；82,068条称重记录、1,976个提取颗粒质量及关联RGB图像。 `实验/中试` `公开数据入口` `CSV; PNG` · [论文 / 相关来源](https://doi.org/10.1016/j.wasman.2025.114904)
-- <a id="dataset-thermalrgbtrash"></a>[ThermalRGBTrash热红外与RGB垃圾图像 (ThermalRGBTrash)](https://doi.org/10.5281/zenodo.20256622) — 分选试验中通过软件同步的四种材质RGB与长波红外图像。 `实验/中试` `公开数据入口` `Paired videos; annotations` · [论文 / 相关来源](https://doi.org/10.3390/s26165017)
+- <a id="dataset-trashnet"></a>[经典六类垃圾图像分类 (TrashNet)](https://github.com/garythung/trashnet) — 白色背景2527张单物体图像、6类别，非工业传送带场景。 `实验/工程试验` `公开数据入口` `images`
+- <a id="dataset-bulky"></a>[大件垃圾多光谱分类 (Bulky Waste Classification From a Distance)](https://zenodo.org/records/14616139) — 大件垃圾材质识别实验室多光谱数据。 `实验/工程试验` `公开数据入口` `multispectral data`
+- <a id="dataset-polymer-spectral"></a>[塑料与基底混合光谱库 (NIR/SWIR Spectral Library of Plastic-Substrate Mixtures)](https://zenodo.org/records/14419753) — PE、PET、PLA、PP、PVC、SBR等塑料及基底混合物的反射/吸收光谱。 `实验/工程试验` `公开数据入口` `CSV; ENVI`
+- <a id="dataset-virgin-polymer"></a>[原生聚合物板材高光谱 (VIS-NIR Hyperspectral Images of Virgin Polymer Plates)](https://zenodo.org/records/18641968) — 24个原生聚合物样品VIS/NIR原始及融合光谱，为参考材料而非真实废塑料。 `实验/工程试验` `公开数据入口` `HSI`
+- <a id="dataset-weee-rgb-mass"></a>[废弃电器电子设备RGB图像与粒子质量 (WEEE RGB images and particle mass measurements)](https://doi.org/10.48328/tudatalib-1743) — 商业电子废物处理产线的物料在工业规模传感分选机上测量；82,068条称重记录、1,976个提取颗粒质量及关联RGB图像。 `实验/工程试验` `公开数据入口` `CSV; PNG` · [论文 / 相关来源](https://doi.org/10.1016/j.wasman.2025.114904)
+- <a id="dataset-thermalrgbtrash"></a>[ThermalRGBTrash热红外与RGB垃圾图像 (ThermalRGBTrash)](https://doi.org/10.5281/zenodo.20256622) — 分选试验中通过软件同步的四种材质RGB与长波红外图像。 `实验/工程试验` `公开数据入口` `Paired videos; annotations` · [论文 / 相关来源](https://doi.org/10.3390/s26165017)
 - <a id="dataset-mixed-recyclables"></a>[混合可回收物输送带图像 (Images of Mixed-Type Recyclable Waste)](https://zenodo.org/records/10972941) — RECLAIM项目混合可回收物RGB输送带图像，含PET、HDPE、铝等；采集工况待确认。 `采集来源待确认` `公开数据入口` `images`
 
 <a id="wte"></a>
 ## 垃圾焚烧与能源化
 
-- <a id="dataset-lujiashan"></a>[北京鲁家山垃圾焚烧运行数据 (Beijing Lujiashan MSWI Process Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) — 5761组60秒间隔实测，20个状态变量，含炉温、蒸汽流量、炉氧量和一次风。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.qdjYXIaE)
-- <a id="dataset-gaoantun"></a>[北京高安屯CO排放建模数据 (Beijing Gao'antun MSWI CO Modeling Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) — 实际DCS一秒采样经5分钟均值及异常值剔除，含CO排放和过程变量。 `现场实测` `数据平台` `time series`
+**[垃圾焚烧DCS/CEMS专项核查](docs/wte-dcs-cems-review.md)** · [CSV](data/wte-operational-sources.csv) · [JSON](data/wte-operational-sources.json)
+
+区别原始采集/传输间隔、发布数据间隔与报表周期；同厂同期文件可能重叠。国家基础学科公共科学数据中心已核查文件目录，获取需登录，尚未下载原始文件。
+
+- <a id="dataset-nbs-zju-dcs"></a>[浙江大学炉排炉与循环流化床焚烧DCS (Zhejiang University grate/CFB incineration DCS)](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) — 实际DCS：130 t/h蒸汽循环流化床（225测点，2021-01-08至28）和750 t/d炉排炉（201测点，2021-05-18至06-07）；648.06 MB、3文件。MODBUS RTU传输500 ms，存档行间隔待验。 `现场实测` `数据平台` `RAR; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.fufXY81O)
+- <a id="dataset-lujiashan"></a>[北京鲁家山垃圾焚烧运行数据 (Beijing Lujiashan MSWI Process Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) — 2024-03-10至13，5761个60秒时间点，20变量（炉温、蒸汽流量、氧量、一次风等）；1022.08 KB。与烟气及数字孪生同厂同期。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.qdjYXIaE)
+- <a id="dataset-lujiashan-cems"></a>[北京鲁家山烟气污染物检测数据 (Beijing Lujiashan flue-gas pollutant measurements)](https://www.nbsdc.cn/general/dataDetail?id=69a705b2195d2650b5d799cf&type=1) — 2024-03-10至12实测NOx、SO2、CO、HCl及辅助变量，1分钟、1.61 MB。与鲁家山DCS/孪生同批次。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.VSrwmtIo)
+- <a id="dataset-lujiashan-digital-twin"></a>[北京鲁家山数字孪生系统数据 (Beijing Lujiashan digital-twin input dataset)](https://www.nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799cb&type=1) — 实际DCS及烟气记录经线性插值，2024-03-10至12，1分钟、9.12 MB；含SO2、NOx、CO、烟温/流量、炉温、氧量。非纯仿真，与鲁家山其他两档同批次。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.aawPDPYj)
+- <a id="dataset-gaoantun"></a>[北京高安屯CO排放建模数据 (Beijing Gao'antun MSWI CO Modeling Dataset)](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) — 2023年3月某日，原DCS 1秒采集、发布5分钟均值并剔除异常值，1.04 MB；含CO及过程变量。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.tEsgF1TZ)
+- <a id="dataset-gaoantun-oxygen"></a>[北京高安屯烟气含氧量数据 (Beijing Gao'antun flue-gas oxygen dataset)](https://www.nbsdc.cn/general/dataDetail?id=69a705ae195d2650b5d799c5&type=1) — 2021年3月某日16小时，原始1秒、发布60秒均值并过滤，857样本、6关键变量、61.49 KB；一次/二次风、给料/炉排速度、氨水及氧量。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.jYqto1Lp)
+- <a id="dataset-gaoantun-furnace-temp"></a>[北京高安屯炉膛温度建模数据 (Beijing Gao'antun furnace-temperature modeling dataset)](https://www.nbsdc.cn/general/dataDetail?id=69a705ad195d2650b5d799c3&type=1) — 2021年某日08:00–24:00，原始1秒，经均值、异常值处理及缺失补全，857样本、6特征变量、63.97 KB；最终平均间隔未明确。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.Q5UrM2YD)
+- <a id="dataset-gaoantun-co2"></a>[北京高安屯二氧化碳排放浓度数据 (Beijing Gao'antun CO2 concentration dataset)](https://www.nbsdc.cn/general/dataDetail?id=69a705af195d2650b5d799c7&type=1) — 2021年3月某日08:00–20:00，原始1秒，经均值与对齐，720样本、CO2输入输出、31.33 KB；最终间隔未明确。 `现场实测` `数据平台` `XLSX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.dIc2SihY)
+- <a id="dataset-ganzhou-cems"></a>[赣州中国恩菲3号炉烟气排放数据库 (Ganzhou ENFI incinerator organic-waste flue-gas database)](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd0bb16e07b0603a824&type=1) — 赣州中国恩菲3号焚烧炉实测颗粒物、SO2、CO、NOx等，7.01 MB、ACCDB与说明；间隔及覆盖期未公布。 `现场实测` `数据平台` `ACCDB; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.NBWb3KR1)
+- <a id="dataset-cfb-commissioning"></a>[1000 t/d有机固废流化床示范试运行数据 (1000 t/d organic-waste CFB demonstration commissioning data)](https://www.nbsdc.cn/general/dataDetail?id=64edc8fbbb16e07753c357ad&type=1) — 1000 t/d实际示范工程试运行，控制系统记录每小时汽水、燃烧、烟气、氧量、给料与出渣及班次累计量；57.52 KB、2文件。 `现场实测` `数据平台` `XLSX; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.45eFvMkg)
+- <a id="dataset-sanhe-jiaxing-operation"></a>[三河与嘉兴焚烧示范工程稳定运行报表 (Sanhe and Jiaxing WtE stable operation reports)](https://www.nbsdc.cn/general/dataDetail?id=66606fd0195d266d328f4395&type=1) — 两座实际示范厂超3个月稳定运行报表，含生产及水处理日报、入炉垃圾、热值、发电、蒸汽和渗滤液。24.45 MB、90文件；日内间隔未明，非高频DCS。 `现场实测` `数据平台` `XLS; XLSX; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.yyT4RjaG)
 - <a id="dataset-china-wte-cems"></a>[全国生活垃圾焚烧自动监测公开平台 (China MSWI Automatic Monitoring Disclosure)](https://xxgk.envsc.cn/) — 公开五项烟气污染物日均值、炉温曲线及数据标记；非完整DCS批量数据下载。 `监管/官方统计` `数据平台` `web portal` · [论文 / 相关来源](https://ljgk.envsc.cn/index.html)
 - <a id="dataset-taiwan-wte-monthly"></a>[台湾焚烧厂月度运行报告 (Taiwan incinerator monthly operating reports)](https://data.gov.tw/dataset/6366) — 厂级月度上报焚烧处理量、灰渣、活性炭、发售电量及运行停炉小时数；八里厂补充入口含平均热值。 `监管/官方统计` `数据平台` `CSV; JSON; XML` · [论文 / 相关来源](https://data.gov.tw/dataset/123651)
 - <a id="dataset-taiwan-wte-emissions"></a>[台湾焚烧厂烟气排放监测 (Taiwan incinerator air pollution monitoring)](https://data.gov.tw/dataset/6368) — 厂名、申报日期、NOx、SOx、COx、HCl、颗粒物、不透光率、分炉二噁英检测及异常排放；按月更新，非秒级DCS。桃园市为补充入口。 `监管/官方统计` `数据平台` `CSV; JSON; XML` · [论文 / 相关来源](https://data.gov.tw/en/datasets/76757)
-- <a id="dataset-hazwaste-dioxin"></a>[危废回转窑中试二噁英实验 (Pilot Rotary Kiln Hazardous Waste Dioxin Dataset)](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) — 危废回转窑中试不同组分条件下二噁英生成与抑制实验数据。 `实验/中试` `数据平台` `experimental data`
-- <a id="dataset-toner-sludge"></a>[废墨粉与污泥流化床烟气数据 (Fluidised Bed Combustion of Toner Powder with Sewage Sludge)](https://zenodo.org/records/19817367) — 流化床燃烧试验40分钟、10秒间隔的多组分烟气浓度。 `实验/中试` `公开数据入口` `time series`
+- <a id="dataset-vancouver-wte-cems"></a>[加拿大大温哥华垃圾焚烧厂CEMS排放 (Metro Vancouver WtE CEMS reports)](https://metrovancouver.org/services/solid-waste/reports-and-operational-certificate) — 3台炉，历史CEMS日均值按月报发布，另公开最新30分钟/24小时均值；含不透光率、CO、HCl、SO2、NOx、总烃。总规模和批量导出待验。 `监管/官方统计` `数据平台` `monthly reports; web tables` · [论文 / 相关来源](https://metrovancouver.org/services/solid-waste/continuous-environmental-monitoring-data)
+- <a id="dataset-beddington-wte-cems"></a>[英国Beddington焚烧厂排放监测报告 (Beddington ERF emissions reports)](https://www.beddingtonerf.info/emissions-archive.html) — 两烟囱，厂内每10秒测量、10分钟均值用于监管；运营方每月两次提供PDF排放报告。报告内时间分辨率及总文件规模未确认。 `监管/官方统计` `数据平台` `PDF reports`
+- <a id="dataset-dublin-wte-cems"></a>[爱尔兰都柏林焚烧厂DCS/CEMS临时公开数据 (Dublin WtE DCS/CEMS provisional disclosure)](https://dublinwastetoenergy.ie/emissions-data/) — 实际DCS自动公开两台炉温、前一日30分钟烟气均值和历史日均值。未完成最终质控，运营方注明不得用于出版文档；无批量原始数据下载。 `监管/官方统计` `数据平台` `HTML tables`
+- <a id="dataset-hazwaste-dioxin"></a>[危废回转窑中试二噁英实验 (Pilot Rotary Kiln Hazardous Waste Dioxin Dataset)](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) — 危废回转窑中试不同组分条件下二噁英生成与抑制实验数据。 `实验/工程试验` `数据平台` `experimental data`
+- <a id="dataset-toner-sludge"></a>[废墨粉与污泥流化床烟气数据 (Fluidised Bed Combustion of Toner Powder with Sewage Sludge)](https://zenodo.org/records/19817367) — 流化床燃烧试验40分钟、10秒间隔的多组分烟气浓度。 `实验/工程试验` `公开数据入口` `time series`
+- <a id="dataset-grate-cocombustion"></a>[600 t/d炉排炉有机固废协同焚烧试验 (Full-scale 600 t/d grate furnace co-combustion trial)](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd2bb16e07b0603a834&type=1) — 600 t/d实际炉排炉协同焚烧污泥、沼渣及渗滤液浓缩液等，配比、炉排动作时间和一二次风。5.25 MB、3文件；非日常连续DCS，间隔未公布。 `实验/工程试验` `数据平台` `ACCDB; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.dhMrh2kg)
+- <a id="dataset-wujiang-performance"></a>[吴江垃圾焚烧发电扩建工程锅炉汽机性能试验 (Wujiang WtE boiler/turbine performance tests)](https://www.nbsdc.cn/general/dataDetail?id=64edc8e1bb16e07753c356e4&type=1) — 真实扩建工程锅炉、汽机性能试验，垃圾/污泥处理量、蒸汽、热效率和颗粒物、SO2、NOx、HCl、CO、Hg；36.11 KB、2文件，非连续DCS。 `实验/工程试验` `数据平台` `test report files` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.LT7ziVCk)
+- <a id="dataset-source-sorted-cocombustion"></a>[源头分类工业有机固废协同焚烧实测 (Source-sorted industrial organic waste co-incineration field trial)](https://www.nbsdc.cn/general/dataDetail?id=66606fd7195d266d328f43b5&type=1) — 实际工程0/10/20%掺烧工况，原料组分、热值、工况及烟囱/锅炉出口污染物（二噁英、PAHs、NOx、SO2、HCl、HF）；4.9 MB、18文件，间隔未明。 `实验/工程试验` `数据平台` `XLSX; XLS; PDF; CSV; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.MbhYTiZ2)
+- <a id="dataset-jiaxing-acid-gas"></a>[嘉兴嘉源康恒炉排炉HCl/HF实测 (Jiaxing grate furnace HCl/HF field measurements)](https://www.nbsdc.cn/general/dataDetail?id=66606fca195d266d328f437e&type=1) — 嘉兴嘉源康恒1号炉2021-08-09至12实测，不同工况省煤器后、布袋前后HF/HCl，26.95 KB、2文件；非连续CEMS。 `实验/工程试验` `数据平台` `XLSX; DOCX` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.Arz7mnwl)
+- <a id="dataset-china-flue-gas-online"></a>[火电与生活垃圾焚烧烟气在线监测数据 (China power and MSWI flue-gas online monitoring dataset)](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) — 原平台503.6 MB、211文件；垃圾焚烧与火电目录分开，焚烧分支有7个烟气监测点子目录。含DCS炉温、O2、NOx、SO2、HCl、CO、颗粒物、压力、湿度、流量；间隔未公布。 `混合来源` `数据平台` `XLSX; DOCX; archive` · [论文 / 相关来源](https://cstr.cn/16666.11.nbsdc.d0QgCRXt)
 - <a id="dataset-china-wte-inventory"></a>[中国876座焚烧厂资源与污染清单 (China Sustainable Waste Incineration Inventory)](https://doi.org/10.6084/m9.figshare.30119083) — 2002—2022年876座焚烧厂地理、工艺、运行及副产物处理清单及研究源数据。 `混合来源` `公开数据入口` `data archive` · [论文 / 相关来源](https://www.nature.com/articles/s43247-025-02859-0)
-- <a id="dataset-china-flue-gas-online"></a>[火电与生活垃圾焚烧烟气在线监测数据 (China power and MSWI flue-gas online monitoring dataset)](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) — 二级数据集索引（链接国家基础学科公共科学数据中心）描述约503 MB火电及垃圾焚烧多炉DCS/烟气记录，含气体、温度、流量等；需核实行业拆分与下载权限。 `混合来源` `数据平台` `DCS tabular data (index)` · [论文 / 相关来源](https://www.selectdataset.com/dataset/c0784bae2778f977227c897883a69de0/%E7%83%9F%E6%B0%94%E6%B1%A1%E6%9F%93%E7%89%A9%E6%8E%92%E6%94%BE%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E9%9B%86)
 - <a id="dataset-china-wte-efficiency"></a>[中国焚烧效率与能源优化研究数据 (Efficiency Hierarchy of Waste Incineration in China – Source Data)](https://doi.org/10.6084/m9.figshare.30801542) — 全国焚烧能源与污染评估的图表源数据及代码，原始监测平台另行索引。 `推算/汇编` `公开数据入口` `source data; code` · [论文 / 相关来源](https://www.nature.com/articles/s41467-026-69897-w)
 
 <a id="organic"></a>
@@ -151,13 +173,13 @@
 
 - <a id="dataset-farm-biogas"></a>[农场沼气装置过程及气象监测 (Process Monitoring and Weather Data on Farm-Scale Biogas Digesters)](https://data.mendeley.com/datasets/gk3f363sfg/1) — 农场规模消化器温度、pH、停留时间、产气量、甲烷含量、挥发性固体去除及天气。 `现场实测` `公开数据入口` `ZIP`
 - <a id="dataset-muscatine-codigestion"></a>[美国Muscatine全规模协同厌氧消化 (Muscatine full-scale anaerobic co-digestion)](https://doi.org/10.25820/data.006715) — 2020—2023年市政设施高浓度工业有机废物与污泥协同厌氧消化；分钟级SCADA、沼气及实验室与运行记录。 `现场实测` `公开数据入口` `Tabular data` · [论文 / 相关来源](https://doi.org/10.1021/acsestengg.3c00435)
-- <a id="dataset-kalbro"></a>[餐厨垃圾与污泥协同消化实验数据 (KALBRO Biodegradable Waste Recovery Dataset)](https://zenodo.org/records/21079219) — 餐厨垃圾与污泥批次、实验室及中试协同消化，含BMP、成分、微生物及LCA。 `实验/中试` `公开数据入口` `data archive`
-- <a id="dataset-agro-ad"></a>[农业废弃物中试厌氧消化 (Pilot-Scale Anaerobic Digestion of On-Farm Agro-Residues)](https://zenodo.org/records/15691684) — 农业残余物中试厌氧消化与高温后消化、消化残余物质量数据。 `实验/中试` `公开数据入口` `XLSX` · [论文 / 相关来源](https://doi.org/10.1016/j.wmb.2025.100201)
-- <a id="dataset-yeast-ad"></a>[废酵母生物质厌氧消化 (Biogas Production from Concentrated Yeast Biomass)](https://zenodo.org/records/3461520) — 2018—2019年浓缩酵母生物质中温、高温消化实验记录。 `实验/中试` `公开数据入口` `XLSX`
-- <a id="dataset-compost-manure"></a>[生物炭鸡粪堆肥工艺数据 (Biochar-Poultry Manure Compost)](https://zenodo.org/records/4763775) — 鸡粪与生物炭堆肥温度，以及原料、混料和产品营养成分。 `实验/中试` `公开数据入口` `CSV; XLSX`
-- <a id="dataset-northsea-compost"></a>[北海地区119份堆肥性质 (North Sea Region Compost Dataset)](https://zenodo.org/records/17660929) — 119份堆肥的67种物理、化学及生物性质测定。 `实验/中试` `公开数据入口` `tabular`
-- <a id="dataset-bioplastic-compost"></a>[家庭堆肥生物塑料观察数据 (Bioplastic Compost Data)](https://zenodo.org/records/4058568) — 4台家庭堆肥器的温度、视觉与气味观察，公民科学数据。 `实验/中试` `公开数据入口` `spreadsheet`
-- <a id="dataset-france-industrial-compost"></a>[法国工业规模堆肥监测试验 (Full-scale industrial composting experiments)](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) — 工业规模受控堆肥试验，约四个月监测温度、含水率、堆肥品质、塑料降解及水能消耗；13个子数据合并收录。 `实验/中试` `公开数据入口` `Tables; images` · [论文 / 相关来源](https://doi.org/10.1016/j.biortech.2024.130670)
+- <a id="dataset-kalbro"></a>[餐厨垃圾与污泥协同消化实验数据 (KALBRO Biodegradable Waste Recovery Dataset)](https://zenodo.org/records/21079219) — 餐厨垃圾与污泥批次、实验室及中试协同消化，含BMP、成分、微生物及LCA。 `实验/工程试验` `公开数据入口` `data archive`
+- <a id="dataset-agro-ad"></a>[农业废弃物中试厌氧消化 (Pilot-Scale Anaerobic Digestion of On-Farm Agro-Residues)](https://zenodo.org/records/15691684) — 农业残余物中试厌氧消化与高温后消化、消化残余物质量数据。 `实验/工程试验` `公开数据入口` `XLSX` · [论文 / 相关来源](https://doi.org/10.1016/j.wmb.2025.100201)
+- <a id="dataset-yeast-ad"></a>[废酵母生物质厌氧消化 (Biogas Production from Concentrated Yeast Biomass)](https://zenodo.org/records/3461520) — 2018—2019年浓缩酵母生物质中温、高温消化实验记录。 `实验/工程试验` `公开数据入口` `XLSX`
+- <a id="dataset-compost-manure"></a>[生物炭鸡粪堆肥工艺数据 (Biochar-Poultry Manure Compost)](https://zenodo.org/records/4763775) — 鸡粪与生物炭堆肥温度，以及原料、混料和产品营养成分。 `实验/工程试验` `公开数据入口` `CSV; XLSX`
+- <a id="dataset-northsea-compost"></a>[北海地区119份堆肥性质 (North Sea Region Compost Dataset)](https://zenodo.org/records/17660929) — 119份堆肥的67种物理、化学及生物性质测定。 `实验/工程试验` `公开数据入口` `tabular`
+- <a id="dataset-bioplastic-compost"></a>[家庭堆肥生物塑料观察数据 (Bioplastic Compost Data)](https://zenodo.org/records/4058568) — 4台家庭堆肥器的温度、视觉与气味观察，公民科学数据。 `实验/工程试验` `公开数据入口` `spreadsheet`
+- <a id="dataset-france-industrial-compost"></a>[法国工业规模堆肥监测试验 (Full-scale industrial composting experiments)](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) — 工业规模受控堆肥试验，约四个月监测温度、含水率、堆肥品质、塑料降解及水能消耗；13个子数据合并收录。 `实验/工程试验` `公开数据入口` `Tables; images` · [论文 / 相关来源](https://doi.org/10.1016/j.biortech.2024.130670)
 - <a id="dataset-ad-emission"></a>[厌氧消化厂甲烷排放数据 (Whole-Site Methane Emissions from Anaerobic Digestion Plants)](https://zenodo.org/records/14165793) — 按装置配置研究厂区甲烷排放的原始及二手数据与排放因子。 `混合来源` `公开数据入口` `tabular`
 
 <a id="landfill"></a>
@@ -169,7 +191,7 @@
 - <a id="dataset-epa-lmop"></a>[美国填埋场与填埋气项目清单 (EPA LMOP Landfill Technical Data)](https://www.epa.gov/lmop/landfill-technical-data) — 美国2600多座生活垃圾填埋场状态、容量、存量、气体收集与能源项目。 `监管/官方统计` `数据平台` `XLSX`
 - <a id="dataset-ohio-leachate"></a>[俄亥俄州填埋场渗滤液量及面积 (Ohio MSW Landfill Leachate Volumes and Surface Areas)](https://data.mendeley.com/datasets/rmn843c3bk/4) — 俄亥俄州填埋场月度渗滤液量、场地标识、面积和管理方式。 第4版增加图表支撑工作簿，同一资源仅计一次。 `监管/官方统计` `公开数据入口` `CSV; XLSX` · [论文 / 相关来源](https://www.sciencedirect.com/science/article/pii/S2352340923000793)
 - <a id="dataset-etlf-gas"></a>[异常升温填埋场填埋气特征 (Elevated-temperature landfill gas characteristics)](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) — 多个异常升温填埋场气井监测值；运营方上报州监管部门、EPA进行二次分析，并非EPA原始遥测。 `监管/官方统计` `公开数据入口` `XLSX` · [论文 / 相关来源](https://doi.org/10.23719/1527938)
-- <a id="dataset-leachate-sbr"></a>[垃圾渗滤液中试SBR长期硝化数据 (Long-Term Pilot SBR Nitrification of Landfill Leachate (V2))](https://data.mendeley.com/datasets/269yr8p4ch/2) — 61周中试SBR运行、渗滤液水质、氧化速率及微生物测序数据。 `实验/中试` `公开数据入口` `XLSX` · [论文 / 相关来源](https://doi.org/10.1016/j.jwpe.2024.106895)
+- <a id="dataset-leachate-sbr"></a>[垃圾渗滤液中试SBR长期硝化数据 (Long-Term Pilot SBR Nitrification of Landfill Leachate (V2))](https://data.mendeley.com/datasets/269yr8p4ch/2) — 61周中试SBR运行、渗滤液水质、氧化速率及微生物测序数据。 `实验/工程试验` `公开数据入口` `XLSX` · [论文 / 相关来源](https://doi.org/10.1016/j.jwpe.2024.106895)
 - <a id="dataset-leachate-ammonia"></a>[渗滤液两级吹脱氨回收 (Integrated Two-Stage Stripping for Ammonia Recovery from Landfill Leachate)](https://data.mendeley.com/datasets/nr56kpzz4s/1) — 二氧化碳吹脱动力学、氨吹脱优化、GC-MS及运行成本的实验和模型图表数据。 `混合来源` `公开数据入口` `XLSX`
 - <a id="dataset-us-landfill-methane"></a>[美国填埋场甲烷羽流与排放估计 (Quantifying Methane Emissions from United States Landfills)](https://zenodo.org/records/10642570) — 航空遥感甲烷羽流图像、掩膜和事件表；关联EPA表含反演排放率及不确定性。 `推算/汇编` `公开数据入口` `GeoTIFF; CSV; XLSX` · [论文 / 相关来源](https://catalog.data.gov/dataset/dataset-for-science-2024-publication)
 - <a id="dataset-global-hsi-methane"></a>[全球固废甲烷超级排放源 (Global Identification of Solid Waste Methane Super Emitters)](https://zenodo.org/records/13643544) — 卫星高光谱反演、填埋场排放时序及图像，排放率属于反演估计。 `推算/汇编` `公开数据入口` `CSV; NetCDF; images` · [论文 / 相关来源](https://doi.org/10.1021/acs.est.4c14196)
@@ -180,11 +202,11 @@
 <a id="recycling"></a>
 ## 资源回收与再生利用工艺
 
-- <a id="dataset-plastic-pyrolysis"></a>[混合废塑料催化热解实验 (Optimization of Pyrolysis Processes for Mixed Plastic Waste (V3))](https://data.mendeley.com/datasets/zjkmpf5hfz/3) — 利马大学16次混合PET/HDPE催化热解实验及模拟优化资料。 `实验/中试` `公开数据入口` `data archive`
-- <a id="dataset-co-hydropyrolysis"></a>[木材与聚乙烯协同加氢热解 (Chilean Oak and Polyethylene Co-Hydropyrolysis)](https://data.mendeley.com/datasets/6xb48vg9rb/1) — 木质生物质与LDPE/HDPE催化及非催化热转化实验设计数据。 `实验/中试` `公开数据入口` `tabular`
-- <a id="dataset-battery-blackmass"></a>[废锂离子电池黑粉表征 (NMC Black Mass Characterization)](https://zenodo.org/records/14918160) — 退役锂离子电池NMC黑粉材料表征、图表及计算数据。 `实验/中试` `公开数据入口` `data archive`
-- <a id="dataset-recycled-cells"></a>[回收18650电池性能表征 (CERBEA 18650 Recycled Cell Characterization)](https://zenodo.org/records/14878726) — 360只回收18650锂电池电性能及外观记录。 `实验/中试` `公开数据入口` `tabular; images`
-- <a id="dataset-sludge-pyrolysis"></a>[污泥热解动力学与燃料产物 (Sewage Sludge Pyrolysis Kinetics and Biofuel Data)](https://data.mendeley.com/datasets/r4tb4nbsbc/1) — 污泥热解热重数据、炭产物XRF及非冷凝气体表征。 `实验/中试` `公开数据入口` `tabular`
+- <a id="dataset-plastic-pyrolysis"></a>[混合废塑料催化热解实验 (Optimization of Pyrolysis Processes for Mixed Plastic Waste (V3))](https://data.mendeley.com/datasets/zjkmpf5hfz/3) — 利马大学16次混合PET/HDPE催化热解实验及模拟优化资料。 `实验/工程试验` `公开数据入口` `data archive`
+- <a id="dataset-co-hydropyrolysis"></a>[木材与聚乙烯协同加氢热解 (Chilean Oak and Polyethylene Co-Hydropyrolysis)](https://data.mendeley.com/datasets/6xb48vg9rb/1) — 木质生物质与LDPE/HDPE催化及非催化热转化实验设计数据。 `实验/工程试验` `公开数据入口` `tabular`
+- <a id="dataset-battery-blackmass"></a>[废锂离子电池黑粉表征 (NMC Black Mass Characterization)](https://zenodo.org/records/14918160) — 退役锂离子电池NMC黑粉材料表征、图表及计算数据。 `实验/工程试验` `公开数据入口` `data archive`
+- <a id="dataset-recycled-cells"></a>[回收18650电池性能表征 (CERBEA 18650 Recycled Cell Characterization)](https://zenodo.org/records/14878726) — 360只回收18650锂电池电性能及外观记录。 `实验/工程试验` `公开数据入口` `tabular; images`
+- <a id="dataset-sludge-pyrolysis"></a>[污泥热解动力学与燃料产物 (Sewage Sludge Pyrolysis Kinetics and Biofuel Data)](https://data.mendeley.com/datasets/r4tb4nbsbc/1) — 污泥热解热重数据、炭产物XRF及非冷凝气体表征。 `实验/工程试验` `公开数据入口` `tabular`
 - <a id="dataset-pet-mfa"></a>[美国PET回收物质流与分选核算 (US PET Recycling Material Flows and MRF Calculations)](https://catalog.data.gov/dataset/recycling-of-plastics-in-the-united-states-data-for-pet-flows-for-material-flow-analysis-a) — PET物质流、分选厂及再生厂计算的两套表格，非原始运行遥测。 `推算/汇编` `数据平台` `XLSX`
 - <a id="dataset-copyrolysis-condensation"></a>[生物质与塑料共热解产油数据 (Bio-Oil Yield from Biomass and Plastic Co-Pyrolysis (V2))](https://data.mendeley.com/datasets/46935ny6vz/2) — 原料组成、热解工况与不同冷凝条件下生物油产率的建模数据。 `推算/汇编` `公开数据入口` `tabular`
 - <a id="dataset-neodymium-flows"></a>[产品钕资源循环及物质流参数 (Neodymium Life Cycle and Material Flow Assumptions)](https://zenodo.org/records/8370118) — 欧洲钕物质流模型输入，含产品寿命、钕含量、部件质量及报废流向。 `模型/清单` `公开数据入口` `ODS`
@@ -197,10 +219,10 @@
 - <a id="dataset-taiwan-bottom-ash"></a>[台湾焚烧厂底渣原始检测 (Taiwan incinerator bottom ash test records)](https://data.moenv.gov.tw/en/dataset/detail/FAC_S_07) — 底渣检测日期与申报日期、设施名称、重金属和二噁英检测结果；平台按月更新。 `监管/官方统计` `数据平台` `CSV; JSON; XML`
 - <a id="dataset-taiwan-flyash-stabilized"></a>[台湾焚烧厂飞灰稳定化检测 (Taiwan stabilized fly ash test records)](https://data.gov.tw/dataset/88283) — 稳定化飞灰重金属、二噁英与抗压强度检测值，含设施、申报和检测日期；按月更新。 `监管/官方统计` `数据平台` `CSV; JSON; XML`
 - <a id="dataset-global-tailings"></a>[全球尾矿库信息平台 (Global Tailings Portal)](https://tailing.grida.no/) — 运营方披露的1,800余处尾矿设施清单，含位置、储存和风险属性；非实时监测。 `监管/官方统计` `数据平台` `Interactive database` · [论文 / 相关来源](https://tailing.grida.no/about)
-- <a id="dataset-mswi-ash-epma"></a>[焚烧炉渣EPMA和XRD数据 (MSWI Bottom Ash EPMA and XRD Data)](https://data.mendeley.com/datasets/8prbtpdstm/1) — 焚烧底渣电子探针微区分析、XRD及矿物/化学相组成。 `实验/中试` `公开数据入口` `EPMA; XRD` · [论文 / 相关来源](https://doi.org/10.1016/j.hazadv.2026.101134)
-- <a id="dataset-bottom-ash-soil"></a>[焚烧底渣流态固化土力学实验 (MSWI Bottom Ash Premixed Fluidized Solidified Soil)](https://data.mendeley.com/datasets/gkc753r7xm/1) — 复合焚烧底渣预拌流态固化土力学性质测试。 `实验/中试` `公开数据入口` `tabular`
-- <a id="dataset-coal-biomass-ash"></a>[生物质与煤燃烧灰渣性质 (Fly and Bottom Ash from Biomass and Coal)](https://zenodo.org/records/20034038) — 炉排炉与流化床生物质、煤飞灰和底灰性质，用于建材利用评价。 `实验/中试` `公开数据入口` `data archive`
-- <a id="dataset-low-clinker-cement"></a>[粉煤灰及矿渣低熟料胶凝体系 (Low-Clinker Ternary Cementitious Systems with Fly Ash and Slag)](https://zenodo.org/records/18758773) — 粉煤灰、高炉矿渣低熟料胶凝体系性能及水化实验数据。 `实验/中试` `公开数据入口` `data archive`
+- <a id="dataset-mswi-ash-epma"></a>[焚烧炉渣EPMA和XRD数据 (MSWI Bottom Ash EPMA and XRD Data)](https://data.mendeley.com/datasets/8prbtpdstm/1) — 焚烧底渣电子探针微区分析、XRD及矿物/化学相组成。 `实验/工程试验` `公开数据入口` `EPMA; XRD` · [论文 / 相关来源](https://doi.org/10.1016/j.hazadv.2026.101134)
+- <a id="dataset-bottom-ash-soil"></a>[焚烧底渣流态固化土力学实验 (MSWI Bottom Ash Premixed Fluidized Solidified Soil)](https://data.mendeley.com/datasets/gkc753r7xm/1) — 复合焚烧底渣预拌流态固化土力学性质测试。 `实验/工程试验` `公开数据入口` `tabular`
+- <a id="dataset-coal-biomass-ash"></a>[生物质与煤燃烧灰渣性质 (Fly and Bottom Ash from Biomass and Coal)](https://zenodo.org/records/20034038) — 炉排炉与流化床生物质、煤飞灰和底灰性质，用于建材利用评价。 `实验/工程试验` `公开数据入口` `data archive`
+- <a id="dataset-low-clinker-cement"></a>[粉煤灰及矿渣低熟料胶凝体系 (Low-Clinker Ternary Cementitious Systems with Fly Ash and Slag)](https://zenodo.org/records/18758773) — 粉煤灰、高炉矿渣低熟料胶凝体系性能及水化实验数据。 `实验/工程试验` `公开数据入口` `data archive`
 - <a id="dataset-china-bottom-ash-ctgan"></a>[中国垃圾焚烧底渣检测与CTGAN扩增 (MSWI bottom ash measurements and CTGAN augmentation)](https://github.com/JiayueZZZ1016/BA-CTGAN-ML) — 仓库提供底渣实测表格和独立CTGAN生成数据；原始测量与合成扩增必须区分。 `混合来源` `公开数据入口` `XLSX; CSV`
 - <a id="dataset-flyash-dioxin"></a>[飞灰低温热处理二噁英文献数据 (Fly Ash Dioxin Thermal Treatment ML Dataset)](https://data.mendeley.com/datasets/btdthtxhp2/1) — 12篇文献整理102条飞灰低温热处理样本，含组成、工况及二噁英相关数据。 `推算/汇编` `公开数据入口` `tabular`
 - <a id="dataset-futuram-ash-slag-sludge"></a>[FUTURAM灰渣及污泥组分 (FUTURAM ash, slag and sludge composition)](https://doi.org/10.5281/zenodo.20340605) — 文献标准化汇编：8,546个数据点、518个样品、183个来源、11类工业废物流；非单厂连续监测。 `推算/汇编` `公开数据入口` `Tabular data` · [论文 / 相关来源](https://www.sciencedirect.com/science/article/pii/S2352340926009613)
@@ -209,9 +231,9 @@
 ## 建筑与拆除垃圾
 
 - <a id="dataset-beijing-cwd-landfills"></a>[北京建筑垃圾堆填场遥感影像 (Beijing construction and demolition waste landfill imagery)](https://zenodo.org/records/10686118) — 北京市昌平、大兴建筑垃圾堆填场真实高分辨率卫星影像及标注，用于遥感分割。 `现场实测` `公开数据入口` `ZIP; images` · [论文 / 相关来源](https://doi.org/10.1038/s41597-024-03240-0)
-- <a id="dataset-codd"></a>[建筑拆除垃圾视觉检测 (Construction and Demolition Waste Object Detection Dataset (CODD V3))](https://data.mendeley.com/datasets/wds85kt64j/3) — 3129张RGB、16545个标注对象、10类建筑垃圾，适合检测和分割；受控分选平台。 `实验/中试` `公开数据入口` `images; boxes; masks` · [论文 / 相关来源](https://doi.org/10.1016/j.wasman.2024.02.017)
-- <a id="dataset-recycled-concrete"></a>[再生骨料混凝土抗压实验 (Experimental Recycled Aggregate Concrete Dataset (V2))](https://data.mendeley.com/datasets/5wkxzmzwnz/2) — 188种混凝土实验配合比，以再生骨料抗压强度预测为目标。 `实验/中试` `公开数据入口` `tabular`
-- <a id="dataset-cdw-tracking"></a>[建筑垃圾运动输送带跟踪 (Construction and Demolition Waste Dynamic Tracking Dataset)](https://zenodo.org/records/17447590) — 受控实验室运动输送带采集1630张高分辨率建筑垃圾图像。 `实验/中试` `公开数据入口` `images; models`
+- <a id="dataset-codd"></a>[建筑拆除垃圾视觉检测 (Construction and Demolition Waste Object Detection Dataset (CODD V3))](https://data.mendeley.com/datasets/wds85kt64j/3) — 3129张RGB、16545个标注对象、10类建筑垃圾，适合检测和分割；受控分选平台。 `实验/工程试验` `公开数据入口` `images; boxes; masks` · [论文 / 相关来源](https://doi.org/10.1016/j.wasman.2024.02.017)
+- <a id="dataset-recycled-concrete"></a>[再生骨料混凝土抗压实验 (Experimental Recycled Aggregate Concrete Dataset (V2))](https://data.mendeley.com/datasets/5wkxzmzwnz/2) — 188种混凝土实验配合比，以再生骨料抗压强度预测为目标。 `实验/工程试验` `公开数据入口` `tabular`
+- <a id="dataset-cdw-tracking"></a>[建筑垃圾运动输送带跟踪 (Construction and Demolition Waste Dynamic Tracking Dataset)](https://zenodo.org/records/17447590) — 受控实验室运动输送带采集1630张高分辨率建筑垃圾图像。 `实验/工程试验` `公开数据入口` `images; models`
 - <a id="dataset-cdw-stock-flow"></a>[建筑垃圾存量流量与资源回收模型 (FutuRaM Construction and Demolition Waste Stock and Flow)](https://zenodo.org/records/20592828) — 建筑拆除垃圾存量、流量及回收模型结果，关联建筑组分输入。 `模型/清单` `公开数据入口` `data archive` · [论文 / 相关来源](https://zenodo.org/records/20121343)
 - <a id="dataset-mmcdwaste"></a>[混合建筑垃圾多标签数据 (MM-CDWaste)](https://zenodo.org/records/17874659) — 4786张高分辨率、9类混合建筑垃圾图像；Zenodo文件受限。 `采集来源待确认` `需申请` `images`
 
@@ -219,7 +241,7 @@
 ## 危险废物、医疗废物与电子废物
 
 - <a id="dataset-epa-rcra"></a>[美国危险废物双年度监管数据 (EPA RCRA Hazardous Waste Biennial Report)](https://rcrapublic.epa.gov/rcra-hwip/data-access/filter-datasets/details/9) — 危废产生、处理、转移及接收监管申报，提供历史报告数据表。 `监管/官方统计` `数据平台` `ZIP; CSV` · [论文 / 相关来源](https://usepa.github.io/hwip/data/downloads-help/)
-- <a id="dataset-medical-waste"></a>[医疗废物RGB与立体图像 (Medical-Waste-4.0)](https://zenodo.org/records/7709001) — 医疗废物初分的RGB及双目图像，含手套、纱布、防护用品等。 `实验/中试` `公开数据入口` `RGB; stereo images` · [论文 / 相关来源](https://github.com/cnr-isti-silab/Medical-Waste-4.0-Dataset)
+- <a id="dataset-medical-waste"></a>[医疗废物RGB与立体图像 (Medical-Waste-4.0)](https://zenodo.org/records/7709001) — 医疗废物初分的RGB及双目图像，含手套、纱布、防护用品等。 `实验/工程试验` `公开数据入口` `RGB; stereo images` · [论文 / 相关来源](https://github.com/cnr-isti-silab/Medical-Waste-4.0-Dataset)
 - <a id="dataset-etid"></a>[电子废物识别图像集 (E-Tadweer Image Dataset (ETID))](https://data.mendeley.com/datasets/bndsgcspbx/1) — 整合公开场景电子废物图像与智能回收终端采集图像，需注意与来源数据重叠。 `混合来源` `公开数据入口` `images`
 - <a id="dataset-global-ewaste"></a>[全球电子废物统计 (Global E-waste Statistics Partnership)](https://globalewaste.org/) — 各国家地区电子废物产生、收集和回收指标，含统计与估算。 `混合来源` `数据平台` `data portal`
 - <a id="dataset-china-covid-medical"></a>[中国城市COVID-19医疗废物数据 (Chinese city-level COVID-19 medical waste dataset)](https://github.com/logiczhl/COVID-19-Medical-Waste-Dataset) — 343个城市医疗废物产生量、处置能力及疫情检测等输入数据；含应急能力估算，非设施实时监测。 `混合来源` `公开数据入口` `XLSX` · [论文 / 相关来源](https://www.nature.com/articles/s41893-025-01550-8)

@@ -123,10 +123,16 @@
         "tw": "焚化爐製程建模與運轉最佳化",
         "ja": "焼却炉プロセスモデル・運転最適化",
         "dataset_ids": [
+          "nbs-zju-dcs",
           "lujiashan",
+          "lujiashan-digital-twin",
           "gaoantun",
-          "toner-sludge",
-          "china-flue-gas-online"
+          "gaoantun-oxygen",
+          "gaoantun-furnace-temp",
+          "gaoantun-co2",
+          "china-flue-gas-online",
+          "cfb-commissioning",
+          "toner-sludge"
         ]
       },
       {
@@ -136,12 +142,20 @@
         "tw": "煙氣污染物與戴奧辛分析",
         "ja": "排ガス・ダイオキシン分析",
         "dataset_ids": [
+          "lujiashan-cems",
           "gaoantun",
+          "gaoantun-oxygen",
+          "gaoantun-co2",
+          "ganzhou-cems",
+          "china-flue-gas-online",
           "china-wte-cems",
           "taiwan-wte-emissions",
+          "vancouver-wte-cems",
+          "beddington-wte-cems",
+          "dublin-wte-cems",
+          "jiaxing-acid-gas",
           "hazwaste-dioxin",
-          "toner-sludge",
-          "china-flue-gas-online"
+          "toner-sludge"
         ]
       },
       {
@@ -151,10 +165,47 @@
         "tw": "焚化發電效率與設施對標",
         "ja": "発電効率・施設比較",
         "dataset_ids": [
+          "nbs-zju-dcs",
           "lujiashan",
+          "sanhe-jiaxing-operation",
+          "cfb-commissioning",
+          "wujiang-performance",
           "taiwan-wte-monthly",
           "china-wte-inventory",
           "china-wte-efficiency"
+        ]
+      },
+      {
+        "id": "wte-dcs-cems",
+        "en": "DCS / CEMS alignment & soft sensing",
+        "zh": "DCS/CEMS关联建模与软测量",
+        "tw": "DCS/CEMS關聯建模與軟量測",
+        "ja": "DCS/CEMS連携・ソフトセンサー",
+        "dataset_ids": [
+          "nbs-zju-dcs",
+          "lujiashan",
+          "lujiashan-cems",
+          "lujiashan-digital-twin",
+          "gaoantun",
+          "gaoantun-oxygen",
+          "gaoantun-furnace-temp",
+          "gaoantun-co2",
+          "china-flue-gas-online"
+        ]
+      },
+      {
+        "id": "wte-cofiring",
+        "en": "Full-scale co-incineration & operating trials",
+        "zh": "协同焚烧与示范工程运行试验",
+        "tw": "協同焚化與示範工程運轉試驗",
+        "ja": "実炉混焼・実証運転試験",
+        "dataset_ids": [
+          "grate-cocombustion",
+          "source-sorted-cocombustion",
+          "cfb-commissioning",
+          "sanhe-jiaxing-operation",
+          "wujiang-performance",
+          "jiaxing-acid-gas"
         ]
       },
       {

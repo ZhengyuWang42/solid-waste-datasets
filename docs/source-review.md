@@ -8,7 +8,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 
 ## Review decisions / 核查记录
 
-- Cite the Lujiashan and Gao’antun plant records individually. NBS metadata describes engineering operation; download/account and file contents remain untested.
+- NBS incineration resources: original publisher file directories and CSTR identifiers confirmed, login requirement observed; file contents and post-login retrieval untested. Lujiashan and Gao’antun sub-releases are kept separately but marked for campaign overlap.
 - China MSWI disclosure portal refers to official emissions reporting; nationwide analytical deposits are separate derived/mixed outputs, not duplicate raw DCS archives.
 - RealWaste: UCI and the author repository display different license notices; resolve before reuse.
 - MM-CDWaste and the 277-city Chinese decarbonization deposit: restricted files, listed for discovery and permission requests, not open downloads.
@@ -18,6 +18,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 - Related links are a paper, mirror, documentation or complementary source; they do not add to the count. Dataset-specific licenses are only recorded when identified; no blanket license applied to upstream materials.
 
 - See [v0.2.0 supplementary source review / 第二轮深度核查](source-review-v0.2.0.md) for evidence, deduplication and pending candidates.
+- See [DCS/CEMS focused review / 焚烧专项核查](wte-dcs-cems-review.md) and [structured metadata CSV](../data/wte-operational-sources.csv) for v0.3.0 size, file count, period, acquisition/released interval, and retrieval entry.
 
 ## Inventory / 资源清单
 
@@ -48,15 +49,31 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [weee-rgb-mass](https://doi.org/10.48328/tudatalib-1743) | experimental | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2025.114904) |
 | [thermalrgbtrash](https://doi.org/10.5281/zenodo.20256622) | experimental | public | CC BY 4.0 | [source](https://doi.org/10.3390/s26165017) |
 | [mixed-recyclables](https://zenodo.org/records/10972941) | unspecified | public | check upstream | — |
-| [lujiashan](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) | field | portal | check portal terms; download not tested | [source](https://cstr.cn/16666.11.nbsdc.qdjYXIaE) |
-| [gaoantun](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) | field | portal | check portal terms; download not tested | — |
+| [nbs-zju-dcs](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.fufXY81O) |
+| [lujiashan](https://nbsdc.cn/general/dataDetail?id=69a705b1195d2650b5d799cd&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.qdjYXIaE) |
+| [lujiashan-cems](https://www.nbsdc.cn/general/dataDetail?id=69a705b2195d2650b5d799cf&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.VSrwmtIo) |
+| [lujiashan-digital-twin](https://www.nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799cb&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.aawPDPYj) |
+| [gaoantun](https://nbsdc.cn/general/dataDetail?id=69a705b0195d2650b5d799c9&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.tEsgF1TZ) |
+| [gaoantun-oxygen](https://www.nbsdc.cn/general/dataDetail?id=69a705ae195d2650b5d799c5&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.jYqto1Lp) |
+| [gaoantun-furnace-temp](https://www.nbsdc.cn/general/dataDetail?id=69a705ad195d2650b5d799c3&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.Q5UrM2YD) |
+| [gaoantun-co2](https://www.nbsdc.cn/general/dataDetail?id=69a705af195d2650b5d799c7&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.dIc2SihY) |
+| [ganzhou-cems](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd0bb16e07b0603a824&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.NBWb3KR1) |
+| [cfb-commissioning](https://www.nbsdc.cn/general/dataDetail?id=64edc8fbbb16e07753c357ad&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.45eFvMkg) |
+| [sanhe-jiaxing-operation](https://www.nbsdc.cn/general/dataDetail?id=66606fd0195d266d328f4395&type=1) | field | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.yyT4RjaG) |
 | [china-wte-cems](https://xxgk.envsc.cn/) | administrative | portal | check portal terms | [source](https://ljgk.envsc.cn/index.html) |
 | [taiwan-wte-monthly](https://data.gov.tw/dataset/6366) | administrative | portal | Open Government Data License 1.0 | [source](https://data.gov.tw/dataset/123651) |
 | [taiwan-wte-emissions](https://data.gov.tw/dataset/6368) | administrative | portal | Open Government Data License 1.0 | [source](https://data.gov.tw/en/datasets/76757) |
+| [vancouver-wte-cems](https://metrovancouver.org/services/solid-waste/reports-and-operational-certificate) | administrative | portal | check upstream | [source](https://metrovancouver.org/services/solid-waste/continuous-environmental-monitoring-data) |
+| [beddington-wte-cems](https://www.beddingtonerf.info/emissions-archive.html) | administrative | portal | check upstream | — |
+| [dublin-wte-cems](https://dublinwastetoenergy.ie/emissions-data/) | administrative | portal | operator terms; provisional data not for publication | — |
 | [hazwaste-dioxin](https://www.nbsdc.cn/general/dataDetail?id=6693f1af195d2603bb01e286&type=1) | experimental | portal | check portal terms | — |
 | [toner-sludge](https://zenodo.org/records/19817367) | experimental | public | check upstream | — |
+| [grate-cocombustion](https://www.nbsdc.cn/general/dataDetail?id=64ef2dd2bb16e07b0603a834&type=1) | experimental | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.dhMrh2kg) |
+| [wujiang-performance](https://www.nbsdc.cn/general/dataDetail?id=64edc8e1bb16e07753c356e4&type=1) | experimental | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.LT7ziVCk) |
+| [source-sorted-cocombustion](https://www.nbsdc.cn/general/dataDetail?id=66606fd7195d266d328f43b5&type=1) | experimental | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.MbhYTiZ2) |
+| [jiaxing-acid-gas](https://www.nbsdc.cn/general/dataDetail?id=66606fca195d266d328f437e&type=1) | experimental | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.Arz7mnwl) |
+| [china-flue-gas-online](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) | mixed | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.d0QgCRXt) |
 | [china-wte-inventory](https://doi.org/10.6084/m9.figshare.30119083) | mixed | public | check upstream | [source](https://www.nature.com/articles/s43247-025-02859-0) |
-| [china-flue-gas-online](https://www.nbsdc.cn/general/dataDetail?id=64edfcd6bb16e0300cd4e128&type=1) | mixed | portal | check portal terms | [source](https://www.selectdataset.com/dataset/c0784bae2778f977227c897883a69de0/%E7%83%9F%E6%B0%94%E6%B1%A1%E6%9F%93%E7%89%A9%E6%8E%92%E6%94%BE%E5%9C%A8%E7%BA%BF%E7%9B%91%E6%8E%A7%E6%95%B0%E6%8D%AE%E9%9B%86) |
 | [china-wte-efficiency](https://doi.org/10.6084/m9.figshare.30801542) | derived | public | check upstream | [source](https://www.nature.com/articles/s41467-026-69897-w) |
 | [farm-biogas](https://data.mendeley.com/datasets/gk3f363sfg/1) | field | public | CC BY 4.0 | — |
 | [muscatine-codigestion](https://doi.org/10.25820/data.006715) | field | public | check upstream | [source](https://doi.org/10.1021/acsestengg.3c00435) |
