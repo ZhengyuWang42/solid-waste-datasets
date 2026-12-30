@@ -412,12 +412,18 @@
     "companion_urls": null,
     "archive_size": "85.96 MB (provider listing; abstract 76.50 MB)",
     "file_count": 60,
-    "provider_file_directory_evidence": null,
+    "provider_file_directory_evidence": "2021YFC1910403-001-厨余垃圾有机固渣高效干式厌氧发酵技术研发数据-数据说明文件.docx; 产沼气装置pH.xlsx; 产沼气装置化学需氧量.xlsx; 产沼气装置氨氮.xlsx; 水解酸化装置溶解性化学需氧量.xlsx",
     "raw_files_retrieved": false,
     "sha256": null,
     "status": "pending_file_hashes",
-    "notes": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
-    "observed_filenames": [],
+    "notes": "Browser: four selected files in 006基于自动化传感监测的干式厌氧发酵装备运行数据; pH XLSX click returned registration/login required. No raw files.",
+    "observed_filenames": [
+      "2021YFC1910403-001-厨余垃圾有机固渣高效干式厌氧发酵技术研发数据-数据说明文件.docx",
+      "产沼气装置pH.xlsx",
+      "产沼气装置化学需氧量.xlsx",
+      "产沼气装置氨氮.xlsx",
+      "水解酸化装置溶解性化学需氧量.xlsx"
+    ],
     "filename_collision_keys": []
   },
   {
@@ -498,6 +504,57 @@
     "status": "pending_file_hashes",
     "notes": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
     "observed_filenames": [],
+    "filename_collision_keys": []
+  },
+  {
+    "dataset_id": "nbs-wet-ad",
+    "landing_url": "https://www.nbsdc.cn/general/dataDetail?id=67fb6512195d265448044b9e&type=1",
+    "provider_file_directory_evidence": "2021YFC1910403-005-厨余垃圾有机浆液资源化利用与无害化处理技术研发数据集-数据说明文件.docx",
+    "raw_files_retrieved": false,
+    "sha256": null,
+    "status": "pending_file_hashes",
+    "notes": "Browser: four root folders, nested listing timed out; no raw files.",
+    "campaign_id": "2021YFC1910400",
+    "publisher_id": "16666.11.nbsdc.Qt5nmW6A",
+    "companion_urls": null,
+    "archive_size": "195.58 MB (provider listing; abstract 52.6 MB)",
+    "file_count": 49,
+    "observed_filenames": [
+      "2021YFC1910403-005-厨余垃圾有机浆液资源化利用与无害化处理技术研发数据集-数据说明文件.docx"
+    ],
+    "filename_collision_keys": []
+  },
+  {
+    "dataset_id": "nbs-food-demo",
+    "landing_url": "https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1",
+    "provider_file_directory_evidence": "001淮安市智能监控管控平台各参数历史数据.xlsx; 2021YFC1910405-002-厨余垃圾智能化高效监控管控平台技术数据-数据说明文件.docx; 2021YFC1910405-003-淮安、娄底、玉树、广丰厨余垃圾全量化消纳与无害化处置技术工程示范数据集-数据说明文件.docx; 001 关于淮安市餐厨废弃物收运处理扩建项目核准的批复.pdf; 002 关于淮安市餐厨废弃物收运处理扩建项目节能报告审查意见.pdf; 003 关于淮安示范工程的安装及竣工验收记录.pdf; 004 关于淮安示范工程规模+厨余垃圾综合利用率+有机组分利用率的评估报告.pdf; 005 关于淮安示范工程杂质分离率+易腐有机固渣得率的评估报告.pdf; 006 淮安示范工程运行数据.pdf; 006 淮安示范工程运行数据.xlsx; 007 淮安示范工程现场照片.pdf; 008 关于淮安示范工程的考察简报.pdf; 009 课题到现场试验记录.pdf; 010 关于淮安市餐厨废弃物收运处理扩建项目环评的批复.pdf; 011 2023年湖南省环境保护先进技术.pdf; 012 新闻奖项.pdf",
+    "raw_files_retrieved": false,
+    "sha256": null,
+    "status": "family_grouped",
+    "notes": "First two filenames from primary; rest from companion root and Huai’an folder. XLSX and PDF same stem flagged, not hash-verified or counted as independent datasets. No raw bytes; count/size primary only.",
+    "campaign_id": "2021YFC1910400",
+    "publisher_id": "16666.11.nbsdc.sLmUONDB",
+    "companion_urls": "https://www.nbsdc.cn/general/dataDetail?id=67fb6519195d265448044bb2&type=1; https://cstr.cn/16666.11.nbsdc.nNnUnW57",
+    "archive_size": "106.95 MB (primary listing; abstract 70 MB)",
+    "file_count": 128,
+    "observed_filenames": [
+      "001淮安市智能监控管控平台各参数历史数据.xlsx",
+      "2021YFC1910405-002-厨余垃圾智能化高效监控管控平台技术数据-数据说明文件.docx",
+      "2021YFC1910405-003-淮安、娄底、玉树、广丰厨余垃圾全量化消纳与无害化处置技术工程示范数据集-数据说明文件.docx",
+      "001 关于淮安市餐厨废弃物收运处理扩建项目核准的批复.pdf",
+      "002 关于淮安市餐厨废弃物收运处理扩建项目节能报告审查意见.pdf",
+      "003 关于淮安示范工程的安装及竣工验收记录.pdf",
+      "004 关于淮安示范工程规模+厨余垃圾综合利用率+有机组分利用率的评估报告.pdf",
+      "005 关于淮安示范工程杂质分离率+易腐有机固渣得率的评估报告.pdf",
+      "006 淮安示范工程运行数据.pdf",
+      "006 淮安示范工程运行数据.xlsx",
+      "007 淮安示范工程现场照片.pdf",
+      "008 关于淮安示范工程的考察简报.pdf",
+      "009 课题到现场试验记录.pdf",
+      "010 关于淮安市餐厨废弃物收运处理扩建项目环评的批复.pdf",
+      "011 2023年湖南省环境保护先进技术.pdf",
+      "012 新闻奖项.pdf"
+    ],
     "filename_collision_keys": []
   }
 ]

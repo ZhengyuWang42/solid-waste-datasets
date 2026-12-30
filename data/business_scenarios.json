@@ -64,7 +64,9 @@
           "ai4waste",
           "streetview-waste",
           "montevideo",
-          "nyc-street-sweeping"
+          "nyc-street-sweeping",
+          "lithuania-truck-gps",
+          "vilnius-waste-collection"
         ]
       },
       {
@@ -130,7 +132,8 @@
           "nbs-community-platform",
           "nbs-community-waste-survey",
           "korea-rfid-food-waste",
-          "nyc-tonnage"
+          "nyc-tonnage",
+          "vilnius-waste-collection"
         ]
       },
       {
@@ -155,7 +158,23 @@
           "nyc-disposal-flow-cost",
           "england-waste-returns",
           "japan-waste-facilities",
-          "nbs-community-waste-survey"
+          "nbs-community-waste-survey",
+          "lithuania-truck-gps",
+          "vilnius-waste-collection",
+          "nbs-food-demo"
+        ]
+      },
+      {
+        "id": "collection-service-compliance",
+        "en": "Collection-event detection & service compliance",
+        "zh": "收运事件识别与履约核验",
+        "tw": "清運事件辨識與履約查核",
+        "ja": "収集イベント検出・作業履行確認",
+        "dataset_ids": [
+          "ai4waste",
+          "vilnius-waste-collection",
+          "lithuania-truck-gps",
+          "nbs-food-demo"
         ]
       }
     ]
@@ -274,7 +293,12 @@
           "kalbro",
           "agro-ad",
           "yeast-ad",
-          "nbs-dry-ad"
+          "nbs-dry-ad",
+          "china-food-ad-7",
+          "europe-ad-80",
+          "lux-bel-ad-20",
+          "nbs-wet-ad",
+          "nbs-food-demo"
         ]
       },
       {
@@ -305,7 +329,8 @@
           "leachate-ammonia",
           "leachate-isotopes",
           "nbs-leachate-pfas-ghg",
-          "nbs-lanzhou-landfill-control"
+          "nbs-lanzhou-landfill-control",
+          "quebec-landfill-cover"
         ]
       },
       {
@@ -321,7 +346,8 @@
           "global-hsi-methane",
           "ghgsat-landfill",
           "nbs-lanzhou-landfill-control",
-          "nbs-leachate-pfas-ghg"
+          "nbs-leachate-pfas-ghg",
+          "nj-landfill-methane"
         ]
       },
       {
@@ -356,7 +382,11 @@
           "nbs-community-equipment",
           "wujiang-performance",
           "taiwan-wte-monthly",
-          "nbs-antibiotic-residue-demo"
+          "nbs-antibiotic-residue-demo",
+          "nbs-food-demo",
+          "nbs-dry-ad",
+          "spectralwaste",
+          "ai4waste"
         ]
       },
       {
@@ -384,6 +414,30 @@
           "source-sorted-cocombustion",
           "grate-cocombustion",
           "waste-properties"
+        ]
+      },
+      {
+        "id": "ad-microbiome-process",
+        "en": "AD process biology & performance prediction",
+        "zh": "厌氧消化微生物与工艺性能预测",
+        "tw": "厭氧消化微生物與製程性能預測",
+        "ja": "嫌気性消化の微生物・性能予測",
+        "dataset_ids": [
+          "china-food-ad-7",
+          "europe-ad-80",
+          "lux-bel-ad-20",
+          "nbs-dry-ad",
+          "nbs-wet-ad"
+        ]
+      },
+      {
+        "id": "landfill-cover-seepage",
+        "en": "Landfill cover water balance & infiltration",
+        "zh": "填埋场覆盖层水量平衡与渗透风险",
+        "tw": "掩埋場覆蓋層水量平衡與滲透風險",
+        "ja": "埋立地覆土の水収支・浸透リスク",
+        "dataset_ids": [
+          "quebec-landfill-cover"
         ]
       }
     ]

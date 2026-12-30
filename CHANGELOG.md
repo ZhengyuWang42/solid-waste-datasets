@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.5.0 — 2026-12-30
+
+- Added 9 distinct catalog resources (138 → 147): 5 journal-linked full-scale or field-monitoring studies, 2 NBS food-waste source families, and 2 official real collection/GPS resources. Retained 12 technical categories; expanded 40 → 43 business scenarios.
+- Enriched AI4WASTE (vehicle sensors/events), dry AD (actual sensor-file names) and SpectralWaste (equipment-interference material recognition, not failure records).
+- Reviewed NBS dry/wet AD and Huai’an platform/four-site demonstration directories. Grouped 2021YFC1910405-002/003 conservatively under one entry; potential same-stem XLSX/PDF and shared campaign content flagged. Raw file access blocked by permissions; no log-in attempted and no NBS content hashes asserted.
+- Compared 502 file objects (500 Git blob digests, 2 publisher MD5 values); independently verified 5 retrieved tabular files with SHA-256 after Git blob verification. No same-algorithm digest duplicates in this audited scope. No claim of cross-format, record-level or all-catalog deduplication.
+- Added [engineering and file review](docs/engineering-operation-review-v0.5.0.md), [digest manifest](data/file-digest-audit-v0.5.0.json), validation, and updated roadmap, source review, data dictionary, four READMEs, JSON and CSV.
+
 ## v0.4.0 — 2026-12-30
 
 - Reviewed 25 candidate resources; added 22 catalog entries (116 → 138), merging community survey/material-flow and Jiaxing material-property/heavy-metal companion releases, deferring the food-waste coupled AD operating-indicator candidate. Grouped the three leachate releases and NYC companion tables without counting links as separate resources. Existing records retained.

@@ -31,7 +31,7 @@ flowchart TD
   I --> J[工程验证与AI应用反馈 / Application feedback]
 ```
 
-The six roadmap areas are conceptual lenses. The existing [technical taxonomy](../data/categories.json) (12 categories) and [task index](../data/business_scenarios.json) (40 scenarios as of v0.4.0) remain the operational machine-readable indexes; no resource is duplicated simply because it supports multiple areas.
+The six roadmap areas are conceptual lenses. The existing [technical taxonomy](../data/categories.json) (12 categories) and [task index](../data/business_scenarios.json) (43 scenarios as of v0.5.0) remain the operational machine-readable indexes; no resource is duplicated simply because it supports multiple areas.
 
 ## 2. Business scenarios and target data / 业务场景与目标数据
 
@@ -79,3 +79,10 @@ The six roadmap areas are conceptual lenses. The existing [technical taxonomy](.
 4. **Link evidence / 证据可追溯:** original source, dataset DOI/CSTR distinct from paper DOI, access route, license, version and data dictionary.
 5. **Avoid double-counting / 关联与去重:** map provider IDs, project/campaign and overlapping time/site spans; compare actual file hashes and normalized record keys after legitimate retrieval. Same project does not imply equal files or independent samples. See [file audit](deduplication-v0.4.0.md).
 6. **Release and validate / 发布与验证:** machine-readable catalog, examples and reproducible validation; evaluation using the intended data type and application. Unknown metadata stays null; do not invent granularity.
+
+### v0.5.0 engineering priorities / 工程数据补充重点
+
+- [Real full-scale food-waste AD](https://github.com/yedeng-lab/Phylogeny-of-Methanogenic-Genes-in-Anaerobic-Digestion): pair operational factors with microbial and gas-performance observations; do not treat sample-event tables as continuous DCS.
+- [Actual collection events](https://data.gov.lt/datasets/3897/) and [vehicle GPS](https://data.gov.lt/datasets/2918/): align asset and event keys, actual versus scheduled service and sensor timestamps.
+- [Landfill cover monitoring](https://zenodo.org/records/10582140): pair infiltration and meteorology; settlement, slope and pore-pressure instrumentation remain gaps.
+- [Food-waste monitoring platform](https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1): seek historian, equipment identifiers, alarm/failure and maintenance logs, not just software screenshots. Access restricted; failure labels not verified. See [verification review](engineering-operation-review-v0.5.0.md).

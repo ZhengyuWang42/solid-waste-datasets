@@ -2,9 +2,9 @@
 
 Reviewed: 2026-12-30
 
-The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; files were not downloaded or inspected. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.
+The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; NBS raw files were not retrieved; selected public Git tables were independently checked in v0.5.0. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.
 
-本目录以独立发布资源为计数单位，不收录仅有论文摘要、没有可确认数据入口的项目；通过发布元数据、论文数据可用性说明或官方平台核查，尚未逐文件下载或验证。公开访问不代表开放许可，未知许可按上游要求核对。
+本目录以独立发布资源为计数单位，不收录仅有论文摘要、没有可确认数据入口的项目；通过发布元数据、论文数据可用性说明或官方平台核查，国家数据中心原始文件未获取；v0.5.0 已独立验证部分公开 Git 表格。公开访问不代表开放许可，未知许可按上游要求核对。
 
 ## Review decisions / 核查记录
 
@@ -22,6 +22,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 
 ## Inventory / 资源清单
 
+- See [v0.5.0 engineering data and digest review](engineering-operation-review-v0.5.0.md) and [file-digest evidence](../data/file-digest-audit-v0.5.0.json).
 - See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.
 - See [dataset roadmap](dataset-roadmap.md).
 
@@ -43,9 +44,11 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [streetview-waste](https://streetview-waste.di.ubi.pt/) | field | field_observation | request | Data access agreement | [source](https://github.com/DiogoJPaulo/StreetView-Waste) |
 | [nbs-community-platform](https://www.nbsdc.cn/general/dataDetail?id=66bca1e5195d262dd2a08c16&type=1) | field | operational_reports | request | check upstream | — |
 | [eurobodalla-bin-sensors](https://eurobodalla.opendatasoft.com/explore/assets/bin-sensors-ubidots-historical/) | field | operational_timeseries | portal | check upstream | — |
+| [lithuania-truck-gps](https://data.gov.lt/datasets/2918/) | field | operational_timeseries | public | CC BY 4.0 | — |
 | [korea-rfid-food-waste](https://www.data.go.kr/data/15127528/fileData.do) | administrative | regulatory_records | public | Korean public data portal: no restrictions stated | [source](https://www.data.go.kr/data/3045421/openapi.do) |
 | [nyc-street-sweeping](https://data.cityofnewyork.us/d/c23c-uwsm) | administrative | regulatory_records | public | check upstream | — |
 | [nyc-disposal-flow-cost](https://data.cityofnewyork.us/City-Government/DSNY-Disposal-Facilities-Used-by-Year/6r9j-qrwz/about_data) | administrative | regulatory_records | public | check upstream | [source](https://data.cityofnewyork.us/d/99xv-he3n) |
+| [vilnius-waste-collection](https://data.gov.lt/datasets/3897/) | administrative | operational_reports | public | CC BY 4.0 | — |
 | [nbs-community-equipment](https://www.nbsdc.cn/general/dataDetail?id=675f82bb195d2602b17dabdf&type=1) | experimental | engineering_trial | request | check upstream | — |
 | [montevideo](https://data.mendeley.com/datasets/d2pw5j592y/1) | mixed | mixed | public | check upstream | — |
 | [spectralwaste](https://zenodo.org/records/10880544) | field | field_observation | public | check upstream | [source](https://doi.org/10.1109/IROS58592.2024.10801797) |
@@ -91,6 +94,9 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [nbs-wte-200-facilities](https://www.nbsdc.cn/general/dataDetail?id=64edc8fcbb16e07753c357b0&type=1) | derived | compiled | request | check upstream | — |
 | [farm-biogas](https://data.mendeley.com/datasets/gk3f363sfg/1) | field | operational_timeseries | public | CC BY 4.0 | — |
 | [muscatine-codigestion](https://doi.org/10.25820/data.006715) | field | operational_timeseries | public | check upstream | [source](https://doi.org/10.1021/acsestengg.3c00435) |
+| [china-food-ad-7](https://github.com/yedeng-lab/Phylogeny-of-Methanogenic-Genes-in-Anaerobic-Digestion) | field | field_observation | public | check upstream | [source](https://doi.org/10.1093/ismejo/wrag083) |
+| [europe-ad-80](https://link.springer.com/article/10.1186/s13068-024-02525-1) | field | field_observation | public | CC0 for article data unless otherwise stated | [source](https://doi.org/10.1186/s13068-024-02525-1) |
+| [lux-bel-ad-20](https://link.springer.com/article/10.1186/s13068-018-1195-8) | field | field_observation | public | check upstream | [source](https://doi.org/10.1186/s13068-018-1195-8) |
 | [kalbro](https://zenodo.org/records/21079219) | experimental | engineering_trial | public | check upstream | — |
 | [agro-ad](https://zenodo.org/records/15691684) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.wmb.2025.100201) |
 | [yeast-ad](https://zenodo.org/records/3461520) | experimental | lab_experiment | public | check upstream | — |
@@ -98,13 +104,17 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [northsea-compost](https://zenodo.org/records/17660929) | experimental | lab_experiment | public | check upstream | — |
 | [bioplastic-compost](https://zenodo.org/records/4058568) | experimental | field_observation | public | check upstream | — |
 | [france-industrial-compost](https://entrepot.recherche.data.gouv.fr/dataverse/full_scale_composting) | experimental | engineering_trial | public | Etalab Open Licence 2.0 | [source](https://doi.org/10.1016/j.biortech.2024.130670) |
-| [nbs-dry-ad](https://www.nbsdc.cn/general/dataDetail?id=67fb650f195d265448044b96&type=1) | experimental | engineering_trial | request | check upstream | [source](https://cstr.cn/16666.11.nbsdc.iHKoCX4U) |
+| [nbs-dry-ad](https://www.nbsdc.cn/general/dataDetail?id=67fb650f195d265448044b96&type=1) | experimental | engineering_trial | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.iHKoCX4U) |
+| [nbs-wet-ad](https://www.nbsdc.cn/general/dataDetail?id=67fb6512195d265448044b9e&type=1) | experimental | engineering_trial | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.Qt5nmW6A) |
 | [ad-emission](https://zenodo.org/records/14165793) | mixed | mixed | public | check upstream | — |
+| [nbs-food-demo](https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1) | mixed | mixed | request | CC0 1.0 (provider) | [source](https://cstr.cn/16666.11.nbsdc.sLmUONDB) |
 | [etlf-leachate](https://catalog.data.gov/dataset/dataset-of-leachate-parameters-from-an-elevated-temperature-landfill) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.wasman.2023.10.001) |
 | [pfas-primary-secondary-leachate](https://catalog.data.gov/dataset/pfas-in-primary-and-secondary-leachate) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.jhazmat.2025.138705) |
 | [pfas-landfill-liquids](https://catalog.data.gov/dataset/gas-condensate-and-aqueous-liquids-data) | field | field_observation | public | EPA ScienceHub terms | [source](https://doi.org/10.1016/j.chemosphere.2023.137903) |
 | [nbs-lanzhou-landfill-control](https://www.nbsdc.cn/general/dataDetail?id=64edc5bbbb16e07753c33dc9&type=1) | field | field_observation | request | check upstream | — |
 | [nanjing-flyash-landfill](https://data.mendeley.com/datasets/w9bytmcp6v/2) | field | field_observation | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.enggeo.2019.04.019) |
+| [quebec-landfill-cover](https://zenodo.org/records/10582140) | field | field_observation | public | check upstream | [source](https://doi.org/10.1002/hyp.70119) |
+| [nj-landfill-methane](https://doi.org/10.5061/dryad.ghx3ffc34) | field | field_observation | request | CC0 1.0 | [source](https://doi.org/10.1021/acs.est.5c16757) |
 | [epa-lmop](https://www.epa.gov/lmop/landfill-technical-data) | administrative | regulatory_records | portal | check portal terms | — |
 | [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/4) | administrative | regulatory_records | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
 | [etlf-gas](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) | administrative | regulatory_records | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1527938) |

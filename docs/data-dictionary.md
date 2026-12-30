@@ -57,7 +57,7 @@ All catalog rows retain the original fields and carry the following flat columns
 | publisher_id | Provider persistent identifier, e.g., CSTR / 发布方持久标识 |
 | campaign_id | Research/project/site overlap indicator; may be a conservative group rather than confirmed identical campaign / 项目、采样活动或潜在重叠关联标识 |
 | companion_urls | Semicolon + space separated URLs for companion releases, not counted separately / 关联数据入口 |
-| dedup_status | `catalog_only`, `directory_reviewed`, `family_grouped`, `pending_file_hashes` (reserved `hash_verified` requires actual reviewed file evidence) / 去重证据级别 |
+| dedup_status | `catalog_only`, `directory_reviewed`, `family_grouped`, `pending_file_hashes`, `partial_hash_verified` (some retrieved bytes independently hashed), `publisher_digest_reviewed` (publisher hash only) (reserved `hash_verified` requires actual reviewed file evidence) / 去重证据级别 |
 | metadata_note | Provenance of added fields, review limitations and important qualifiers / 元数据证据及限制 |
 
 ### data_kind vocabulary
@@ -76,3 +76,7 @@ All catalog rows retain the original fields and carry the following flat columns
 | unverified | Data acquisition type not established |
 
 The canonical data file preserves separate `provenance` and `access` fields; `request` includes repositories requiring login/application before the file delivery workflow. See [roadmap](dataset-roadmap.md), [deduplication review](deduplication-v0.4.0.md) and [NBS file evidence inventory](../data/nbs-file-audit.json).
+
+## v0.5.0 file-digest evidence / 文件校验凭据
+
+[File-level digest manifest](../data/file-digest-audit-v0.5.0.json) records dataset ID, source path, byte length where exposed, algorithm, publisher digest, independent SHA-256 where retrieved, and observed tabular dimensions where checked. Git blob SHA-1 includes the Git object header and is not interchangeable with raw-file SHA-1 or MD5. Comparisons are made only within the same algorithm; a different hash does not exclude semantically duplicate or reformatted data. See [engineering review](engineering-operation-review-v0.5.0.md).
