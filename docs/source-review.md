@@ -1,6 +1,6 @@
 # Source review / 来源核查
 
-Reviewed: 2026-12-30
+Reviewed: 2026-12-31
 
 The catalog indexes distinct resources, not mirrored files. Source checks use provider metadata, publication data-availability statements or official portal information; NBS raw files were not retrieved; selected public Git tables were independently checked in v0.5.0. Access and license are separate. “Check upstream” means no dataset-specific license confirmed; portal terms can differ from paper or software licenses. Public entry does not guarantee unrestricted reuse.
 
@@ -25,6 +25,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 - See [v0.6.0 focused engineering review](engineering-operation-review-v0.6.0.md) and [publisher MD5 evidence](../data/file-digest-audit-v0.6.0.json): two equal-digest groups; no independent bytes or complete record-level deduplication.
 - See [v0.5.0 engineering data and digest review](engineering-operation-review-v0.5.0.md) and [file-digest evidence](../data/file-digest-audit-v0.5.0.json).
 - See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.
+- See [v0.7.0 priority source review](engineering-operation-review-v0.7.0.md), [coverage matrix](coverage-matrix.md) and [data quality grades](data-quality-tiers.md). AGPGA Git object identities are not independent underlying LFS hashes.
 - See [dataset roadmap](dataset-roadmap.md).
 
 | ID / source | Origin | Type | Access | License | Related source |
@@ -50,6 +51,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [nyc-street-sweeping](https://data.cityofnewyork.us/d/c23c-uwsm) | administrative | regulatory_records | public | check upstream | — |
 | [nyc-disposal-flow-cost](https://data.cityofnewyork.us/City-Government/DSNY-Disposal-Facilities-Used-by-Year/6r9j-qrwz/about_data) | administrative | regulatory_records | public | check upstream | [source](https://data.cityofnewyork.us/d/99xv-he3n) |
 | [vilnius-waste-collection](https://data.gov.lt/datasets/3897/) | administrative | operational_reports | public | CC BY 4.0 | — |
+| [seattle-transfer-tons-trips](https://data.seattle.gov/Built-Environment/SPU-Solid-Waste-Tons-and-Trips-Data/293h-ej5h) | administrative | operational_reports | portal | public domain | — |
 | [nbs-community-equipment](https://www.nbsdc.cn/general/dataDetail?id=675f82bb195d2602b17dabdf&type=1) | experimental | engineering_trial | request | check upstream | — |
 | [montevideo](https://data.mendeley.com/datasets/d2pw5j592y/1) | mixed | mixed | public | check upstream | — |
 | [spectralwaste](https://zenodo.org/records/10880544) | field | field_observation | public | check upstream | [source](https://doi.org/10.1109/IROS58592.2024.10801797) |
@@ -58,12 +60,15 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [sortwaste](https://github.com/sarainacio/SortWaste) | field | field_observation | public | check upstream | [source](https://sortwaste.di.ubi.pt/) |
 | [realwaste](https://doi.org/10.24432/C5SS4G) | field | field_observation | public | conflicting notices; verify upstream | [source](https://github.com/sam-single/realwaste) |
 | [ws2](https://zenodo.org/records/14793518) | field | field_observation | public | check upstream | [source](https://arxiv.org/abs/2509.06485) |
+| [england-materials-facilities-2025](https://www.data.gov.uk/dataset/f4242037-4775-4856-89d7-bedc32e76443/materials-facilities-data-england-2025) | administrative | regulatory_records | portal | Environment Agency conditional licence; one-year limited internal/personal use (check terms) | [source](https://www.gov.uk/government/publications/materials-facilities-waste-sampling-and-reporting/report-your-materials-facility-data-to-your-regulator) |
+| [wales-materials-facilities](https://datamap.gov.wales/documents/2648) | administrative | regulatory_records | portal | check upstream | [source](https://www.data.gov.uk/dataset/fa632068-7d32-4623-9f39-028acdd5137d/materials-facilities-reporting1) |
 | [trashnet](https://github.com/garythung/trashnet) | experimental | lab_experiment | public | check upstream | — |
 | [bulky](https://zenodo.org/records/14616139) | experimental | lab_experiment | public | check upstream | — |
 | [polymer-spectral](https://zenodo.org/records/14419753) | experimental | lab_experiment | public | check upstream | — |
 | [virgin-polymer](https://zenodo.org/records/18641968) | experimental | lab_experiment | public | check upstream | — |
 | [weee-rgb-mass](https://doi.org/10.48328/tudatalib-1743) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2025.114904) |
 | [thermalrgbtrash](https://doi.org/10.5281/zenodo.20256622) | experimental | engineering_trial | public | CC BY 4.0 | [source](https://doi.org/10.3390/s26165017) |
+| [agpga-waste-grasp](https://github.com/seedahi/AGPGA-data) | experimental | lab_experiment | public | conflicting upstream terms; check before reuse | [source](https://doi.org/10.1371/journal.pone.0349864) |
 | [nbs-community-waste-images](https://www.nbsdc.cn/general/dataDetail?id=66bca1e3195d262dd2a08c10&type=1) | mixed | mixed | request | check upstream | — |
 | [mixed-recyclables](https://zenodo.org/records/10972941) | unspecified | unverified | public | check upstream | — |
 | [nbs-zju-dcs](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) | field | operational_timeseries | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.fufXY81O) |
@@ -121,6 +126,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [quebec-landfill-cover](https://zenodo.org/records/10582140) | field | field_observation | public | check upstream | [source](https://doi.org/10.1002/hyp.70119) |
 | [nj-landfill-methane](https://doi.org/10.5061/dryad.ghx3ffc34) | field | field_observation | request | CC0 1.0 | [source](https://doi.org/10.1021/acs.est.5c16757) |
 | [nl-landfill-cover-wieringermeer](https://research.tudelft.nl/en/datasets/dataset-of-measurements-of-a-lysimeter-containg-a-landfill-cover-/) | field | engineering_trial | portal | check upstream | [source](https://doi.org/10.1016/j.wasman.2024.07.002) |
+| [maine-crossroads-stability](https://www1.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/annual-report/Summary%20of%202019%20Site%20Wide%20Stability%20Monitoring/) | field | operational_reports | public | check upstream | [source](https://www.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/application/supplemental-info/slug-test-data/) |
 | [epa-lmop](https://www.epa.gov/lmop/landfill-technical-data) | administrative | regulatory_records | portal | check portal terms | — |
 | [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/4) | administrative | regulatory_records | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
 | [etlf-gas](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) | administrative | regulatory_records | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1527938) |
@@ -137,11 +143,13 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [china-landfill-mining](https://zenodo.org/records/17068980) | derived | compiled | public | check upstream | — |
 | [leachate-isotopes](https://data.mendeley.com/datasets/bmf3snst4p/1) | derived | compiled | public | CC BY 4.0 | — |
 | [epa-landfill-liner](https://catalog.data.gov/dataset/head-on-liner-raw-data) | derived | compiled | public | EPA ScienceHub license (see provider) | [source](https://doi.org/10.1061/joeedu.eeeng-7218) |
+| [gijon-landfill-insar](https://doi.org/10.5281/zenodo.18187548) | derived | compiled | portal | CC BY 4.0 | [source](https://doi.org/10.3390/ijgi15040168) |
 | [plastic-pyrolysis](https://data.mendeley.com/datasets/zjkmpf5hfz/3) | experimental | lab_experiment | public | check upstream | — |
 | [co-hydropyrolysis](https://data.mendeley.com/datasets/6xb48vg9rb/1) | experimental | lab_experiment | public | check upstream | — |
 | [battery-blackmass](https://zenodo.org/records/14918160) | experimental | lab_experiment | public | check upstream | — |
 | [recycled-cells](https://zenodo.org/records/14878726) | experimental | lab_experiment | public | check upstream | — |
 | [sludge-pyrolysis](https://data.mendeley.com/datasets/r4tb4nbsbc/1) | experimental | lab_experiment | public | check upstream | — |
+| [nl-plastic-sorting-mfa](https://data.mendeley.com/datasets/djj6fmbjzs/1) | mixed | mixed | public | CC BY 4.0 | [source](https://doi.org/10.1016/j.wasman.2019.09.012) |
 | [pet-mfa](https://catalog.data.gov/dataset/recycling-of-plastics-in-the-united-states-data-for-pet-flows-for-material-flow-analysis-a) | derived | compiled | portal | check portal terms | — |
 | [copyrolysis-condensation](https://data.mendeley.com/datasets/46935ny6vz/2) | derived | model_simulation | public | check upstream | — |
 | [neodymium-flows](https://zenodo.org/records/8370118) | model | model_simulation | public | check upstream | — |
@@ -169,6 +177,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [nbs-antibiotic-residue-demo](https://www.nbsdc.cn/general/dataDetail?id=66607259195d266d328f4e81&type=1) | field | operational_reports | request | check upstream | [source](https://cstr.cn/16666.11.nbsdc.asCyeWY4) |
 | [epa-rcra](https://rcrapublic.epa.gov/rcra-hwip/data-access/filter-datasets/details/9) | administrative | regulatory_records | portal | check portal terms | [source](https://usepa.github.io/hwip/data/downloads-help/) |
 | [epa-emanifest](https://rcrapublic.epa.gov/rcra-public-export/?outputType=CSV) | administrative | regulatory_records | portal | check upstream | [source](https://www.epa.gov/e-manifest/frequent-questions-about-e-manifest) |
+| [taiwan-hazardous-sludge-flow](https://data.moenv.gov.tw/dataset/detail/WR_P_192) | administrative | regulatory_records | portal | Taiwan government open data terms; check upstream | — |
 | [medical-waste](https://zenodo.org/records/7709001) | experimental | lab_experiment | public | check upstream | [source](https://github.com/cnr-isti-silab/Medical-Waste-4.0-Dataset) |
 | [etid](https://data.mendeley.com/datasets/bndsgcspbx/1) | mixed | mixed | public | check upstream | — |
 | [global-ewaste](https://globalewaste.org/) | mixed | mixed | portal | check portal terms | — |
@@ -176,6 +185,8 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [aerialwaste](https://zenodo.org/records/12607190) | field | field_observation | public | CC BY-NC-ND 4.0; imagery terms | [source](https://github.com/rnt-pmi/AerialWaste) |
 | [taco](https://github.com/pedropro/TACO) | field | field_observation | public | check upstream | [source](https://zenodo.org/records/3587843) |
 | [uavvaste](https://github.com/PUTvision/UAVVaste) | field | field_observation | public | check upstream | [source](https://www.mdpi.com/2072-4292/13/5/965) |
+| [hk-landfill-h2s](https://data.gov.hk/en-data/dataset/hk-epd-hsmdteam-h2s-monitoring) | field | operational_timeseries | portal | check upstream | [source](https://airsensor.pedia.epd.gov.hk/) |
+| [hk-sentx-environment-monitoring](https://sentx-ema.com.hk/ema-reports.html) | field | operational_reports | portal | check upstream | [source](https://sentx-ema.com.hk/data_search_OM.php) |
 | [la-illegal-dumping](https://catalog.data.gov/dataset/lasan-solid-resources-abandoned-waste-collection-activity) | administrative | regulatory_records | public | CC0 1.0 (Data.gov metadata) | [source](https://data.lacity.org/d/97ra-aqza) |
 | [taizhou-field-optical](https://data.mendeley.com/datasets/353mxrnnjz/1) | mixed | mixed | public | CC BY 4.0 (new study materials; upstream image terms vary) | — |
 | [macroplastics](https://doi.org/10.5061/dryad.8cz8w9gxb) | derived | model_simulation | public | check upstream | [source](https://www.nature.com/articles/s41586-024-07758-6) |

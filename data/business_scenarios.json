@@ -1,10 +1,10 @@
 [
   {
     "id": "upstream",
-    "en": "Source & collection",
-    "zh": "源头与收运",
-    "tw": "源頭與清運",
-    "ja": "発生・収集",
+    "en": "Source & sanitation collection",
+    "zh": "源头与环卫收运",
+    "tw": "源頭與環衛清運",
+    "ja": "発生源・環境衛生収集",
     "scenarios": [
       {
         "id": "generation",
@@ -70,59 +70,6 @@
         ]
       },
       {
-        "id": "conveyor",
-        "en": "Industrial conveyor detection & segmentation",
-        "zh": "工业输送带目标检测与分割",
-        "tw": "工業輸送帶目標偵測與分割",
-        "ja": "産業コンベヤ検出・分割",
-        "dataset_ids": [
-          "zerowaste",
-          "warp",
-          "sortwaste",
-          "spectralwaste",
-          "ws2",
-          "weee-rgb-mass",
-          "thermalrgbtrash",
-          "mixed-recyclables"
-        ]
-      },
-      {
-        "id": "classification",
-        "en": "Waste classification & spectral material identification",
-        "zh": "垃圾分类与光谱材质识别",
-        "tw": "垃圾分類與光譜材質識別",
-        "ja": "分類・分光材質識別",
-        "dataset_ids": [
-          "spectralwaste",
-          "realwaste",
-          "ws2",
-          "trashnet",
-          "bulky",
-          "polymer-spectral",
-          "virgin-polymer",
-          "thermalrgbtrash",
-          "nbs-community-waste-images"
-        ]
-      },
-      {
-        "id": "facility-material-flows",
-        "en": "Facility waste flows & capacity planning",
-        "zh": "设施物料流及处理能力规划",
-        "tw": "設施物料流及處理能力規劃",
-        "ja": "施設別物質フロー・処理能力計画",
-        "dataset_ids": [
-          "epa-lmop",
-          "us-landfilled-composition",
-          "taiwan-wte-monthly",
-          "england-waste-returns",
-          "global-tailings",
-          "what-a-waste",
-          "nyc-disposal-flow-cost",
-          "japan-waste-facilities",
-          "nbs-wte-200-facilities"
-        ]
-      },
-      {
         "id": "source-trace-weighing",
         "en": "Source sorting, smart weighing & traceability",
         "zh": "源头分类、智能称重与投放溯源",
@@ -161,7 +108,8 @@
           "nbs-community-waste-survey",
           "lithuania-truck-gps",
           "vilnius-waste-collection",
-          "nbs-food-demo"
+          "nbs-food-demo",
+          "seattle-transfer-tons-trips"
         ]
       },
       {
@@ -176,15 +124,120 @@
           "lithuania-truck-gps",
           "nbs-food-demo"
         ]
+      },
+      {
+        "id": "transfer-daily-weighing",
+        "dataset_ids": [
+          "seattle-transfer-tons-trips",
+          "nyc-disposal-flow-cost"
+        ],
+        "en": "Transfer station mass and trips",
+        "zh": "转运站称重与车次",
+        "tw": "轉運站秤重與車次",
+        "ja": "中継施設重量・車両回数"
       }
     ]
   },
   {
+    "id": "sorting",
+    "scenarios": [
+      {
+        "id": "classification",
+        "en": "Waste classification & spectral material identification",
+        "zh": "垃圾分类与光谱材质识别",
+        "tw": "垃圾分類與光譜材質識別",
+        "ja": "分類・分光材質識別",
+        "dataset_ids": [
+          "spectralwaste",
+          "realwaste",
+          "ws2",
+          "trashnet",
+          "bulky",
+          "polymer-spectral",
+          "virgin-polymer",
+          "thermalrgbtrash",
+          "nbs-community-waste-images"
+        ]
+      },
+      {
+        "id": "conveyor",
+        "en": "Industrial conveyor detection & segmentation",
+        "zh": "工业输送带目标检测与分割",
+        "tw": "工業輸送帶目標偵測與分割",
+        "ja": "産業コンベヤ検出・分割",
+        "dataset_ids": [
+          "zerowaste",
+          "warp",
+          "sortwaste",
+          "spectralwaste",
+          "ws2",
+          "weee-rgb-mass",
+          "thermalrgbtrash",
+          "mixed-recyclables"
+        ]
+      },
+      {
+        "id": "special-sorting",
+        "en": "Medical & e-waste recognition",
+        "zh": "医疗废物与电子废物识别",
+        "tw": "醫療廢棄物與電子廢棄物識別",
+        "ja": "医療・電子廃棄物識別",
+        "dataset_ids": [
+          "medical-waste",
+          "weee-rgb-mass",
+          "etid",
+          "global-ewaste"
+        ]
+      },
+      {
+        "id": "sorting-material-quality",
+        "dataset_ids": [
+          "england-materials-facilities-2025",
+          "wales-materials-facilities",
+          "nl-plastic-sorting-mfa",
+          "weee-rgb-mass",
+          "pet-mfa"
+        ],
+        "en": "Sorting input/output quality & purity",
+        "zh": "分选进出料品质与纯度",
+        "tw": "分選進出料品質與純度",
+        "ja": "選別入出荷品質・純度"
+      },
+      {
+        "id": "sorting-robot-grasp",
+        "dataset_ids": [
+          "agpga-waste-grasp",
+          "spectralwaste",
+          "weee-rgb-mass"
+        ],
+        "en": "Robotic grasping & multimodal recognition",
+        "zh": "机器人抓取与多模态识别",
+        "tw": "機器人抓取與多模態辨識",
+        "ja": "ロボット把持・マルチモーダル認識"
+      },
+      {
+        "id": "sorting-device-condition",
+        "dataset_ids": [
+          "nbs-community-equipment",
+          "nbs-community-platform"
+        ],
+        "en": "Sorting equipment operation & health",
+        "zh": "分选设备运行与健康状态",
+        "tw": "分選設備運轉與健康狀態",
+        "ja": "選別設備運転・健全性"
+      }
+    ],
+    "en": "Intelligent classification & sorting",
+    "zh": "智能分类与分选",
+    "tw": "智慧分類與分選",
+    "ja": "スマート分類・選別"
+  },
+  {
     "id": "treatment",
-    "en": "Treatment & disposal",
-    "zh": "处理处置",
-    "tw": "處理處置",
-    "ja": "処理・処分",
+    "en": "Treatment & safe disposal",
+    "zh": "处理与安全处置",
+    "tw": "處理與安全處置",
+    "ja": "処理・安全処分",
     "scenarios": [
       {
         "id": "wte-control",
@@ -420,7 +473,9 @@
           "nl-landfill-ert",
           "epa-landfill-liner",
           "chemung-landfill-settlement",
-          "levin-landfill-settlement"
+          "levin-landfill-settlement",
+          "maine-crossroads-stability",
+          "gijon-landfill-insar"
         ]
       },
       {
@@ -503,8 +558,23 @@
           "nl-landfill-in-situ",
           "nl-landfill-ert",
           "nl-landfill-cover-wieringermeer",
-          "epa-landfill-liner"
+          "epa-landfill-liner",
+          "maine-crossroads-stability",
+          "gijon-landfill-insar"
         ]
+      },
+      {
+        "id": "landfill-remote-deformation",
+        "dataset_ids": [
+          "gijon-landfill-insar",
+          "maine-crossroads-stability",
+          "chemung-landfill-settlement",
+          "levin-landfill-settlement"
+        ],
+        "en": "Landfill remote sensing & deformation",
+        "zh": "填埋场遥感形变与沉降",
+        "tw": "掩埋場遙測形變與沉降",
+        "ja": "埋立地リモートセンシング・変位"
       }
     ]
   },
@@ -513,7 +583,7 @@
     "en": "Resource recovery",
     "zh": "资源化利用",
     "tw": "資源化利用",
-    "ja": "資源回収",
+    "ja": "資源回収・再利用",
     "scenarios": [
       {
         "id": "plastic",
@@ -524,7 +594,8 @@
         "dataset_ids": [
           "pet-mfa",
           "oecd-plastic-flows",
-          "plastic-lci"
+          "plastic-lci",
+          "nl-plastic-sorting-mfa"
         ]
       },
       {
@@ -621,15 +692,30 @@
           "nbs-jiaxing-material-characterization",
           "nanjing-flyash-landfill"
         ]
+      },
+      {
+        "id": "recycling-process-product",
+        "dataset_ids": [
+          "nl-plastic-sorting-mfa",
+          "nbs-demolition-recycling",
+          "zurich-ash-monitoring",
+          "battery-blackmass",
+          "recycled-cells",
+          "recycled-concrete"
+        ],
+        "en": "Recycling process & product quality",
+        "zh": "资源化工艺与产品质量",
+        "tw": "資源化製程與產品品質",
+        "ja": "再資源化工程・製品品質"
       }
     ]
   },
   {
     "id": "management",
-    "en": "Environment & management",
+    "en": "Environment & regulation",
     "zh": "环境监测与监管",
     "tw": "環境監測與監管",
-    "ja": "環境監視・管理",
+    "ja": "環境監視・規制",
     "scenarios": [
       {
         "id": "hazard-management",
@@ -644,20 +730,8 @@
           "hazwaste-dioxin",
           "china-covid-medical",
           "epa-emanifest",
-          "nbs-antibiotic-residue-demo"
-        ]
-      },
-      {
-        "id": "special-sorting",
-        "en": "Medical & e-waste recognition",
-        "zh": "医疗废物与电子废物识别",
-        "tw": "醫療廢棄物與電子廢棄物識別",
-        "ja": "医療・電子廃棄物識別",
-        "dataset_ids": [
-          "medical-waste",
-          "weee-rgb-mass",
-          "etid",
-          "global-ewaste"
+          "nbs-antibiotic-residue-demo",
+          "taiwan-hazardous-sludge-flow"
         ]
       },
       {
@@ -712,15 +786,54 @@
           "aerialwaste",
           "beijing-cwd-landfills"
         ]
+      },
+      {
+        "id": "odor-air-monitoring",
+        "dataset_ids": [
+          "hk-landfill-h2s",
+          "hk-sentx-environment-monitoring",
+          "etlf-gas",
+          "china-wte-cems"
+        ],
+        "en": "Odor, H2S and air quality",
+        "zh": "恶臭、硫化氢与空气监测",
+        "tw": "惡臭、硫化氫與空氣監測",
+        "ja": "臭気・硫化水素・大気監視"
+      },
+      {
+        "id": "cross-media-tracing",
+        "dataset_ids": [
+          "hk-sentx-environment-monitoring",
+          "nbs-leachate-pfas-ghg",
+          "leachate-isotopes",
+          "taizhou-field-optical",
+          "pfas-landfill-liquids"
+        ],
+        "en": "Cross-media contamination & tracing",
+        "zh": "多介质污染与溯源",
+        "tw": "多介質污染與溯源",
+        "ja": "複数媒体汚染・発生源追跡"
+      },
+      {
+        "id": "hazard-flow-aggregates",
+        "dataset_ids": [
+          "taiwan-hazardous-sludge-flow",
+          "epa-rcra",
+          "epa-emanifest"
+        ],
+        "en": "Hazardous waste flow aggregates",
+        "zh": "危废流向与申报统计",
+        "tw": "危廢流向與申報統計",
+        "ja": "有害廃棄物フロー集計"
       }
     ]
   },
   {
     "id": "assessment",
-    "en": "Life cycle & systems assessment",
-    "zh": "系统评价与低碳转型",
-    "tw": "系統評估與低碳轉型",
-    "ja": "システム評価・脱炭素",
+    "en": "Low-carbon & integrated operations",
+    "zh": "低碳与综合运营",
+    "tw": "低碳與綜合營運",
+    "ja": "低炭素・総合運営",
     "scenarios": [
       {
         "id": "lca",
@@ -735,7 +848,8 @@
           "food-waste-lci",
           "plastic-lci",
           "nyc-disposal-flow-cost",
-          "nbs-leachate-pfas-ghg"
+          "nbs-leachate-pfas-ghg",
+          "nl-plastic-sorting-mfa"
         ]
       },
       {
@@ -764,6 +878,27 @@
           "china-wte-inventory",
           "china-wte-efficiency",
           "taiwan-wte-monthly"
+        ]
+      },
+      {
+        "id": "facility-material-flows",
+        "en": "Facility waste flows & capacity planning",
+        "zh": "设施物料流及处理能力规划",
+        "tw": "設施物料流及處理能力規劃",
+        "ja": "施設別物質フロー・処理能力計画",
+        "dataset_ids": [
+          "epa-lmop",
+          "us-landfilled-composition",
+          "taiwan-wte-monthly",
+          "england-waste-returns",
+          "global-tailings",
+          "what-a-waste",
+          "nyc-disposal-flow-cost",
+          "japan-waste-facilities",
+          "nbs-wte-200-facilities",
+          "seattle-transfer-tons-trips",
+          "england-materials-facilities-2025",
+          "wales-materials-facilities"
         ]
       }
     ]

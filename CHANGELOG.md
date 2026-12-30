@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.7.0 — 2026-12-31
+
+- Reorganized five business areas into six canonical areas aligned with the solid-waste construction roadmap; retained 12 technical categories and all historical resource IDs, expanded 46 → 55 mapped scenarios.
+- Added 10 distinct source families (157 → 167): transfer-station daily tons/trips, landfill boundary H2S and site environmental monitoring, landfill stability archive and InSAR, multimodal waste grasping, two official sorting/material-facility quality reporting sources, measured plastic-composition/MFA, and hazardous-sludge flow records.
+- Added E1–E5/EU engineering data-type labels, V1–V3 evidence grades and metadata field coverage counts to every catalog row; kept access, licensing, sampling and source type independent.
+- Added generated business coverage matrix (Markdown, JSON, CSV), nine explicit P0/P1 target requirements and documented gaps. All four P0 strict engineering targets remain unverified; transfer-station daily aggregate target matches one source at metadata level.
+- Reviewed the complete AGPGA Git data-object tree (8,651 objects, no equal Git blob digests within scope, no matches to v0.5.0 Git objects; 6,386 small objects may be LFS pointers). No independent payload, semantic or row-level deduplication claimed. Existing file audits preserved.
+- Synced four localized READMEs, machine-readable dataset catalog, business taxonomy, coverage files, roadmap, data dictionary and review documentation. Added deterministic validation for grade and coverage consistency.
+
 ## v0.6.0 — 2026-12-30
 
 - Added 10 distinct source families (147 → 157) across equipment condition/events, biogas telemetry, landfill settlement, cover seepage, ERT and liner performance. Retained 12 technical categories; expanded 43 → 46 scenarios.

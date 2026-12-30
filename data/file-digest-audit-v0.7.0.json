@@ -1,0 +1,23 @@
+{
+  "version": "v0.7.0",
+  "review_date": "2026-12-31",
+  "dataset_id": "agpga-waste-grasp",
+  "tree_sha": "73ad682ba1e450758f77733619dfe7cba8e501cf",
+  "tree_url": "https://api.github.com/repos/seedahi/AGPGA-data/git/trees/73ad682ba1e450758f77733619dfe7cba8e501cf?recursive=1",
+  "truncated": false,
+  "scope": "All blobs under Dataset_*; exclude code, documentation and exhibits. Git blob object identities, not necessarily underlying LFS payloads.",
+  "object_count": 8651,
+  "directories": {
+    "Dataset_DEPTH": 2167,
+    "Dataset_IR": 2167,
+    "Dataset_RGB": 2167,
+    "Dataset_labels": 2150
+  },
+  "small_objects_lt_250_bytes": 6386,
+  "git_blob_duplicate_groups": 0,
+  "cross_v0_5_git_blob_matches": 0,
+  "manifest_sha256": "7a8381bde66312ca880c5f9e5fe9f0fbd92147c5651ed64e9a2697e948e3f1e4",
+  "manifest_serialization": "UTF-8, sorted by path; path TAB lowercase git blob SHA-1 TAB size in bytes LF, no header.",
+  "independent_payload_sha256_count": 0,
+  "limitations": "Small objects may be LFS pointers. Distinct Git object hashes do not establish distinct underlying image data; no content-level image or record deduplication. Modalities and labels are companion files, not separate dataset entries."
+}

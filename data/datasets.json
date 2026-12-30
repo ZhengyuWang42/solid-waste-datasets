@@ -34,7 +34,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;assessment"
   },
   {
     "category": "stats",
@@ -71,7 +76,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "stats",
@@ -108,7 +118,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "stats",
@@ -145,7 +160,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "stats",
@@ -182,7 +202,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "stats",
@@ -219,7 +244,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;treatment"
   },
   {
     "category": "collection",
@@ -256,7 +286,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E1",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -293,7 +328,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "partial_hash_verified",
-    "metadata_note": "24 CSV from pinned Git tree; one event file retrieved, verified against Git blob and independently SHA-256 hashed. The paper is a Data journal article, not asserted SCI-indexed. Real lift-arm, RFID and radar signals; not fault-labeled maintenance records."
+    "metadata_note": "24 CSV from pinned Git tree; one event file retrieved, verified against Git blob and independently SHA-256 hashed. The paper is a Data journal article, not asserted SCI-indexed. Real lift-arm, RFID and radar signals; not fault-labeled maintenance records.",
+    "engineering_grade": "E1",
+    "verification_grade": "V3",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;treatment"
   },
   {
     "category": "collection",
@@ -330,7 +370,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Real locations with simulated fill values; not operational fill telemetry."
+    "metadata_note": "Real locations with simulated fill values; not operational fill telemetry.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "sorting",
@@ -367,7 +412,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Real recycling conveyor prototype; annotations include problematic materials such as film, baskets, tape and filaments that can interfere with equipment. Supports blockage-risk recognition; not actual failure histories or predictive-maintenance labels."
+    "metadata_note": "Real recycling conveyor prototype; annotations include problematic materials such as film, baskets, tape and filaments that can interfere with equipment. Supports blockage-risk recognition; not actual failure histories or predictive-maintenance labels.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;treatment"
   },
   {
     "category": "sorting",
@@ -404,7 +454,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -441,7 +496,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -478,7 +538,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -515,7 +580,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -552,7 +622,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -589,7 +664,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "EU",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -626,7 +706,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -663,7 +748,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -700,7 +790,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "wte",
@@ -737,7 +832,12 @@
     "campaign_id": "zju-2021-cfb-grate",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -774,7 +874,12 @@
     "campaign_id": "lujiashan-2024-03",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -811,7 +916,12 @@
     "campaign_id": "lujiashan-2024-03",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -848,7 +958,12 @@
     "campaign_id": "lujiashan-2024-03",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -885,7 +1000,12 @@
     "campaign_id": "gaoantun-2023-03",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -922,7 +1042,12 @@
     "campaign_id": "gaoantun-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -959,7 +1084,12 @@
     "campaign_id": "gaoantun-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -996,7 +1126,12 @@
     "campaign_id": "gaoantun-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1033,7 +1168,12 @@
     "campaign_id": "ganzhou-enfi-f3",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1070,7 +1210,12 @@
     "campaign_id": "cfb-1000-commissioning",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1107,7 +1252,12 @@
     "campaign_id": "jiaxing-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending."
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V2",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1144,7 +1294,12 @@
     "campaign_id": "nbs-mixed-sector-online",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E5",
+    "verification_grade": "V2",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1181,7 +1336,12 @@
     "campaign_id": "china-national-disclosure",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "v0.3.0 WtE evidence table; existing official disclosure metadata; no underlying data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; existing official disclosure metadata; no underlying data files downloaded",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "wte",
@@ -1218,7 +1378,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "wte",
@@ -1255,7 +1420,12 @@
     "campaign_id": "china-mswi-fleet-inventories",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "wte",
@@ -1292,7 +1462,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "wte",
@@ -1329,7 +1504,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1366,7 +1546,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "wte",
@@ -1403,7 +1588,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1440,7 +1630,12 @@
     "campaign_id": "grate-600-cocombustion",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E3",
+    "verification_grade": "V2",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1477,7 +1672,12 @@
     "campaign_id": "wujiang-performance",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded",
+    "engineering_grade": "E3",
+    "verification_grade": "V2",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1514,7 +1714,12 @@
     "campaign_id": "jiaxing-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending."
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending.",
+    "engineering_grade": "E3",
+    "verification_grade": "V2",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1551,7 +1756,12 @@
     "campaign_id": "jiaxing-2021-possible-overlap",
     "companion_urls": null,
     "dedup_status": "directory_reviewed",
-    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending."
+    "metadata_note": "v0.3.0 WtE evidence table; publisher metadata and file directory inspected; no data files downloaded Jiaxing materials family may overlap at project/site level; raw hashes pending.",
+    "engineering_grade": "E3",
+    "verification_grade": "V2",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1588,7 +1798,12 @@
     "campaign_id": "vancouver-wte-cems",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1625,7 +1840,12 @@
     "campaign_id": "beddington-wte-cems",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "wte",
@@ -1662,7 +1882,12 @@
     "campaign_id": "dublin-wte-cems",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded"
+    "metadata_note": "v0.3.0 WtE evidence table; official operator/regulator web page inspected; no underlying data files downloaded",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1699,7 +1924,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Provider describes farm-scale manure-fed digester process monitoring, manual/analysis records and weather. Acquisition and published interval not established; do not equate this to continuous plant historian."
+    "metadata_note": "Provider describes farm-scale manure-fed digester process monitoring, manual/analysis records and weather. Acquisition and published interval not established; do not equate this to continuous plant historian.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1736,7 +1966,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1773,7 +2008,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1810,7 +2050,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1847,7 +2092,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1884,7 +2134,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1921,7 +2176,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -1958,7 +2218,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Whole-site plant emission-factor resource. Possible overlap of underlying site measurements with component-specific EvEmBi dataset 7474206; separate release/analysis granularity, not independent samples."
+    "metadata_note": "Whole-site plant emission-factor resource. Possible overlap of underlying site measurements with component-specific EvEmBi dataset 7474206; separate release/analysis granularity, not independent samples.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "landfill",
@@ -1995,7 +2260,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "landfill",
@@ -2032,7 +2302,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -2069,7 +2344,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -2106,7 +2386,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -2143,7 +2428,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -2180,7 +2470,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -2217,7 +2512,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "recycling",
@@ -2254,7 +2554,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;resources"
   },
   {
     "category": "recycling",
@@ -2291,7 +2596,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "recycling",
@@ -2328,7 +2638,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "recycling",
@@ -2365,7 +2680,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -2402,7 +2722,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -2439,7 +2764,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -2476,7 +2806,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -2513,7 +2848,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -2550,7 +2890,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "construction",
@@ -2587,7 +2932,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "hazard",
@@ -2624,7 +2974,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "hazard",
@@ -2661,7 +3016,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "hazard",
@@ -2698,7 +3058,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "hazard",
@@ -2735,7 +3100,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "environment",
@@ -2772,7 +3142,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "environment",
@@ -2809,7 +3184,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "environment",
@@ -2846,7 +3226,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "environment",
@@ -2883,7 +3268,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "lca",
@@ -2920,7 +3310,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "lca",
@@ -2957,7 +3352,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "lca",
@@ -2994,7 +3394,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources;assessment"
   },
   {
     "category": "lca",
@@ -3031,7 +3436,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "lca",
@@ -3068,7 +3478,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "construction",
@@ -3105,7 +3520,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "EU",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "construction",
@@ -3142,7 +3562,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "construction",
@@ -3179,7 +3604,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "construction",
@@ -3216,7 +3646,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "recycling",
@@ -3253,7 +3688,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "recycling",
@@ -3290,7 +3730,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "recycling",
@@ -3327,7 +3772,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E4",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "lca",
@@ -3364,7 +3814,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "lca",
@@ -3401,7 +3856,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "assessment"
   },
   {
     "category": "landfill",
@@ -3438,7 +3898,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -3475,7 +3940,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "recycling",
@@ -3512,7 +3982,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "organic",
@@ -3549,7 +4024,12 @@
     "campaign_id": null,
     "companion_urls": "https://iro.uiowa.edu/esploro/outputs/dataset/9984462455902771",
     "dedup_status": "catalog_only",
-    "metadata_note": "ACS ES&T Engineering article confirms 25 input tags and 500,884 minute observations; 484 manually flagged (likely power-related), not confirmed mechanical failures. Engineered records are derived, not independent. Municipal co-digestion, not dedicated food-waste AD. Provider archive bytes not retrieved."
+    "metadata_note": "ACS ES&T Engineering article confirms 25 input tags and 500,884 minute observations; 484 manually flagged (likely power-related), not confirmed mechanical failures. Engineered records are derived, not independent. Municipal co-digestion, not dedicated food-waste AD. Provider archive bytes not retrieved.",
+    "engineering_grade": "E1",
+    "verification_grade": "V1",
+    "metadata_fields_known": 7,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -3586,7 +4066,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "sorting",
@@ -3623,7 +4108,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "sorting",
@@ -3660,7 +4150,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "collection",
@@ -3697,7 +4192,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "landfill",
@@ -3734,7 +4234,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -3771,7 +4276,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "landfill",
@@ -3808,7 +4318,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "landfill",
@@ -3845,7 +4360,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "stats",
@@ -3882,7 +4402,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;assessment"
   },
   {
     "category": "residue",
@@ -3919,7 +4444,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -3956,7 +4486,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources;management"
   },
   {
     "category": "residue",
@@ -3993,7 +4528,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -4030,7 +4570,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -4067,7 +4612,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "residue",
@@ -4104,7 +4654,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Measured bottom ash spreadsheet and separate synthetic CTGAN records; not all samples are measured."
+    "metadata_note": "Measured bottom ash spreadsheet and separate synthetic CTGAN records; not all samples are measured.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "hazard",
@@ -4141,7 +4696,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;management"
   },
   {
     "category": "stats",
@@ -4178,7 +4738,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;assessment"
   },
   {
     "category": "sorting",
@@ -4215,7 +4780,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "construction",
@@ -4252,7 +4822,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources;management"
   },
   {
     "category": "residue",
@@ -4289,7 +4864,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null."
+    "metadata_note": "Inherited v0.3.0 provider metadata; unreported attributes are null.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management;assessment"
   },
   {
     "category": "collection",
@@ -4326,7 +4906,12 @@
     "campaign_id": "nbs-community-sorting-demonstration",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;sorting"
   },
   {
     "category": "stats",
@@ -4363,7 +4948,12 @@
     "campaign_id": "nbs-community-survey-family",
     "companion_urls": "https://www.nbsdc.cn/general/dataDetail?id=675f82ad195d2602b17dabbb&type=1",
     "dedup_status": "family_grouped",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Related survey releases grouped conservatively; not proof of duplicate samples."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Related survey releases grouped conservatively; not proof of duplicate samples.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -4400,7 +4990,12 @@
     "campaign_id": "nbs-community-sorting-demonstration",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;treatment"
   },
   {
     "category": "sorting",
@@ -4437,7 +5032,12 @@
     "campaign_id": "nbs-community-sorting-demonstration",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Mixed origins; constituent image licensing and duplicate-image checks pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Mixed origins; constituent image licensing and duplicate-image checks pending.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
   },
   {
     "category": "residue",
@@ -4474,7 +5074,12 @@
     "campaign_id": "jiaxing-2021-possible-overlap",
     "companion_urls": "https://www.nbsdc.cn/general/dataDetail?id=66606fcb195d266d328f4382&type=1",
     "dedup_status": "family_grouped",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Group two characterized material releases; no claim that their files are duplicates; overlap with existing co-incineration trials pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Group two characterized material releases; no claim that their files are duplicates; overlap with existing co-incineration trials pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;treatment;resources"
   },
   {
     "category": "wte",
@@ -4511,7 +5116,12 @@
     "campaign_id": "china-mswi-fleet-inventories",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Compare plant identifiers/years with the 876-plant inventory before pooled analysis."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Compare plant identifiers/years with the 876-plant inventory before pooled analysis.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;assessment"
   },
   {
     "category": "organic",
@@ -4548,7 +5158,12 @@
     "campaign_id": "2021YFC1910400",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Release 2021YFC1910403-001. Browser opened original folder 006 and verified four sensor-monitoring spreadsheets; opening the pH file returned a registration/sign-in permission message. No data bytes, frequency or independent hashes verified; common campaign 2021YFC1910400."
+    "metadata_note": "Release 2021YFC1910403-001. Browser opened original folder 006 and verified four sensor-monitoring spreadsheets; opening the pH file returned a registration/sign-in permission message. No data bytes, frequency or independent hashes verified; common campaign 2021YFC1910400.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -4585,7 +5200,12 @@
     "campaign_id": "2022YFE0135200",
     "companion_urls": "https://www.nbsdc.cn/general/dataDetail?id=69dbc18bf175606608ebb486&type=1; https://www.nbsdc.cn/general/dataDetail?id=69dbc18af175606608ebb483&type=1",
     "dedup_status": "family_grouped",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Three related releases; raw overlaps unknown; modeled and measured records must be separated."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Three related releases; raw overlaps unknown; modeled and measured records must be separated.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management;assessment"
   },
   {
     "category": "landfill",
@@ -4622,7 +5242,12 @@
     "campaign_id": "lanzhou-landfill-field",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "stats",
@@ -4659,7 +5284,12 @@
     "campaign_id": "lhasa-waste-characterization",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "construction",
@@ -4696,7 +5326,12 @@
     "campaign_id": "2022YFC3803400",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. 42 subdatasets counted as one release; file count includes supporting artifacts."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. 42 subdatasets counted as one release; file count includes supporting artifacts.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "resources"
   },
   {
     "category": "hazard",
@@ -4733,7 +5368,12 @@
     "campaign_id": "2019YFC1906600",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending."
+    "metadata_note": "Data portal; sign-in/application required by NBSDC; data files not retrieved. Metadata and/or publisher search listing; file-level hashes pending.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;management"
   },
   {
     "category": "environment",
@@ -4770,7 +5410,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Mendeley publisher description; source-image duplication possible, field inventory is distinct."
+    "metadata_note": "Mendeley publisher description; source-image duplication possible, field inventory is distinct.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "landfill",
@@ -4807,7 +5452,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;resources"
   },
   {
     "category": "collection",
@@ -4844,7 +5494,12 @@
     "campaign_id": "korea-rfid-food-waste",
     "companion_urls": "https://www.data.go.kr/data/3045421/openapi.do",
     "dedup_status": "family_grouped",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -4881,7 +5536,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Council portal description; export route and released sampling interval not independently inspected."
+    "metadata_note": "Council portal description; export route and released sampling interval not independently inspected.",
+    "engineering_grade": "E1",
+    "verification_grade": "V1",
+    "metadata_fields_known": 0,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -4918,7 +5578,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -4955,7 +5620,12 @@
     "campaign_id": "nyc-dsny-disposal",
     "companion_urls": "https://data.cityofnewyork.us/d/99xv-he3n",
     "dedup_status": "family_grouped",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;assessment"
   },
   {
     "category": "environment",
@@ -4992,7 +5662,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;management"
   },
   {
     "category": "hazard",
@@ -5029,7 +5704,12 @@
     "campaign_id": "epa-rcra-emanifest",
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 1,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   },
   {
     "category": "stats",
@@ -5066,7 +5746,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;treatment;assessment"
   },
   {
     "category": "construction",
@@ -5103,7 +5788,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Publisher catalog metadata; raw files not inspected."
+    "metadata_note": "Publisher catalog metadata; raw files not inspected.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment;resources"
   },
   {
     "category": "organic",
@@ -5140,7 +5830,12 @@
     "campaign_id": null,
     "companion_urls": "https://doi.org/10.5281/zenodo.18832853",
     "dedup_status": "partial_hash_verified",
-    "metadata_note": "The ISME Journal (2026); Git AD_Data tree 476 files excluding README/code; four retrieved tables independently SHA-256 checked. Zenodo is a companion archive, not an independent study. MIT software license does not establish data license."
+    "metadata_note": "The ISME Journal (2026); Git AD_Data tree 476 files excluding README/code; four retrieved tables independently SHA-256 checked. Zenodo is a companion archive, not an independent study. MIT software license does not establish data license.",
+    "engineering_grade": "E2",
+    "verification_grade": "V3",
+    "metadata_fields_known": 8,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5177,7 +5872,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Biotechnology for Biofuels and Bioproducts (2024), supplements 7 (metadata tables 1–3), 8 (analysis tables) and 9 (sequence IDs); pH, EC, ORP, TS, COD, VFA etc. Files not independently retrieved; study sampling, not plant historian export."
+    "metadata_note": "Biotechnology for Biofuels and Bioproducts (2024), supplements 7 (metadata tables 1–3), 8 (analysis tables) and 9 (sequence IDs); pH, EC, ORP, TS, COD, VFA etc. Files not independently retrieved; study sampling, not plant historian export.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5214,7 +5914,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Biotechnology for Biofuels (2018); supplementary file 2, Table S1. Distinct study from the 80-reactor survey; raw files/checksums not independently verified."
+    "metadata_note": "Biotechnology for Biofuels (2018); supplementary file 2, Table S1. Distinct study from the 80-reactor survey; raw files/checksums not independently verified.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5251,7 +5956,12 @@
     "campaign_id": "2021YFC1910400",
     "companion_urls": null,
     "dedup_status": "pending_file_hashes",
-    "metadata_note": "Release 2021YFC1910403-005 (Hunan University, Li Xiang; 2025-04-07). Root folders and description file verified in browser; nested file listing timed out. Same project as dry AD, distinct treatment technologies; shared reporting files possible. No raw bytes obtained."
+    "metadata_note": "Release 2021YFC1910403-005 (Hunan University, Li Xiang; 2025-04-07). Root folders and description file verified in browser; nested file listing timed out. Same project as dry AD, distinct treatment technologies; shared reporting files possible. No raw bytes obtained.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5288,7 +5998,12 @@
     "campaign_id": "2021YFC1910400",
     "companion_urls": "https://www.nbsdc.cn/general/dataDetail?id=67fb6519195d265448044bb2&type=1; https://cstr.cn/16666.11.nbsdc.nNnUnW57",
     "dedup_status": "family_grouped",
-    "metadata_note": "Primary 2021YFC1910405-002; companion 2021YFC1910405-003 (38 files, listing 192.6 MB; abstract 107 MB), not summed. Browser verified historical XLSX and Huai’an operation XLSX/PDF same stem, possible alternate representation or shared content; bytes/cadence/variables and fault labels not verified. Grouped conservatively, not a hash-confirmed merge."
+    "metadata_note": "Primary 2021YFC1910405-002; companion 2021YFC1910405-003 (38 files, listing 192.6 MB; abstract 107 MB), not summed. Browser verified historical XLSX and Huai’an operation XLSX/PDF same stem, possible alternate representation or shared content; bytes/cadence/variables and fault labels not verified. Grouped conservatively, not a hash-confirmed merge.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;treatment"
   },
   {
     "category": "landfill",
@@ -5325,7 +6040,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "publisher_digest_reviewed",
-    "metadata_note": "Field cover monitoring; related articles DOI 10.1080/10962247.2022.2126557 and 10.1080/09593330.2022.2139635. Two visible provider MD5 values compared only, not independently downloaded; full file inventory unconfirmed."
+    "metadata_note": "Field cover monitoring; related articles DOI 10.1080/10962247.2022.2126557 and 10.1080/09593330.2022.2139635. Two visible provider MD5 values compared only, not independently downloaded; full file inventory unconfirmed.",
+    "engineering_grade": "E2",
+    "verification_grade": "V2",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5362,7 +6082,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "family_grouped",
-    "metadata_note": "Environmental Science & Technology (2026). Dryad version family counted once; login required for file download on reviewed page. No raw file hashes, not settlement or slope-monitoring data."
+    "metadata_note": "Environmental Science & Technology (2026). Dryad version family counted once; login required for file download on reviewed page. No raw file hashes, not settlement or slope-monitoring data.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 7,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "collection",
@@ -5399,7 +6124,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "family_grouped",
-    "metadata_note": "Lithuanian open-data portal; CSV streams counted once across alternate formats. Actual sampling frequency, date span, paper DOI and checksums unconfirmed."
+    "metadata_note": "Lithuanian open-data portal; CSV streams counted once across alternate formats. Actual sampling frequency, date span, paper DOI and checksums unconfirmed.",
+    "engineering_grade": "E1",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "collection",
@@ -5436,7 +6166,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "family_grouped",
-    "metadata_note": "Three CSV tables: KonteinerioIsvezimas (actual), IsvezimoTvarkarastis (scheduled), DideliuGabarituAtlieka (bulky requests). Alternate serialization not counted separately; no paper DOI/file hashes verified."
+    "metadata_note": "Three CSV tables: KonteinerioIsvezimas (actual), IsvezimoTvarkarastis (scheduled), DideliuGabarituAtlieka (bulky requests). Alternate serialization not counted separately; no paper DOI/file hashes verified.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream"
   },
   {
     "category": "landfill",
@@ -5473,7 +6208,12 @@
     "campaign_id": "nl-wieringermeer-cover-lysimeter",
     "companion_urls": "https://doi.org/10.4121/1900C71A-9980-4848-81BB-6815E4478B2C",
     "dedup_status": "catalog_only",
-    "metadata_note": "TU Delft institutional dataset record and Waste Management article confirmed; archive endpoint not retrieved. Meteorological series may be gap-filled with external observations; interval is channel-specific. Distinct cover experiment, possible shared site/weather with in-situ stabilization project."
+    "metadata_note": "TU Delft institutional dataset record and Waste Management article confirmed; archive endpoint not retrieved. Meteorological series may be gap-filled with external observations; interval is channel-specific. Distinct cover experiment, possible shared site/weather with in-situ stabilization project.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5510,7 +6250,12 @@
     "campaign_id": "nl-in-situ-stabilization-three-pilots",
     "companion_urls": "https://doi.org/10.4121/51B40888-E3F0-41CE-8878-4D011F4EB3BA; https://doi.org/10.31025/2611-4135/2022.15191",
     "dedup_status": "family_grouped",
-    "metadata_note": "Institutional dataset description explicitly refers to data proposed for repository sharing. Dataset DOI listed by institution; actual archive/download not confirmed. Group chapters 3–5 as one source family; dataset mixes field measurements, experiments and model parameters. Related publication does not establish every file."
+    "metadata_note": "Institutional dataset description explicitly refers to data proposed for repository sharing. Dataset DOI listed by institution; actual archive/download not confirmed. Group chapters 3–5 as one source family; dataset mixes field measurements, experiments and model parameters. Related publication does not establish every file.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5547,7 +6292,12 @@
     "campaign_id": null,
     "companion_urls": "https://doi.org/10.4121/3D08EE40-04F3-4B8F-94C1-018090AD2A09",
     "dedup_status": "catalog_only",
-    "metadata_note": "TU Delft institutional data record describes four raw measured ERT datasets and inversion scripts; archive not retrieved. Exact site/date and overlap with other site releases not confirmed."
+    "metadata_note": "TU Delft institutional data record describes four raw measured ERT datasets and inversion scripts; archive not retrieved. Exact site/date and overlap with other site releases not confirmed.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5584,7 +6334,12 @@
     "campaign_id": null,
     "companion_urls": "https://pasteur.epa.gov/uploads/10.23719/1527722/Leakage%20Rate%20data.xlsx",
     "dedup_status": "catalog_only",
-    "metadata_note": "Data.gov lists one XLSX distribution with direct URL, not independently downloaded; paper concerns MSW landfill liner performance. Facility overlap with other EPA report-based resources is unknown. No aggregate independent site counts."
+    "metadata_note": "Data.gov lists one XLSX distribution with direct URL, not independently downloaded; paper concerns MSW landfill liner performance. Facility overlap with other EPA report-based resources is unknown. No aggregate independent site counts.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5621,7 +6376,12 @@
     "campaign_id": "us-ny-chemung-cd-settlement",
     "companion_urls": "https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202023/R8/08D04_Chemung_County_Area_3_cdd_R8_2023.2024-03-01.AR.pdf",
     "dedup_status": "family_grouped",
-    "metadata_note": "NYSDEC annual reports, attachment 4/table 1-1; earlier surveys repeated in successive reports. Deduplicate on facility/benchmark/survey date, do not sum report rows. Pipe gradient is not landfill slope angle. No extracted row file or independent file hashes."
+    "metadata_note": "NYSDEC annual reports, attachment 4/table 1-1; earlier surveys repeated in successive reports. Deduplicate on facility/benchmark/survey date, do not sum report rows. Pipe gradient is not landfill slope angle. No extracted row file or independent file hashes.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "landfill",
@@ -5658,7 +6418,12 @@
     "campaign_id": "nz-levin-landfill-report-series",
     "companion_urls": "https://www.horowhenua.govt.nz/files/assets/public/v/1/levin-landfill/waste-management-solid-waste-levin-landfill-annual-report-2023-24-29-october-2024.pdf; https://www.horowhenua.govt.nz/files/assets/public/v/1/levin-landfill/waste-management-solid-waste-levin-landfill-annual-report-2024-25-september-2025.pdf",
     "dedup_status": "family_grouped",
-    "metadata_note": "2023/24 report Appendix J settlement; 2024/25 report section 11 and Appendix K, 4–99 mm measured settlement August 2024–September 2025 and 51 reported walkovers for July 2024–June 2025. New pegs after recapping must not be joined blindly to old benchmarks. Annual PDF family, raw inspection Excel not verified as downloadable."
+    "metadata_note": "2023/24 report Appendix J settlement; 2024/25 report section 11 and Appendix K, 4–99 mm measured settlement August 2024–September 2025 and 51 reported walkovers for July 2024–June 2025. New pegs after recapping must not be joined blindly to old benchmarks. Annual PDF family, raw inspection Excel not verified as downloadable.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5695,7 +6460,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Surrey repository (same Mendeley DOI) lists Inc Reports - n 63_Redacted, a 2.35 MB PDF, CC BY 4.0. Incident descriptions, root causes and corrective/preventive actions; no historian. Underlying event dates and independent row/file verification unavailable."
+    "metadata_note": "Surrey repository (same Mendeley DOI) lists Inc Reports - n 63_Redacted, a 2.35 MB PDF, CC BY 4.0. Incident descriptions, root causes and corrective/preventive actions; no historian. Underlying event dates and independent row/file verification unavailable.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5732,7 +6502,12 @@
     "campaign_id": null,
     "companion_urls": null,
     "dedup_status": "catalog_only",
-    "metadata_note": "Mendeley data record confirms real CHP research field trial and FTIR measurements. AdBlue injection duration is not sensor sampling rate. No continuous fault histories, file bytes or journal article DOI established."
+    "metadata_note": "Mendeley data record confirms real CHP research field trial and FTIR measurements. AdBlue injection duration is not sensor sampling rate. No continuous fault histories, file bytes or journal article DOI established.",
+    "engineering_grade": "E3",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5769,7 +6544,12 @@
     "campaign_id": "ke-kiambu-ecotrace",
     "companion_urls": null,
     "dedup_status": "family_grouped",
-    "metadata_note": "Zenodo v1.1.1 ZIP and GitHub tag describe the same data. Publisher MD5 recorded in v0.6.0 evidence, not independently computed. Raw flow/composition corrupted by swapped ADC channels; derive.py filters state 0 and corrects. Not plant DCS or confirmed mechanical failure labels; do not attempt household re-identification."
+    "metadata_note": "Zenodo v1.1.1 ZIP and GitHub tag describe the same data. Publisher MD5 recorded in v0.6.0 evidence, not independently computed. Raw flow/composition corrupted by swapped ADC channels; derive.py filters state 0 and corrects. Not plant DCS or confirmed mechanical failure labels; do not attempt household re-identification.",
+    "engineering_grade": "E1",
+    "verification_grade": "V2",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
   },
   {
     "category": "organic",
@@ -5806,6 +6586,431 @@
     "campaign_id": "evembi-component-emissions",
     "companion_urls": "https://zenodo.org/records/7474131",
     "dedup_status": "family_grouped",
-    "metadata_note": "Latest record replaces v2. Publisher MD5 shows glossary and main CSV repeated across releases, plus duplicate CSV within v2; count one source family. ZIP is a bundle, not additional measurements. Whole-site methane dataset ad-emission (14165793) has distinct granularity, possible underlying site/point overlap; independent totals not asserted."
+    "metadata_note": "Latest record replaces v2. Publisher MD5 shows glossary and main CSV repeated across releases, plus duplicate CSV within v2; count one source family. ZIP is a bundle, not additional measurements. Whole-site methane dataset ad-emission (14165793) has distinct granularity, possible underlying site/point overlap; independent totals not asserted.",
+    "engineering_grade": "E5",
+    "verification_grade": "V2",
+    "metadata_fields_known": 5,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
+  },
+  {
+    "category": "collection",
+    "id": "seattle-transfer-tons-trips",
+    "name_en": "Seattle SPU solid waste tons and trips",
+    "name_zh": "西雅图环卫转运站日收运量与车次",
+    "name_tw": "西雅圖環衛轉運站日清運量與車次",
+    "provenance": "administrative",
+    "access": "portal",
+    "url": "https://data.seattle.gov/Built-Environment/SPU-Solid-Waste-Tons-and-Trips-Data/293h-ej5h",
+    "related_url": null,
+    "description_en": "Daily facility/commodity tonnage and trips, including contracted curbside collection; not individual weighbridge transactions.",
+    "description_zh": "按转运站、物料、来源等公布日收运量和车次，非逐车称重流水。",
+    "description_tw": "按轉運站、物料、來源等公布日清運量及車次，非逐車秤重流水。",
+    "description_ja": "中継施設・品目等の日別重量と車両回数。個別計量取引ではない。",
+    "format": "CSV; API",
+    "license": "public domain",
+    "name_ja": "シアトル廃棄物中継施設の日別重量・車両回数",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "operational_reports",
+    "sampling_period": null,
+    "acquisition_interval": null,
+    "released_interval": "daily aggregates",
+    "reporting_interval": null,
+    "engineering_scale": "Seattle Public Utilities transfer stations",
+    "variable_count": "8 portal columns",
+    "record_count": "~36,600 portal rows (2026-12-18)",
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": "293h-ej5h",
+    "campaign_id": null,
+    "companion_urls": null,
+    "dedup_status": "catalog_only",
+    "metadata_note": "Official portal metadata and column listing; contracted collection included, private facilities excluded; sensor interval and individual truck records not established.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "upstream;assessment"
+  },
+  {
+    "category": "environment",
+    "id": "hk-landfill-h2s",
+    "name_en": "Hong Kong landfill boundary H2S monitoring",
+    "name_zh": "香港新界西及新界东北填埋场场界硫化氢监测",
+    "name_tw": "香港新界西及新界東北掩埋場場界硫化氫監測",
+    "provenance": "field",
+    "access": "portal",
+    "url": "https://data.gov.hk/en-data/dataset/hk-epd-hsmdteam-h2s-monitoring",
+    "related_url": "https://airsensor.pedia.epd.gov.hk/",
+    "description_en": "Official boundary H2S monitoring service; 15-minute update cadence, historical retention and actual acquisition interval unverified.",
+    "description_zh": "填埋场场界H₂S官方监测服务，15分钟更新；未核实原始采样与历史留存。",
+    "description_tw": "掩埋場場界H₂S官方監測服務，15分鐘更新；未核實原始採樣及歷史留存。",
+    "description_ja": "境界H₂S公的監視サービス。15分ごとに更新、原測定間隔・履歴保存は未確認。",
+    "format": "API / online",
+    "license": "check upstream",
+    "name_ja": "香港新界西・北東埋立地境界H2S監視",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "operational_timeseries",
+    "sampling_period": null,
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "15-minute portal update",
+    "engineering_scale": "WENT and NENT landfill boundary monitoring",
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": null,
+    "companion_urls": null,
+    "dedup_status": "catalog_only",
+    "metadata_note": "Official dataset record confirms update frequency; linked payload endpoint could not be fetched. Historical export, raw sampling and payload columns unverified.",
+    "engineering_grade": "E1",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
+  },
+  {
+    "category": "environment",
+    "id": "hk-sentx-environment-monitoring",
+    "name_en": "Hong Kong SENT Landfill Extension EM&A reports",
+    "name_zh": "香港新界东南填埋场扩建环境监察报告",
+    "name_tw": "香港新界東南掩埋場擴建環境監察報告",
+    "provenance": "field",
+    "access": "portal",
+    "url": "https://sentx-ema.com.hk/ema-reports.html",
+    "related_url": "https://sentx-ema.com.hk/data_search_OM.php",
+    "description_en": "Environment monitoring and audit monthly reports with odor and other site measurements; construction and operation phases differ.",
+    "description_zh": "工程环境监察月报含恶臭等场地监测；施工与运营阶段监测项目不同。",
+    "description_tw": "工程環境監察月報含惡臭等場地監測；施工及營運期項目不同。",
+    "description_ja": "臭気等を含む環境監視月報。建設期と運転期で監視項目が異なる。",
+    "format": "HTML; PDF",
+    "license": "check upstream",
+    "name_ja": "香港新界南東埋立地拡張環境監視報告",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "operational_reports",
+    "sampling_period": "2019-01 to 2026-08 (visible report series)",
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "monthly",
+    "engineering_scale": "SENT landfill extension",
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": "hk-sentx-ema",
+    "companion_urls": null,
+    "dedup_status": "family_grouped",
+    "metadata_note": "Single report family including monthly, quarterly and annual summaries; overlapping time windows not counted. Monitoring reports, not confirmed raw sensor historian.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
+  },
+  {
+    "category": "landfill",
+    "id": "maine-crossroads-stability",
+    "name_en": "Maine Crossroads landfill stability monitoring archive",
+    "name_zh": "美国缅因州Crossroads填埋场稳定性监测档案",
+    "name_tw": "美國緬因州Crossroads掩埋場穩定性監測檔案",
+    "provenance": "field",
+    "access": "public",
+    "url": "https://www1.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/annual-report/Summary%20of%202019%20Site%20Wide%20Stability%20Monitoring/",
+    "related_url": "https://www.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/application/supplemental-info/slug-test-data/",
+    "description_en": "2019 stability report and downloadable daily placement/activity spreadsheets; manual inclinometers and automatic SAA/piezometers are documented, raw instrument export not located.",
+    "description_zh": "2019年稳定性报告及日作业Excel；记录测斜仪、SAA及孔压监测，未找到原始传感时序。",
+    "description_tw": "2019年穩定性報告及日作業Excel；記錄測斜儀、SAA及孔壓監測，未找到原始感測時序。",
+    "description_ja": "2019年安定性報告と日別作業Excel。傾斜計・SAA・間隙水圧計の記述あり、原時系列未確認。",
+    "format": "PDF; XLS",
+    "license": "check upstream",
+    "name_ja": "米メイン州Crossroads埋立地安定性監視アーカイブ",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "operational_reports",
+    "sampling_period": "2019 (stability report)",
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "daily activity sheets; annual stability report",
+    "engineering_scale": "Crossroads landfill, Maine",
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": "maine-crossroads-phase14",
+    "companion_urls": null,
+    "dedup_status": "directory_reviewed",
+    "metadata_note": "State DEP directory shows report and activity workbook names; related slug-test archive is a companion site investigation. Raw SAA/piezometer records were not located; no byte retrieval.",
+    "engineering_grade": "E2",
+    "verification_grade": "V2",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
+  },
+  {
+    "category": "landfill",
+    "id": "gijon-landfill-insar",
+    "name_en": "Gijón landfill Sentinel-1 InSAR deformation results",
+    "name_zh": "西班牙希洪填埋场InSAR形变数据",
+    "name_tw": "西班牙希洪掩埋場InSAR形變資料",
+    "provenance": "derived",
+    "access": "portal",
+    "url": "https://doi.org/10.5281/zenodo.18187548",
+    "related_url": "https://doi.org/10.3390/ijgi15040168",
+    "description_en": "Processed Sentinel-1 InSAR results for three landfills; ground instrument comparisons in the article do not establish raw ground sensor files in the release.",
+    "description_zh": "三处填埋场Sentinel-1 InSAR处理成果；论文含地面监测对照，但未确认原始测点文件公开。",
+    "description_tw": "三處掩埋場Sentinel-1 InSAR處理成果；論文含地面監測對照，但未確認原始測點檔案公開。",
+    "description_ja": "3埋立地のSentinel-1 InSAR処理結果。論文の地上観測比較は原計測ファイルの公開を意味しない。",
+    "format": "InSAR processed data",
+    "license": "CC BY 4.0",
+    "name_ja": "スペイン・ヒホン埋立地InSAR変位データ",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "compiled",
+    "sampling_period": "2022-01 to 2022-12 (Sentinel-1 images)",
+    "acquisition_interval": "12-day revisit per orbit (satellite, not geotechnical sensor)",
+    "released_interval": null,
+    "reporting_interval": null,
+    "engineering_scale": "3 Gijón landfills",
+    "variable_count": null,
+    "record_count": "58 input satellite scenes, not output rows",
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": "10.3390/ijgi15040168",
+    "dataset_doi": "10.5281/zenodo.18187548",
+    "publisher_id": null,
+    "campaign_id": "gijon-insar-2022",
+    "companion_urls": "https://doi.org/10.5281/zenodo.18187549; https://portalcientifico.unileon.es/documentos/69612ee194ebd75abc9cb617?lang=de",
+    "dedup_status": "family_grouped",
+    "metadata_note": "Article links concept DOI; university deposit metadata lists version DOI and CC BY 4.0. Zenodo file listing not retrieved; concept/version counted once. InSAR is derived remote sensing; raw ground sensor traces not confirmed.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 6,
+    "metadata_fields_total": 10,
+    "business_area_ids": "treatment"
+  },
+  {
+    "category": "sorting",
+    "id": "agpga-waste-grasp",
+    "name_en": "AGPGA multimodal waste robot grasp dataset",
+    "name_zh": "AGPGA多模态垃圾机器人抓取数据",
+    "name_tw": "AGPGA多模態垃圾機器人抓取資料",
+    "provenance": "experimental",
+    "access": "public",
+    "url": "https://github.com/seedahi/AGPGA-data",
+    "related_url": "https://doi.org/10.1371/journal.pone.0349864",
+    "description_en": "Staged RGB, depth and thermal images with grasp annotations; paper reports 2,161 sets and >10,000 grasp points. Not an industrial robot run log.",
+    "description_zh": "受控环境RGB、深度及热成像与抓取标注；论文报告2161组及逾1万个抓取点；非产线机器人运维记录。",
+    "description_tw": "受控環境RGB、深度及熱成像與抓取標註；論文報告2161組及逾1萬個抓取點；非產線機器人運維紀錄。",
+    "description_ja": "実験環境RGB・深度・熱画像と把持点注釈。論文報告2,161組・1万超の把持点。産業運転ログではない。",
+    "format": "RGB; TIFF; annotations",
+    "license": "conflicting upstream terms; check before reuse",
+    "name_ja": "AGPGAマルチモーダル廃棄物把持データ",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "lab_experiment",
+    "sampling_period": null,
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": null,
+    "engineering_scale": null,
+    "variable_count": null,
+    "record_count": "2,161 image sets and >10,000 grasp points (paper); repository object counts differ",
+    "archive_size": null,
+    "file_count": 8651,
+    "paper_doi": "10.1371/journal.pone.0349864",
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": null,
+    "companion_urls": null,
+    "dedup_status": "directory_reviewed",
+    "metadata_note": "Complete Git tree reviewed; 8,651 objects under Dataset_* directories (2,167 each depth/IR/RGB, 2,150 labels), zero duplicate Git blob digests within scope, not equal to independent samples. README noncommercial language conflicts with CC BY badge; no independent data bytes reviewed.",
+    "engineering_grade": "E4",
+    "verification_grade": "V2",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting"
+  },
+  {
+    "category": "sorting",
+    "id": "england-materials-facilities-2025",
+    "name_en": "England materials facilities waste and sampling data 2025",
+    "name_zh": "英格兰物料分选设施进出料与抽样质量2025",
+    "name_tw": "英格蘭物料分選設施進出料及抽樣品質2025",
+    "provenance": "administrative",
+    "access": "portal",
+    "url": "https://www.data.gov.uk/dataset/f4242037-4775-4856-89d7-bedc32e76443/materials-facilities-data-england-2025",
+    "related_url": "https://www.gov.uk/government/publications/materials-facilities-waste-sampling-and-reporting/report-your-materials-facility-data-to-your-regulator",
+    "description_en": "Operator-reported input/output quantities, sampling and composition (target/non-target/non-recyclable); quarterly returns, not continuous belt telemetry.",
+    "description_zh": "运营商申报进出料数量及样本目标、非目标、不可回收组分；季度申报，非输送带实时数据。",
+    "description_tw": "營運商申報進出料數量及樣本目標、非目標、不可回收組分；季度申報，非輸送帶即時資料。",
+    "description_ja": "事業者報告の入出荷量と対象・非対象・非再生可能組成。四半期報告、コンベヤ時系列ではない。",
+    "format": "XLSX",
+    "license": "Environment Agency conditional licence; one-year limited internal/personal use (check terms)",
+    "name_ja": "イングランド資源選別施設入出荷・組成2025",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "regulatory_records",
+    "sampling_period": "2025-01 to 2025-12",
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "quarterly returns; annual workbook",
+    "engineering_scale": "Notified materials facilities in England",
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": 1,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": "england-materials-facilities-2025",
+    "companion_urls": null,
+    "dedup_status": "directory_reviewed",
+    "metadata_note": "Publisher lists one v2 workbook; do not count superseded releases; actual sample rows and bytes not verified. Conditional license limits reuse.",
+    "engineering_grade": "E2",
+    "verification_grade": "V2",
+    "metadata_fields_known": 4,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;assessment"
+  },
+  {
+    "category": "sorting",
+    "id": "wales-materials-facilities",
+    "name_en": "Wales materials facilities reporting",
+    "name_zh": "威尔士物料分选设施季度质量申报",
+    "name_tw": "威爾斯物料分選設施季度品質申報",
+    "provenance": "administrative",
+    "access": "portal",
+    "url": "https://datamap.gov.wales/documents/2648",
+    "related_url": "https://www.data.gov.uk/dataset/fa632068-7d32-4623-9f39-028acdd5137d/materials-facilities-reporting1",
+    "description_en": "Official quarterly input/output material samples and target/non-target/non-recyclable composition; separate regulator from England.",
+    "description_zh": "官方季度进出料抽样及目标/非目标/不可回收组分，覆盖威尔士设施。",
+    "description_tw": "官方季度進出料抽樣及目標／非目標／不可回收組分，涵蓋威爾斯設施。",
+    "description_ja": "入出荷試料の対象・非対象・非再生可能組成の四半期公的報告。",
+    "format": "Downloadable reporting table",
+    "license": "check upstream",
+    "name_ja": "ウェールズ資源選別施設四半期品質報告",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "regulatory_records",
+    "sampling_period": null,
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "quarterly",
+    "engineering_scale": "Qualifying materials facilities in Wales",
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": null,
+    "campaign_id": "wales-materials-facilities",
+    "companion_urls": null,
+    "dedup_status": "family_grouped",
+    "metadata_note": "Natural Resources Wales publisher record; pre-2020 WRAP England/Wales joint history is not a separate catalog item. 2024 reporting-scope revision noted. No file contents checked.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;assessment"
+  },
+  {
+    "category": "recycling",
+    "id": "nl-plastic-sorting-mfa",
+    "name_en": "Netherlands plastic packaging recycling composition and MFA",
+    "name_zh": "荷兰塑料包装回收组分实测与物质流",
+    "name_tw": "荷蘭塑膠包裝回收組成實測及物質流",
+    "provenance": "mixed",
+    "access": "public",
+    "url": "https://data.mendeley.com/datasets/djj6fmbjzs/1",
+    "related_url": "https://doi.org/10.1016/j.wasman.2019.09.012",
+    "description_en": "Measured sorted packaging composition inputs and recycling network material-flow models for 2014 and 2017; not a process historian.",
+    "description_zh": "含分选包装实测组分与2014、2017年回收网络物质流模型；非产线历史时序。",
+    "description_tw": "含分選包裝實測組成及2014、2017年回收網路物質流模型；非產線歷史時序。",
+    "description_ja": "選別包装組成の実測入力と2014・2017年リサイクルネットワーク物質フローモデル。",
+    "format": "Spreadsheets / model inputs",
+    "license": "CC BY 4.0",
+    "name_ja": "オランダプラスチック包装再生組成・物質フロー",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "mixed",
+    "sampling_period": "2014 and 2017 model reference years",
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": null,
+    "engineering_scale": null,
+    "variable_count": null,
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": "10.1016/j.wasman.2019.09.012",
+    "dataset_doi": "10.17632/djj6fmbjzs.1",
+    "publisher_id": null,
+    "campaign_id": "nl-plastic-packaging-mfa",
+    "companion_urls": null,
+    "dedup_status": "family_grouped",
+    "metadata_note": "Publisher describes measured composition and linked model folders; model and input data kept as one resource. Related 2017 study DOI 10.1016/j.wasman.2017.10.034. No independent file hashes.",
+    "engineering_grade": "E5",
+    "verification_grade": "V1",
+    "metadata_fields_known": 3,
+    "metadata_fields_total": 10,
+    "business_area_ids": "sorting;resources;assessment"
+  },
+  {
+    "category": "hazard",
+    "id": "taiwan-hazardous-sludge-flow",
+    "name_en": "Taiwan hazardous sludge reported flows",
+    "name_zh": "台湾地区有害污泥申报流向统计",
+    "name_tw": "臺灣有害污泥申報流向統計",
+    "provenance": "administrative",
+    "access": "portal",
+    "url": "https://data.moenv.gov.tw/dataset/detail/WR_P_192",
+    "related_url": null,
+    "description_en": "Reported quantities by waste code and treatment/recovery/storage/transfer route, historical aggregate administrative data, not electronic manifest microdata.",
+    "description_zh": "按废物代码与利用、处理、贮存等流向汇总申报量；历史统计，非逐笔电子联单。",
+    "description_tw": "按廢物代碼與利用、處理、貯存等流向彙總申報量；歷史統計，非逐筆電子聯單。",
+    "description_ja": "廃棄物コード・再利用、処理、保管等の届出量集計。個別マニフェストではない。",
+    "format": "CSV; JSON; XML",
+    "license": "Taiwan government open data terms; check upstream",
+    "name_ja": "台湾有害汚泥届出フロー統計",
+    "source_reviewed": "2026-12-31",
+    "review_level": "metadata",
+    "data_kind": "regulatory_records",
+    "sampling_period": null,
+    "acquisition_interval": null,
+    "released_interval": null,
+    "reporting_interval": "monthly stated; last catalog update 2022-01-05",
+    "engineering_scale": null,
+    "variable_count": "8 listed fields",
+    "record_count": null,
+    "archive_size": null,
+    "file_count": null,
+    "paper_doi": null,
+    "dataset_doi": null,
+    "publisher_id": "WR_P_192",
+    "campaign_id": null,
+    "companion_urls": null,
+    "dedup_status": "catalog_only",
+    "metadata_note": "Official dataset schema and formats; actual files and historical period not retrieved. No inference of continuing updates; no mainland China manifest transaction records.",
+    "engineering_grade": "E2",
+    "verification_grade": "V1",
+    "metadata_fields_known": 2,
+    "metadata_fields_total": 10,
+    "business_area_ids": "management"
   }
 ]
