@@ -25,8 +25,8 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 - See [v0.6.0 focused engineering review](engineering-operation-review-v0.6.0.md) and [publisher MD5 evidence](../data/file-digest-audit-v0.6.0.json): two equal-digest groups; no independent bytes or complete record-level deduplication.
 - See [v0.5.0 engineering data and digest review](engineering-operation-review-v0.5.0.md) and [file-digest evidence](../data/file-digest-audit-v0.5.0.json).
 - See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.
-- See [v0.7.0 priority source review](engineering-operation-review-v0.7.0.md), [coverage matrix](coverage-matrix.md) and [data quality grades](data-quality-tiers.md). AGPGA Git object identities are not independent underlying LFS hashes.
-- See [dataset roadmap](dataset-roadmap.md).
+- See [Engineering source verification](engineering-operation-review-v0.7.0.md), [coverage matrix](coverage-matrix.md) and [data quality grades](data-quality-tiers.md). AGPGA Git object identities are not independent underlying LFS hashes.
+- See [engineering operation data](engineering-data.md) and [dataset roadmap](dataset-roadmap.md).
 
 | ID / source | Origin | Type | Access | License | Related source |
 | --- | --- | --- | --- | --- | --- |
@@ -69,6 +69,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [weee-rgb-mass](https://doi.org/10.48328/tudatalib-1743) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.wasman.2025.114904) |
 | [thermalrgbtrash](https://doi.org/10.5281/zenodo.20256622) | experimental | engineering_trial | public | CC BY 4.0 | [source](https://doi.org/10.3390/s26165017) |
 | [agpga-waste-grasp](https://github.com/seedahi/AGPGA-data) | experimental | lab_experiment | public | conflicting upstream terms; check before reuse | [source](https://doi.org/10.1371/journal.pone.0349864) |
+| [nir-mfco](https://doi.org/10.5281/zenodo.7638775) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.dib.2023.109054) |
 | [nbs-community-waste-images](https://www.nbsdc.cn/general/dataDetail?id=66bca1e3195d262dd2a08c10&type=1) | mixed | mixed | request | check upstream | — |
 | [mixed-recyclables](https://zenodo.org/records/10972941) | unspecified | unverified | public | check upstream | — |
 | [nbs-zju-dcs](https://www.nbsdc.cn/general/dataDetail?id=64edfd41bb16e0300cd4e4b9&type=1) | field | operational_timeseries | portal | CC0 1.0 (publisher metadata) | [source](https://cstr.cn/16666.11.nbsdc.fufXY81O) |
@@ -104,6 +105,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [europe-ad-80](https://link.springer.com/article/10.1186/s13068-024-02525-1) | field | field_observation | public | CC0 for article data unless otherwise stated | [source](https://doi.org/10.1186/s13068-024-02525-1) |
 | [lux-bel-ad-20](https://link.springer.com/article/10.1186/s13068-018-1195-8) | field | field_observation | public | check upstream | [source](https://doi.org/10.1186/s13068-018-1195-8) |
 | [ecotrace-kiambu](https://zenodo.org/records/23414472) | field | operational_timeseries | public | CC BY 4.0 | [source](https://github.com/ghe-bomad/ecotrace-pilot-data-kiambu/tree/v1.1.1) |
+| [synergy-biogas-ny](https://der.nyserda.ny.gov/reports/view/performance/?project=96) | field | operational_timeseries | portal | check upstream | [source](https://dataint.s3.amazonaws.com/docs/proj_96/Database_Notes_-_Synergy.pdf) |
 | [kalbro](https://zenodo.org/records/21079219) | experimental | engineering_trial | public | check upstream | — |
 | [agro-ad](https://zenodo.org/records/15691684) | experimental | engineering_trial | public | check upstream | [source](https://doi.org/10.1016/j.wmb.2025.100201) |
 | [yeast-ad](https://zenodo.org/records/3461520) | experimental | lab_experiment | public | check upstream | — |
@@ -127,6 +129,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 | [nj-landfill-methane](https://doi.org/10.5061/dryad.ghx3ffc34) | field | field_observation | request | CC0 1.0 | [source](https://doi.org/10.1021/acs.est.5c16757) |
 | [nl-landfill-cover-wieringermeer](https://research.tudelft.nl/en/datasets/dataset-of-measurements-of-a-lysimeter-containg-a-landfill-cover-/) | field | engineering_trial | portal | check upstream | [source](https://doi.org/10.1016/j.wasman.2024.07.002) |
 | [maine-crossroads-stability](https://www1.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/annual-report/Summary%20of%202019%20Site%20Wide%20Stability%20Monitoring/) | field | operational_reports | public | check upstream | [source](https://www.maine.gov/dep/ftp/crossroadslandfill/archive/crossroads-phase14/application/supplemental-info/slug-test-data/) |
+| [ste-sophie-landfill-temperature-settlement](https://pmc.ncbi.nlm.nih.gov/articles/PMC12038077/) | field | field_observation | public | check upstream | [source](https://doi.org/10.1177/0734242X241270938) |
 | [epa-lmop](https://www.epa.gov/lmop/landfill-technical-data) | administrative | regulatory_records | portal | check portal terms | — |
 | [ohio-leachate](https://data.mendeley.com/datasets/rmn843c3bk/4) | administrative | regulatory_records | public | check upstream | [source](https://www.sciencedirect.com/science/article/pii/S2352340923000793) |
 | [etlf-gas](https://catalog.data.gov/dataset/elevated-temperature-landfill-gas-characteristics) | administrative | regulatory_records | public | EPA ScienceHub terms | [source](https://doi.org/10.23719/1527938) |

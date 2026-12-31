@@ -30,7 +30,7 @@ Ten entries are counted by source family; journal studies, releases, mirrors, an
 - [Whole-site methane emissions](https://zenodo.org/records/14165793): data DOI added and potential underlying site measurement overlap with component-specific EvEmBi data marked. These distinct analysis releases must not be treated as disjoint observations.
 - Existing NBS dry AD and food-waste demonstration records remain in the index, with original directory and permission status from [v0.5.0 review](engineering-operation-review-v0.5.0.md). No new access or raw-file validation claim; no duplicate entry.
 
-## 3. High-priority literature leads not counted as datasets / 高价值待获取线索（不计入总数）
+## 3. Related literature without confirmed data files / 相关研究文献（不计入资源总数）
 
 | Paper and link | Reported real operation data | Access decision |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ See [machine-readable publisher MD5 evidence](../data/file-digest-audit-v0.6.0.j
 - Chemung and Levin annual reports are each one family. Numeric row deduplication would require extracting tables, using facility/benchmark/date keys and respecting changed survey baselines; not performed here.
 - Dutch dissertation chapters are one deposit; cover lysimeter and ERT have distinct scientific scope, but possible overlap in sites/weather and original samples remains unverified. Surrey mirror and Mendeley deposit share DOI, count once.
 
-## 5. Remaining data requirements / 下一步缺口
+## 5. Engineering data applicability / 工程数据适用范围
 
 1. Equipment predictive maintenance: paired timestamped current/vibration/temperature/pressure signals, asset/run identifiers, maintenance work orders, fault onset and failure or censored lifetime, ideally fan/pump/grate/feeder/conveyor and digestate dewatering equipment.
 2. Dedicated food-waste AD historian: 1 s–1 min tag-level DCS/SCADA data with feed amount, flow, temperature, pressure, mixer motor, gas quality, pH and separate lab results; verify operator interventions and timestamp synchronization.

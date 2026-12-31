@@ -54,12 +54,12 @@ Zero identical digest groups were found within the compared algorithms. Git blob
 
 Full evidence: [digest manifest](../data/file-digest-audit-v0.5.0.json). No original datasets are redistributed. The manifest captures observed publisher digests and partial independent hashes, not proof of complete cross-format, sample-level or all-catalog deduplication. The source Git trees are pinned to reproducible commits/objects. Existing [hash audit utility](../scripts/audit_dataset_files.py) remains available for later downloads.
 
-## 4. Existing resource enrichment and unresolved gaps / 已有资源与待补缺口
+## 4. Existing resources and engineering applicability / 已有资源与工程适用范围
 
 - [AI4WASTE](https://github.com/AI4WASTE/Dataset), [related data article](https://doi.org/10.3390/data11020038): 12,391 labeled collection events reported; 5-vehicle/25-day manually reviewed and 3-vehicle/8-day video-validated subsets, not assumed disjoint. Nominal sensor acquisition 500 ms, transmitted in 20 s batches; irregular intervals/loss possible. Real GPS, speed, radar, lift-arm acceleration and RFID, not independently verified fault or work-order labels.
 - [SpectralWaste](https://zenodo.org/records/10880544): real conveyor prototype and waste materials that may clog/interfere with equipment (film, baskets, tape, filaments). Supports visual blockage-risk work; does not establish failure events, alarms, maintenance or remaining useful life.
-- True equipment O&M remains a priority: matched time series for motor currents, vibration, temperature, hydraulic pressure, alarms, work orders, replacement and downtime for actual collection vehicles, sorting lines, AD mixers/pumps and WtE equipment are not evidenced by the newly reviewed releases.
-- True landfill geotechnical safety remains a priority: synchronized settlement, inclinometer, pore pressure, rainfall and inspections from actual site monitoring; infiltration and gas studies are not a substitute.
+- Equipment O&M modeling uses: matched time series for motor currents, vibration, temperature, hydraulic pressure, alarms, work orders, replacement and downtime for actual collection vehicles, sorting lines, AD mixers/pumps and WtE equipment are not evidenced by the newly reviewed releases.
+- Landfill geotechnical safety modeling uses: synchronized settlement, inclinometer, pore pressure, rainfall and inspections from actual site monitoring; infiltration and gas studies are not a substitute.
 - Deferred/excluded: [BIN-CT deposit](https://zenodo.org/records/12705629) exposed an article PDF rather than a confirmed dataset; [Beyond sorting](https://doi.org/10.1016/j.resconrec.2025.108570) data on request without confirmed file entry; Potenza DInSAR [article](https://doi.org/10.12760/01-2015-1-03) without verified raw ground monitoring files. Other route-optimization case studies and a full-scale AD high-frequency study without a confirmed public data file are not separately counted. Unverified provenance in a third-party long-history table is not taken as proof of actual operation.
 
 ## 5. Reproduction / 复核

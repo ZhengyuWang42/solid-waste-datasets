@@ -156,7 +156,8 @@
           "polymer-spectral",
           "virgin-polymer",
           "thermalrgbtrash",
-          "nbs-community-waste-images"
+          "nbs-community-waste-images",
+          "nir-mfco"
         ]
       },
       {
@@ -173,7 +174,8 @@
           "ws2",
           "weee-rgb-mass",
           "thermalrgbtrash",
-          "mixed-recyclables"
+          "mixed-recyclables",
+          "nir-mfco"
         ]
       },
       {
@@ -196,7 +198,8 @@
           "wales-materials-facilities",
           "nl-plastic-sorting-mfa",
           "weee-rgb-mass",
-          "pet-mfa"
+          "pet-mfa",
+          "nir-mfco"
         ],
         "en": "Sorting input/output quality & purity",
         "zh": "分选进出料品质与纯度",
@@ -353,7 +356,8 @@
           "nbs-wet-ad",
           "nbs-food-demo",
           "ecotrace-kiambu",
-          "dbfz-biogas-scr"
+          "dbfz-biogas-scr",
+          "synergy-biogas-ny"
         ]
       },
       {
@@ -431,7 +435,8 @@
         "dataset_ids": [
           "etlf-leachate",
           "etlf-gas",
-          "nl-landfill-in-situ"
+          "nl-landfill-in-situ",
+          "ste-sophie-landfill-temperature-settlement"
         ]
       },
       {
@@ -453,7 +458,8 @@
           "dbfz-biogas-scr",
           "ecotrace-kiambu",
           "biogas-component-methane-loss",
-          "muscatine-codigestion"
+          "muscatine-codigestion",
+          "synergy-biogas-ny"
         ]
       },
       {
@@ -475,7 +481,8 @@
           "chemung-landfill-settlement",
           "levin-landfill-settlement",
           "maine-crossroads-stability",
-          "gijon-landfill-insar"
+          "gijon-landfill-insar",
+          "ste-sophie-landfill-temperature-settlement"
         ]
       },
       {
@@ -528,7 +535,8 @@
           "muscatine-codigestion",
           "ecotrace-kiambu",
           "nbs-dry-ad",
-          "nbs-food-demo"
+          "nbs-food-demo",
+          "synergy-biogas-ny"
         ]
       },
       {
@@ -560,7 +568,8 @@
           "nl-landfill-cover-wieringermeer",
           "epa-landfill-liner",
           "maine-crossroads-stability",
-          "gijon-landfill-insar"
+          "gijon-landfill-insar",
+          "ste-sophie-landfill-temperature-settlement"
         ]
       },
       {
@@ -701,7 +710,8 @@
           "zurich-ash-monitoring",
           "battery-blackmass",
           "recycled-cells",
-          "recycled-concrete"
+          "recycled-concrete",
+          "nir-mfco"
         ],
         "en": "Recycling process & product quality",
         "zh": "资源化工艺与产品质量",

@@ -1,6 +1,6 @@
 {
-  "version": "v0.7.0",
-  "resource_count": 167,
+  "version": "v0.8.0",
+  "resource_count": 170,
   "area_count": 6,
   "scenario_count": 55,
   "area_summary": [
@@ -14,19 +14,19 @@
       "area_id": "sorting",
       "area_zh": "智能分类与分选",
       "scenario_count": 6,
-      "distinct_resources": 24
+      "distinct_resources": 25
     },
     {
       "area_id": "treatment",
       "area_zh": "处理与安全处置",
       "scenario_count": 20,
-      "distinct_resources": 81
+      "distinct_resources": 83
     },
     {
       "area_id": "resources",
       "area_zh": "资源化利用",
       "scenario_count": 8,
-      "distinct_resources": 32
+      "distinct_resources": 33
     },
     {
       "area_id": "management",
@@ -64,7 +64,6 @@
       "V2": 0,
       "V1": 9,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "nyc-tonnage",
         "oecd-municipal",
@@ -99,7 +98,6 @@
       "V2": 0,
       "V1": 7,
       "request_required": 3,
-      "target_ids": [],
       "dataset_ids": [
         "us-landfilled-composition",
         "nyc-composition",
@@ -132,7 +130,6 @@
       "V2": 0,
       "V1": 5,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "portugal-bins",
         "streetview-waste",
@@ -163,7 +160,6 @@
       "V2": 0,
       "V1": 5,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "ai4waste",
         "streetview-waste",
@@ -195,7 +191,6 @@
       "V2": 0,
       "V1": 5,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-community-platform",
         "nbs-community-waste-survey",
@@ -226,7 +221,6 @@
       "V2": 0,
       "V1": 2,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "nyc-street-sweeping",
         "la-illegal-dumping",
@@ -255,7 +249,6 @@
       "V2": 0,
       "V1": 8,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "nyc-disposal-flow-cost",
         "england-waste-returns",
@@ -289,7 +282,6 @@
       "V2": 0,
       "V1": 3,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "ai4waste",
         "vilnius-waste-collection",
@@ -319,9 +311,6 @@
       "V2": 0,
       "V1": 2,
       "request_required": 0,
-      "target_ids": [
-        "p1-transfer"
-      ],
       "dataset_ids": [
         "seattle-transfer-tons-trips",
         "nyc-disposal-flow-cost"
@@ -338,18 +327,17 @@
       "scenario_zh": "垃圾分类与光谱材质识别",
       "scenario_tw": "垃圾分類與光譜材質識別",
       "scenario_ja": "分類・分光材質識別",
-      "resource_count": 9,
+      "resource_count": 10,
       "E1": 0,
       "E2": 3,
-      "E3": 1,
+      "E3": 2,
       "E4": 4,
       "E5": 1,
       "EU": 0,
       "V3": 0,
       "V2": 0,
-      "V1": 9,
+      "V1": 10,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "spectralwaste",
         "realwaste",
@@ -359,7 +347,8 @@
         "polymer-spectral",
         "virgin-polymer",
         "thermalrgbtrash",
-        "nbs-community-waste-images"
+        "nbs-community-waste-images",
+        "nir-mfco"
       ]
     },
     {
@@ -373,18 +362,17 @@
       "scenario_zh": "工业输送带目标检测与分割",
       "scenario_tw": "工業輸送帶目標偵測與分割",
       "scenario_ja": "産業コンベヤ検出・分割",
-      "resource_count": 8,
+      "resource_count": 9,
       "E1": 0,
       "E2": 5,
-      "E3": 2,
+      "E3": 3,
       "E4": 0,
       "E5": 0,
       "EU": 1,
       "V3": 0,
       "V2": 0,
-      "V1": 8,
+      "V1": 9,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "zerowaste",
         "warp",
@@ -393,7 +381,8 @@
         "ws2",
         "weee-rgb-mass",
         "thermalrgbtrash",
-        "mixed-recyclables"
+        "mixed-recyclables",
+        "nir-mfco"
       ]
     },
     {
@@ -418,7 +407,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "medical-waste",
         "weee-rgb-mass",
@@ -437,26 +425,24 @@
       "scenario_zh": "分选进出料品质与纯度",
       "scenario_tw": "分選進出料品質與純度",
       "scenario_ja": "選別入出荷品質・純度",
-      "resource_count": 5,
+      "resource_count": 6,
       "E1": 0,
       "E2": 2,
-      "E3": 1,
+      "E3": 2,
       "E4": 0,
       "E5": 2,
       "EU": 0,
       "V3": 0,
       "V2": 1,
-      "V1": 4,
+      "V1": 5,
       "request_required": 0,
-      "target_ids": [
-        "p0-sorting-line"
-      ],
       "dataset_ids": [
         "england-materials-facilities-2025",
         "wales-materials-facilities",
         "nl-plastic-sorting-mfa",
         "weee-rgb-mass",
-        "pet-mfa"
+        "pet-mfa",
+        "nir-mfco"
       ]
     },
     {
@@ -481,7 +467,6 @@
       "V2": 1,
       "V1": 2,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "agpga-waste-grasp",
         "spectralwaste",
@@ -510,7 +495,6 @@
       "V2": 0,
       "V1": 2,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-community-equipment",
         "nbs-community-platform"
@@ -538,7 +522,6 @@
       "V2": 9,
       "V1": 1,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-zju-dcs",
         "lujiashan",
@@ -574,7 +557,6 @@
       "V2": 7,
       "V1": 7,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "lujiashan-cems",
         "gaoantun",
@@ -614,7 +596,6 @@
       "V2": 5,
       "V1": 6,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-zju-dcs",
         "lujiashan",
@@ -651,7 +632,6 @@
       "V2": 9,
       "V1": 0,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-zju-dcs",
         "lujiashan",
@@ -686,7 +666,6 @@
       "V2": 6,
       "V1": 0,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "grate-cocombustion",
         "source-sorted-cocombustion",
@@ -707,8 +686,8 @@
       "scenario_zh": "厌氧消化与产气预测",
       "scenario_tw": "厭氧消化與產氣預測",
       "scenario_ja": "嫌気消化・ガス生成予測",
-      "resource_count": 13,
-      "E1": 2,
+      "resource_count": 14,
+      "E1": 3,
       "E2": 3,
       "E3": 5,
       "E4": 1,
@@ -716,9 +695,8 @@
       "EU": 0,
       "V3": 1,
       "V2": 1,
-      "V1": 11,
+      "V1": 12,
       "request_required": 3,
-      "target_ids": [],
       "dataset_ids": [
         "farm-biogas",
         "muscatine-codigestion",
@@ -732,7 +710,8 @@
         "nbs-wet-ad",
         "nbs-food-demo",
         "ecotrace-kiambu",
-        "dbfz-biogas-scr"
+        "dbfz-biogas-scr",
+        "synergy-biogas-ny"
       ]
     },
     {
@@ -757,7 +736,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "compost-manure",
         "northsea-compost",
@@ -787,7 +765,6 @@
       "V2": 1,
       "V1": 13,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "etlf-leachate",
         "pfas-primary-secondary-leachate",
@@ -827,7 +804,6 @@
       "V2": 0,
       "V1": 10,
       "request_required": 3,
-      "target_ids": [],
       "dataset_ids": [
         "epa-lmop",
         "etlf-gas",
@@ -863,7 +839,6 @@
       "V2": 0,
       "V1": 2,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "epa-lmop",
         "china-landfill-mining"
@@ -880,22 +855,22 @@
       "scenario_zh": "填埋场异常升温诊断",
       "scenario_tw": "掩埋場異常升溫診斷",
       "scenario_ja": "埋立地異常昇温診断",
-      "resource_count": 3,
+      "resource_count": 4,
       "E1": 0,
-      "E2": 2,
+      "E2": 3,
       "E3": 0,
       "E4": 0,
       "E5": 1,
       "EU": 0,
       "V3": 0,
-      "V2": 0,
+      "V2": 1,
       "V1": 3,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "etlf-leachate",
         "etlf-gas",
-        "nl-landfill-in-situ"
+        "nl-landfill-in-situ",
+        "ste-sophie-landfill-temperature-settlement"
       ]
     },
     {
@@ -909,8 +884,8 @@
       "scenario_zh": "设施设备性能、运行维护与故障指标",
       "scenario_tw": "設施設備性能、運轉維護與故障指標",
       "scenario_ja": "設備性能・保守管理・故障指標",
-      "resource_count": 13,
-      "E1": 3,
+      "resource_count": 14,
+      "E1": 4,
       "E2": 3,
       "E3": 4,
       "E4": 0,
@@ -918,11 +893,8 @@
       "EU": 0,
       "V3": 1,
       "V2": 3,
-      "V1": 9,
+      "V1": 10,
       "request_required": 4,
-      "target_ids": [
-        "p0-predictive-maintenance"
-      ],
       "dataset_ids": [
         "nbs-community-equipment",
         "wujiang-performance",
@@ -936,7 +908,8 @@
         "dbfz-biogas-scr",
         "ecotrace-kiambu",
         "biogas-component-methane-loss",
-        "muscatine-codigestion"
+        "muscatine-codigestion",
+        "synergy-biogas-ny"
       ]
     },
     {
@@ -950,20 +923,17 @@
       "scenario_zh": "填埋场岩土安全、渗透与覆盖层监测",
       "scenario_tw": "掩埋場岩土安全、滲透與覆蓋層監測",
       "scenario_ja": "埋立地の地盤安全・浸透・覆土監視",
-      "resource_count": 13,
+      "resource_count": 14,
       "E1": 0,
-      "E2": 8,
+      "E2": 9,
       "E3": 1,
       "E4": 0,
       "E5": 4,
       "EU": 0,
       "V3": 0,
-      "V2": 1,
+      "V2": 2,
       "V1": 12,
       "request_required": 1,
-      "target_ids": [
-        "p0-landfill-geotech"
-      ],
       "dataset_ids": [
         "nanjing-flyash-landfill",
         "brazil-cdw-landfill-geotech",
@@ -977,7 +947,8 @@
         "chemung-landfill-settlement",
         "levin-landfill-settlement",
         "maine-crossroads-stability",
-        "gijon-landfill-insar"
+        "gijon-landfill-insar",
+        "ste-sophie-landfill-temperature-settlement"
       ]
     },
     {
@@ -1002,7 +973,6 @@
       "V2": 2,
       "V1": 2,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "nbs-jiaxing-material-characterization",
         "source-sorted-cocombustion",
@@ -1032,7 +1002,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "china-food-ad-7",
         "europe-ad-80",
@@ -1063,7 +1032,6 @@
       "V2": 1,
       "V1": 3,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "quebec-landfill-cover",
         "nl-landfill-cover-wieringermeer",
@@ -1082,8 +1050,8 @@
       "scenario_zh": "厌氧消化高频时序与异常识别",
       "scenario_tw": "厭氧消化高頻時序與異常辨識",
       "scenario_ja": "嫌気性消化の高頻度時系列・異常検知",
-      "resource_count": 4,
-      "E1": 2,
+      "resource_count": 5,
+      "E1": 3,
       "E2": 0,
       "E3": 1,
       "E4": 0,
@@ -1091,16 +1059,14 @@
       "EU": 0,
       "V3": 0,
       "V2": 1,
-      "V1": 3,
+      "V1": 4,
       "request_required": 2,
-      "target_ids": [
-        "p0-dedicated-ad"
-      ],
       "dataset_ids": [
         "muscatine-codigestion",
         "ecotrace-kiambu",
         "nbs-dry-ad",
-        "nbs-food-demo"
+        "nbs-food-demo",
+        "synergy-biogas-ny"
       ]
     },
     {
@@ -1125,7 +1091,6 @@
       "V2": 2,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "ecotrace-kiambu",
         "biogas-incidents-uk",
@@ -1146,18 +1111,17 @@
       "scenario_zh": "填埋场沉降测量与内部水分诊断",
       "scenario_tw": "掩埋場沉陷量測與內部水分診斷",
       "scenario_ja": "埋立地沈下測量・内部水分診断",
-      "resource_count": 8,
+      "resource_count": 9,
       "E1": 0,
-      "E2": 3,
+      "E2": 4,
       "E3": 1,
       "E4": 0,
       "E5": 4,
       "EU": 0,
       "V3": 0,
-      "V2": 1,
+      "V2": 2,
       "V1": 7,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "chemung-landfill-settlement",
         "levin-landfill-settlement",
@@ -1166,7 +1130,8 @@
         "nl-landfill-cover-wieringermeer",
         "epa-landfill-liner",
         "maine-crossroads-stability",
-        "gijon-landfill-insar"
+        "gijon-landfill-insar",
+        "ste-sophie-landfill-temperature-settlement"
       ]
     },
     {
@@ -1191,7 +1156,6 @@
       "V2": 1,
       "V1": 3,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "gijon-landfill-insar",
         "maine-crossroads-stability",
@@ -1221,7 +1185,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "pet-mfa",
         "oecd-plastic-flows",
@@ -1251,7 +1214,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "plastic-pyrolysis",
         "co-hydropyrolysis",
@@ -1281,7 +1243,6 @@
       "V2": 0,
       "V1": 6,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "zurich-ash-monitoring",
         "poland-fly-ash",
@@ -1313,7 +1274,6 @@
       "V2": 0,
       "V1": 9,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "zurich-ash-monitoring",
         "poland-fly-ash",
@@ -1348,7 +1308,6 @@
       "V2": 0,
       "V1": 5,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "bottom-ash-soil",
         "low-clinker-cement",
@@ -1379,7 +1338,6 @@
       "V2": 0,
       "V1": 7,
       "request_required": 2,
-      "target_ids": [],
       "dataset_ids": [
         "beijing-cwd-landfills",
         "codd",
@@ -1412,7 +1370,6 @@
       "V2": 0,
       "V1": 10,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "zurich-ash-monitoring",
         "poland-fly-ash",
@@ -1437,27 +1394,25 @@
       "scenario_zh": "资源化工艺与产品质量",
       "scenario_tw": "資源化製程與產品品質",
       "scenario_ja": "再資源化工程・製品品質",
-      "resource_count": 6,
+      "resource_count": 7,
       "E1": 0,
       "E2": 1,
-      "E3": 0,
+      "E3": 1,
       "E4": 3,
       "E5": 2,
       "EU": 0,
       "V3": 0,
       "V2": 0,
-      "V1": 6,
+      "V1": 7,
       "request_required": 1,
-      "target_ids": [
-        "p1-recycling-process"
-      ],
       "dataset_ids": [
         "nl-plastic-sorting-mfa",
         "nbs-demolition-recycling",
         "zurich-ash-monitoring",
         "battery-blackmass",
         "recycled-cells",
-        "recycled-concrete"
+        "recycled-concrete",
+        "nir-mfco"
       ]
     },
     {
@@ -1482,7 +1437,6 @@
       "V2": 0,
       "V1": 8,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "epa-rcra",
         "taiwan-flyash-stabilized",
@@ -1516,7 +1470,6 @@
       "V2": 0,
       "V1": 7,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "aerialwaste",
         "taco",
@@ -1549,7 +1502,6 @@
       "V2": 0,
       "V1": 3,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "pfas-primary-secondary-leachate",
         "pfas-landfill-liquids",
@@ -1578,9 +1530,6 @@
       "V2": 0,
       "V1": 3,
       "request_required": 1,
-      "target_ids": [
-        "p1-cn-hazard-manifest"
-      ],
       "dataset_ids": [
         "epa-emanifest",
         "epa-rcra",
@@ -1609,7 +1558,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "taizhou-field-optical",
         "la-illegal-dumping",
@@ -1639,9 +1587,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 0,
-      "target_ids": [
-        "p1-odor"
-      ],
       "dataset_ids": [
         "hk-landfill-h2s",
         "hk-sentx-environment-monitoring",
@@ -1671,7 +1616,6 @@
       "V2": 0,
       "V1": 5,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "hk-sentx-environment-monitoring",
         "nbs-leachate-pfas-ghg",
@@ -1702,7 +1646,6 @@
       "V2": 0,
       "V1": 3,
       "request_required": 0,
-      "target_ids": [],
       "dataset_ids": [
         "taiwan-hazardous-sludge-flow",
         "epa-rcra",
@@ -1731,7 +1674,6 @@
       "V2": 0,
       "V1": 8,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "france-industrial-compost",
         "kiln-coprocess-lca",
@@ -1765,7 +1707,6 @@
       "V2": 0,
       "V1": 4,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "ad-emission",
         "china-city-decarbon",
@@ -1795,9 +1736,6 @@
       "V2": 0,
       "V1": 6,
       "request_required": 1,
-      "target_ids": [
-        "p1-integrated-operations"
-      ],
       "dataset_ids": [
         "nbs-wte-200-facilities",
         "nyc-disposal-flow-cost",
@@ -1829,7 +1767,6 @@
       "V2": 1,
       "V1": 11,
       "request_required": 1,
-      "target_ids": [],
       "dataset_ids": [
         "epa-lmop",
         "us-landfilled-composition",
@@ -1844,169 +1781,6 @@
         "england-materials-facilities-2025",
         "wales-materials-facilities"
       ]
-    }
-  ],
-  "priority_targets": [
-    {
-      "id": "p0-predictive-maintenance",
-      "priority": "P0",
-      "scenario_id": "equipment-asset-maintenance",
-      "target_en": "Full-scale solid-waste equipment synchronized condition, fault, maintenance and failure labels",
-      "target_zh": "固废处理设备真实工况、故障、维修工单及失效标签同步时序",
-      "status": "gap",
-      "direct_ids": [],
-      "proxy_ids": [
-        "ecotrace-kiambu",
-        "biogas-incidents-uk",
-        "dbfz-biogas-scr",
-        "nbs-community-equipment",
-        "nbs-food-demo"
-      ],
-      "limitation_en": "Household telemetry, incidents and trials are not industrial run-to-failure histories.",
-      "limitation_zh": "家庭级监测、事故汇编和试验数据不能替代工业设备全寿命运行记录。"
-    },
-    {
-      "id": "p0-dedicated-ad",
-      "priority": "P0",
-      "scenario_id": "ad-high-frequency-monitoring",
-      "target_en": "Dedicated full-scale food-waste AD plant, second/minute synchronized DCS/SCADA with process variables",
-      "target_zh": "独立厨余垃圾厌氧消化厂秒/分钟级多变量DCS/SCADA",
-      "status": "gap",
-      "direct_ids": [],
-      "proxy_ids": [
-        "muscatine-codigestion",
-        "china-food-ad-7",
-        "farm-biogas",
-        "ecotrace-kiambu",
-        "nbs-food-demo"
-      ],
-      "limitation_en": "Municipal co-digestion, sampled process factors and household/farm telemetry do not meet dedicated full-scale requirement.",
-      "limitation_zh": "市政协同消化、抽样工艺指标、农场和家庭监测不能替代独立厨余厂高频DCS。"
-    },
-    {
-      "id": "p0-landfill-geotech",
-      "priority": "P0",
-      "scenario_id": "landfill-geotechnical-safety",
-      "target_en": "Long-term synchronized settlement, displacement, pore pressure, rainfall and safety events from operating landfill",
-      "target_zh": "在运填埋场沉降、位移、孔压、降雨及安全事件长期同步原始监测",
-      "status": "gap",
-      "direct_ids": [],
-      "proxy_ids": [
-        "maine-crossroads-stability",
-        "gijon-landfill-insar",
-        "chemung-landfill-settlement",
-        "levin-landfill-settlement",
-        "nl-landfill-ert",
-        "nl-landfill-cover-wieringermeer",
-        "quebec-landfill-cover"
-      ],
-      "limitation_en": "Survey, satellite and engineering reports add evidence; synchronized raw pore-pressure/displacement and safety labels not confirmed.",
-      "limitation_zh": "新增调查、卫星及工程监测档案；未确认连续孔压和位移及安全事件标签原始同步文件。"
-    },
-    {
-      "id": "p0-sorting-line",
-      "priority": "P0",
-      "scenario_id": "sorting-material-quality",
-      "target_en": "Industrial sorting-line time-aligned belt throughput, equipment state, input/output purity and reject mass",
-      "target_zh": "工业分选线吞吐量、设备状态、进出料纯度及拒收量同步时序",
-      "status": "gap",
-      "direct_ids": [],
-      "proxy_ids": [
-        "england-materials-facilities-2025",
-        "wales-materials-facilities",
-        "nl-plastic-sorting-mfa",
-        "spectralwaste",
-        "weee-rgb-mass",
-        "agpga-waste-grasp"
-      ],
-      "limitation_en": "Quarterly operator sampling and image/robotic datasets cover partial tasks, not aligned line controls and purity.",
-      "limitation_zh": "季度抽样申报、图像与抓取数据仅覆盖局部任务，并非产线控制与纯度同步时序。"
-    },
-    {
-      "id": "p1-transfer",
-      "priority": "P1",
-      "scenario_id": "transfer-daily-weighing",
-      "target_en": "Real transfer-station daily mass/trips by facility and material",
-      "target_zh": "真实转运站按设施和物料的每日重量、车次",
-      "status": "metadata_match",
-      "direct_ids": [
-        "seattle-transfer-tons-trips"
-      ],
-      "proxy_ids": [
-        "nyc-disposal-flow-cost",
-        "vilnius-waste-collection",
-        "lithuania-truck-gps"
-      ],
-      "limitation_en": "Daily aggregates match this target at publisher metadata level; truck-level timestamps, axle/weight tickets remain a gap.",
-      "limitation_zh": "官方元数据满足日汇总目标；逐车时间戳、磅单仍缺失。"
-    },
-    {
-      "id": "p1-recycling-process",
-      "priority": "P1",
-      "scenario_id": "recycling-process-product",
-      "target_en": "Full-scale recycling process conditions linked to yields, product quality and energy/material balance",
-      "target_zh": "资源化工厂工况、产率、产品质量及物质能量平衡联动数据",
-      "status": "partial",
-      "direct_ids": [],
-      "proxy_ids": [
-        "nl-plastic-sorting-mfa",
-        "nbs-demolition-recycling",
-        "zurich-ash-monitoring",
-        "battery-blackmass",
-        "recycled-cells"
-      ],
-      "limitation_en": "Measured compositions, trials and product tests are useful but continuous linked process data not verified.",
-      "limitation_zh": "组分实测、示范试验与产品检验有参考价值，尚未确认工况联动连续数据。"
-    },
-    {
-      "id": "p1-odor",
-      "priority": "P1",
-      "scenario_id": "odor-air-monitoring",
-      "target_en": "Measured odor/H2S/VOC at waste facilities with historical sensor export and operating/weather context",
-      "target_zh": "固废设施恶臭、H₂S/VOC历史监测及工况、气象关联",
-      "status": "partial",
-      "direct_ids": [],
-      "proxy_ids": [
-        "hk-landfill-h2s",
-        "hk-sentx-environment-monitoring",
-        "etlf-gas"
-      ],
-      "limitation_en": "Official H2S update service and site reports verified as entries; raw historical payload, weather alignment and source localization not verified.",
-      "limitation_zh": "核实官方H₂S监测入口和场地报告，未核实历史原始导出、气象对齐及溯源标签。"
-    },
-    {
-      "id": "p1-cn-hazard-manifest",
-      "priority": "P1",
-      "scenario_id": "hazard-manifests",
-      "target_en": "Mainland China individual hazardous-waste electronic manifests, transfer events and receiving records",
-      "target_zh": "中国大陆危废电子联单逐笔转移、运输及接收记录",
-      "status": "gap",
-      "direct_ids": [],
-      "proxy_ids": [
-        "epa-emanifest",
-        "epa-rcra",
-        "taiwan-hazardous-sludge-flow"
-      ],
-      "limitation_en": "US individual-record export and Taiwan regional aggregates are comparators, not mainland transaction data.",
-      "limitation_zh": "美国逐笔联单导出和台湾地区汇总申报仅作参照，非大陆逐笔业务记录。"
-    },
-    {
-      "id": "p1-integrated-operations",
-      "priority": "P1",
-      "scenario_id": "facility-cost-benchmark",
-      "target_en": "Facility-level linked mass, energy, emissions, maintenance and per-tonne operating costs",
-      "target_zh": "设施级物料、能耗、排放、维护及吨处理成本关联数据",
-      "status": "partial",
-      "direct_ids": [],
-      "proxy_ids": [
-        "nyc-disposal-flow-cost",
-        "nbs-wte-200-facilities",
-        "japan-waste-facilities",
-        "taiwan-wte-monthly",
-        "seattle-transfer-tons-trips"
-      ],
-      "limitation_en": "Operating statistics and cost tables are available, but complete synchronized facility KPI evidence is not verified.",
-      "limitation_zh": "已有运行统计与成本表，尚未核实完整同厂同周期KPI关联数据。"
     }
   ]
 }

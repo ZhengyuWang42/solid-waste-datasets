@@ -46,20 +46,20 @@ The six roadmap areas are now the canonical business architecture in [business_s
 | Environment & regulation / 环境监测与监管 | Hazardous waste manifests, transfer chain, site imagery/verified locations, enforcement and cleanup, pollutant tracing, leachate PFAS and odor | [EPA e-Manifest](https://rcrapublic.epa.gov/rcra-public-export/?outputType=CSV), [Taizhou](https://data.mendeley.com/datasets/353mxrnnjz/1), [LA cleanup](https://catalog.data.gov/dataset/lasan-solid-resources-abandoned-waste-collection-activity), [leachate PFAS/greenhouse gas family](https://www.nbsdc.cn/general/dataDetail?id=69dbc189f175606608ebb481&type=1) |
 | Low-carbon & integrated operations / 低碳与综合运营 | Material flow, capacity and load, per-tonne cost, energy, carbon and environmental lifecycle, O&M cost | [NYC facility flows](https://data.cityofnewyork.us/City-Government/DSNY-Disposal-Facilities-Used-by-Year/6r9j-qrwz/about_data), [200 MSWI facilities](https://www.nbsdc.cn/general/dataDetail?id=64edc8fcbb16e07753c357b0&type=1), [Japan facility survey](https://www.e-stat.go.jp/stat-search/files?cycle=7&layout=datalist&tclass1=000001245404&tclass2=000001245405&toukei=00650101&tstat=000001245431) |
 
-**Priority research gaps / 优先建设缺口:** Full-scale, synchronised operation and maintenance/failure logs; transfer-station minute/hourly weighbridge data; continuous gas/settlement/slope alarms; high-frequency AD operational data; plant-level product quality and mass/energy balance. Existing acceptance tests, inventories, field samples or management reports are useful proxies but are not substitutes for the corresponding continuous telemetry.
+**Engineering data elements / 工程数据要素:** Synchronized operation, maintenance and equipment events; weighbridge data; landfill gas, settlement and slope state; AD historian; plant product quality and mass/energy balance. Match measurement units and time scopes to intended applications.
 
-### v0.7.0 construction framework / 六大板块建设方向
+### Business construction framework / 六大板块建设方向
 
-| 板块 | 建设方向（各项可对应多个业务场景） | 优先缺口 |
+| 板块 | 建设方向（各项可对应多个业务场景） | 关联数据要素 |
 | --- | --- | --- |
-| 源头与环卫收运 | 垃圾产生量与组分；分类投放与智能称重；满溢监测；车辆定位/调度；中转站重量与车次；道路保洁及履约 | P1 逐车作业与磅单、收运-转运联动 |
-| 智能分类与分选 | RGB/NIR/高光谱识别；工业输送带检测；多模态机器人抓取；分选纯度与杂质；分选设备状态与运维；特殊废物分选 | P0 产线工况、质量、产率及故障联合时序 |
-| 处理与安全处置 | 焚烧DCS/CEMS；炉况/热值与排放；厨余厌氧与堆肥；填埋气与渗滤液；岩土安全、覆盖与沉降；设备运维；安全报警 | P0 独立厨余高频DCS、设备故障数据、连续填埋岩土监测 |
-| 资源化利用 | 废塑料；电子废物及动力电池；炉渣与飞灰；建筑固废；工业固废；有价金属回收；再生产品质量及产率 | P1 全流程物质能量平衡与产品质量联动 |
-| 环境监测与监管 | 非法倾倒遥感；固废现场核查；危废联单；新污染物；恶臭及场界；多介质溯源；风险预警 | P1 中国大陆逐笔联单、恶臭与工况/气象历史联动 |
-| 低碳与综合运营 | 物质流；生命周期评价；能耗与排放；设施产能；吨处理成本；运营绩效 | P1 同厂、同周期跨业务指标关联 |
+| 源头与环卫收运 | 垃圾产生量与组分；分类投放与智能称重；满溢监测；车辆定位/调度；中转站重量与车次；道路保洁及履约 | 逐车作业与磅单、收运-转运联动 |
+| 智能分类与分选 | RGB/NIR/高光谱识别；工业输送带检测；多模态机器人抓取；分选纯度与杂质；分选设备状态与运维；特殊废物分选 | 产线工况、质量、产率及故障联合时序 |
+| 处理与安全处置 | 焚烧DCS/CEMS；炉况/热值与排放；厨余厌氧与堆肥；填埋气与渗滤液；岩土安全、覆盖与沉降；设备运维；安全报警 | 独立厨余高频DCS、设备故障数据、连续填埋岩土监测 |
+| 资源化利用 | 废塑料；电子废物及动力电池；炉渣与飞灰；建筑固废；工业固废；有价金属回收；再生产品质量及产率 | 全流程物质能量平衡与产品质量联动 |
+| 环境监测与监管 | 非法倾倒遥感；固废现场核查；危废联单；新污染物；恶臭及场界；多介质溯源；风险预警 | 中国大陆逐笔联单、恶臭与工况/气象历史联动 |
+| 低碳与综合运营 | 物质流；生命周期评价；能耗与排放；设施产能；吨处理成本；运营绩效 | 同厂、同周期跨业务指标关联 |
 
-**建设实施流程 / Implementation:** 场景与需求定义 → 数据源及采集单元确认 → 数据标准化、清洗与关联 → 工程类型及核查证据标记 → 质量评价和版本去重 → 授权共享与AI应用反馈。按 [data-quality-tiers.md](data-quality-tiers.md) 区分工程类型 E 与核查证据 V；按 [coverage-matrix.md](coverage-matrix.md) 识别每个具体目标的直接匹配、参考数据与未闭合缺口。新增入口包括分选设施输入输出质量、转运日收运量与车次、填埋场场界 H₂S、InSAR 形变与工程安全监测报告；不得将其误写成原始连续 DCS/SCADA。
+**建设实施流程 / Implementation:** 场景与需求定义 → 数据源及采集单元确认 → 数据标准化、清洗与关联 → 工程类型及核查证据标记 → 质量评价和版本去重 → 授权共享与AI应用反馈。按 [data-quality-tiers.md](data-quality-tiers.md) 区分工程类型 E 与核查证据 V；按 [coverage-matrix.md](coverage-matrix.md) 查询场景关联资源的类型及证据分布。新增入口包括分选设施输入输出质量、转运日收运量与车次、填埋场场界 H₂S、InSAR 形变与工程安全监测报告；不得将其误写成原始连续 DCS/SCADA。
 
 ## 3. Chinese public references / 国内参考文件
 
@@ -95,23 +95,8 @@ The six roadmap areas are now the canonical business architecture in [business_s
 5. **Avoid double-counting / 关联与去重:** map provider IDs, project/campaign and overlapping time/site spans; compare actual file hashes and normalized record keys after legitimate retrieval. Same project does not imply equal files or independent samples. See [file audit](deduplication-v0.4.0.md).
 6. **Release and validate / 发布与验证:** machine-readable catalog, examples and reproducible validation; evaluation using the intended data type and application. Unknown metadata stays null; do not invent granularity.
 
-### v0.5.0 engineering priorities / 工程数据补充重点
+### Engineering data applications / 工程数据应用
 
-- [Real full-scale food-waste AD](https://github.com/yedeng-lab/Phylogeny-of-Methanogenic-Genes-in-Anaerobic-Digestion): pair operational factors with microbial and gas-performance observations; do not treat sample-event tables as continuous DCS.
-- [Actual collection events](https://data.gov.lt/datasets/3897/) and [vehicle GPS](https://data.gov.lt/datasets/2918/): align asset and event keys, actual versus scheduled service and sensor timestamps.
-- [Landfill cover monitoring](https://zenodo.org/records/10582140): pair infiltration and meteorology; settlement, slope and pore-pressure instrumentation remain gaps.
-- [Food-waste monitoring platform](https://www.nbsdc.cn/general/dataDetail?id=67fb6518195d265448044bb0&type=1): seek historian, equipment identifiers, alarm/failure and maintenance logs, not just software screenshots. Access restricted; failure labels not verified. See [verification review](engineering-operation-review-v0.5.0.md).
-
-
-### v0.6.0 targeted gaps / 专项工程数据缺口
-
-- Predictive maintenance: connect real equipment state/fault observations to maintenance work orders and lifetime; [ecoTrace](https://zenodo.org/records/23414472) provides minute telemetry and a real sensor-firmware fault but is household scale. [UK incidents](https://data.mendeley.com/datasets/znffspfdbk/1) provide incident interpretations, not raw sensor traces.
-- AD: [Muscatine](https://doi.org/10.25820/data.006715) is full-scale municipal co-digestion (minute SCADA, not a dedicated food-waste facility). Dedicated second-level food-waste historian remains a priority gap.
-- Landfill safety: combine settlement surveys, internal moisture/ERT, cover drainage, leachate and pore pressure, e.g. [Chemung annual report](https://extapps.dec.ny.gov/fs/projects/SWMF/Annual%20Reports_Solid%20Waste%20Management%20Facility/Annual%20Reports_by%20Activity%20Type/Landfill/Landfill%20Annual%20Reports%20-%202024/R8/08D04_Chemung_County_Area_3_cdd_R8_2024.2025-02-28.AR.pdf), [Wieringermeer cover trial](https://doi.org/10.4121/1900C71A-9980-4848-81BB-6815E4478B2C) and [ERT measurements](https://doi.org/10.4121/3D08EE40-04F3-4B8F-94C1-018090AD2A09); ensure monitoring point IDs and survey baselines. Continuous pore-pressure/displacement plus failure annotation is still an identified gap.
-- [v0.6.0 review](engineering-operation-review-v0.6.0.md): evidence, file-family decisions and pending literature.
-
-### v0.7.0 priority review / 优先场景核查
-
-- [P0/P1 review and candidate decisions](engineering-operation-review-v0.7.0.md).
+- [Engineering operation data / 工程运行数据](engineering-data.md): equipment condition, AD plant monitoring, landfill geotechnical measurements and sorting material quality.
 - [Business coverage matrix](coverage-matrix.md) · [CSV](../data/coverage-matrix.csv) · [JSON](../data/coverage-matrix.json).
-- [Data quality grades](data-quality-tiers.md): independent engineering data type, verification evidence and metadata documentation.
+- [Data quality grades](data-quality-tiers.md): engineering type, verification evidence and metadata documentation.

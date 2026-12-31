@@ -10,11 +10,10 @@ class QualityMatrixTests(unittest.TestCase):
     def setUpClass(cls):
         cls.ds=qp.load('datasets.json')
         cls.groups=qp.load('business_scenarios.json')
-        cls.targets=qp.load('priority-gaps.json')
         cls.lookup={d['id']:d for d in cls.ds}
 
     def test_quality_independent_of_access_and_evidence(self):
-        qp.validate(self.ds,self.groups,self.targets)
+        qp.validate(self.ds,self.groups)
         a=self.lookup['hk-landfill-h2s']
         self.assertEqual(a['engineering_grade'],'E1')
         self.assertEqual(a['verification_grade'],'V1')
@@ -27,10 +26,10 @@ class QualityMatrixTests(unittest.TestCase):
         ds=copy.deepcopy(self.ds)
         ds[0]['verification_grade']='V3'
         with self.assertRaises(AssertionError):
-            qp.validate(ds,self.groups,self.targets)
+            qp.validate(ds,self.groups)
 
     def test_matrix_and_flat_export(self):
-        outputs=qp.coverage(self.ds,self.groups,self.targets)
+        outputs=qp.coverage(self.ds,self.groups)
         matrix=json.loads(outputs['data/coverage-matrix.json'])
         rows=list(csv.DictReader(io.StringIO(outputs['data/coverage-matrix.csv'])))
         self.assertEqual(matrix['area_count'],6)
@@ -41,14 +40,17 @@ class QualityMatrixTests(unittest.TestCase):
             self.assertEqual(int(row['resource_count']),sum(int(row[g]) for g in qp.GRADE_LABELS))
             self.assertEqual(int(row['resource_count']),sum(int(row[g]) for g in qp.VERIFICATION_LABELS))
 
-    def test_no_false_priority_matches(self):
-        for t in self.targets:
-            if t['priority']=='P0':
-                self.assertEqual(t['status'],'gap')
-                self.assertFalse(t['direct_ids'])
-        targets=copy.deepcopy(self.targets)
-        targets[0]['direct_ids']=['ecotrace-kiambu']
-        with self.assertRaises(AssertionError):qp.validate(self.ds,self.groups,targets)
+    def test_new_engineering_sources_and_public_coverage(self):
+        self.assertEqual(self.lookup['synergy-biogas-ny']['engineering_grade'],'E1')
+        self.assertIn('1 h',self.lookup['synergy-biogas-ny']['released_interval'])
+        self.assertEqual(self.lookup['ste-sophie-landfill-temperature-settlement']['engineering_grade'],'E2')
+        self.assertEqual(self.lookup['ste-sophie-landfill-temperature-settlement']['verification_grade'],'V2')
+        self.assertIsNone(self.lookup['ste-sophie-landfill-temperature-settlement']['acquisition_interval'])
+        self.assertEqual(self.lookup['nir-mfco']['engineering_grade'],'E3')
+        self.assertIsNone(self.lookup['nir-mfco']['acquisition_interval'])
+        matrix=json.loads(qp.coverage(self.ds,self.groups)['data/coverage-matrix.json'])
+        self.assertEqual(set(matrix),{'version','resource_count','area_count','scenario_count','area_summary','scenarios'})
+        self.assertEqual(len(self.lookup),len(self.ds))
 
     def test_git_object_audit_scope(self):
         a=qp.load('file-digest-audit-v0.7.0.json')

@@ -1,6 +1,6 @@
 # Data quality grades / 数据质量分级
 
-v0.7.0 introduces three independent descriptors: engineering relevance (E), verification evidence (V), and documented metadata coverage. They are transparent catalog labels, **not a composite quality score or a certification of training readiness**. 中文：工程数据类型、证据核查等级与元数据完整性独立记录，不把高频、开放、样本数量或论文影响力等同于高质量。
+The catalog uses three independent descriptors: engineering relevance (E), verification evidence (V), and documented metadata coverage. They are transparent catalog labels, **not a composite quality score or a certification of training readiness**. 中文：工程数据类型、证据核查等级与元数据完整性独立记录，不把高频、开放、样本数量或论文影响力等同于高质量。
 
 ## Engineering relevance / 工程数据类型
 
@@ -23,7 +23,7 @@ E1 is most relevant to industrial time-series optimization, but E2 may be better
 | V2 | Actual publisher file directory or file-object digest reviewed; documentation in catalog/audit | No independent raw-file integrity or semantic deduplication claim; Git LFS pointers may not be payloads |
 | V1 | Publisher metadata/official portal or publication data-availability statement checked | File counts, file contents, download success, license coverage and historical availability may remain unverified |
 
-V1 includes conservative source-family grouping where no reviewed listing or digest is established. Access, license, deduplication status and original source remain separate fields. Grade derivation is deterministic in [quality_profile.py](../scripts/quality_profile.py). New source audit: [v0.7.0](engineering-operation-review-v0.7.0.md). Historical file audits retain their original distinctions.
+V1 includes conservative source-family grouping where no reviewed listing or digest is established. Access, license, deduplication status and original source remain separate fields. Grade derivation is deterministic in [quality_profile.py](../scripts/quality_profile.py). See [engineering operation data](engineering-data.md). Historical file audits retain their original distinctions.
 
 ## Metadata coverage / 元数据完整性
 
@@ -33,4 +33,4 @@ V1 includes conservative source-family grouping where no reviewed listing or dig
 
 Before an E1 or E2 source can be designated AI-ready for a particular task, establish: (1) lawful retrieval, format and license; (2) provenance, facility/equipment IDs, time zone, unit and schema; (3) actual acquisition vs released step vs reporting cycle; (4) coverage, missingness, outliers, duplicates, measurement/calibration and timestamp alignment; (5) process regime and event/failure/maintenance annotations where needed; (6) independent validation with engineering constraints and leakage-aware evaluation. For other data modalities adapt the criteria to labels, spatial reference, specimen collection and protocol. The catalog does not claim these checks have been completed for all entries.
 
-See the [business coverage matrix](coverage-matrix.md) for task-specific requirements and explicit gaps.
+See the [business coverage matrix](coverage-matrix.md) for resource counts and engineering/evidence-grade distributions.

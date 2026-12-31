@@ -27,22 +27,12 @@ def grade_records(ds,groups):
   d.update(grade)
   d['business_area_ids']=';'.join(g['id'] for g in groups if any(d['id'] in s['dataset_ids'] for s in g['scenarios']))
  return ds
-def validate(ds,groups,targets):
+def validate(ds,groups):
  assert [g['id'] for g in groups]==['upstream','sorting','treatment','resources','management','assessment']
- lookup={d['id']:d for d in ds}; sc={s['id']:s for g in groups for s in g['scenarios']}
  for d,grade in zip(ds,grades(ds)):
   assert all(d[k]==v for k,v in grade.items()),d['id']
   assert d['business_area_ids']==';'.join(g['id'] for g in groups if any(d['id'] in s['dataset_ids'] for s in g['scenarios']))
- assert len({t['id'] for t in targets})==len(targets)
- for t in targets:
-  assert t['scenario_id'] in sc and t['priority'] in ['P0','P1']
-  assert t['status'] in ['gap','partial','metadata_match']
-  assert not set(t['direct_ids'])&set(t['proxy_ids'])
-  assert set(t['direct_ids']+t['proxy_ids'])<=set(lookup)
-  assert len(t['direct_ids']+t['proxy_ids'])==len(set(t['direct_ids']+t['proxy_ids']))
-  assert bool(t['direct_ids'])==(t['status']=='metadata_match')
-  assert set(t['direct_ids'])<=set(sc[t['scenario_id']]['dataset_ids'])
-def coverage(ds,groups,targets):
+def coverage(ds,groups):
  lookup={d['id']:d for d in ds}; rows=[]
  for g in groups:
   for s in g['scenarios']:
@@ -52,22 +42,19 @@ def coverage(ds,groups,targets):
    scenario_id=s['id'],scenario_en=s['en'],scenario_zh=s['zh'],scenario_tw=s['tw'],scenario_ja=s['ja'],
    resource_count=len(sub),**{k:n[k] for k in GRADE_LABELS},**{k:v[k] for k in VERIFICATION_LABELS},
    request_required=sum(d['access']=='request' for d in sub),
-   target_ids=[t['id'] for t in targets if t['scenario_id']==s['id']],dataset_ids=s['dataset_ids']))
+   dataset_ids=s['dataset_ids']))
  for r in rows:
   assert sum(r[k] for k in GRADE_LABELS)==sum(r[k] for k in VERIFICATION_LABELS)==r['resource_count']
  totals=[]
  for g in groups:
   ids=sorted({i for s in g['scenarios'] for i in s['dataset_ids']})
   totals.append(dict(area_id=g['id'],area_zh=g['zh'],scenario_count=len(g['scenarios']),distinct_resources=len(ids)))
- data=dict(version='v0.7.0',resource_count=len(ds),area_count=len(groups),scenario_count=len(rows),area_summary=totals,scenarios=rows,priority_targets=targets)
+ data=dict(version='v0.8.0',resource_count=len(ds),area_count=len(groups),scenario_count=len(rows),area_summary=totals,scenarios=rows)
  b=io.StringIO(newline='');w=csv.DictWriter(b,fieldnames=list(rows[0]),lineterminator='\n');w.writeheader()
- for r in rows:w.writerow({**r,'target_ids':';'.join(r['target_ids']),'dataset_ids':';'.join(r['dataset_ids'])})
- md=['# Business coverage matrix / 业务场景覆盖矩阵','','v0.7.0 · [JSON](../data/coverage-matrix.json) · [CSV](../data/coverage-matrix.csv) · [Quality grades](data-quality-tiers.md) · [Roadmap](dataset-roadmap.md)','','Each count is a distinct catalog source within that scenario, not sample count, completeness or fitness. Areas overlap; totals must not be added. Grades E describe data type; V describes verification evidence. Gap status is explicit for defined target requirements.','每行统计场景内不重复的资源，不代表原始数据样本数或场景已满足；不同场景和板块可共享同一资源。','',
+ for r in rows:w.writerow({**r,'dataset_ids':';'.join(r['dataset_ids'])})
+ md=['# Business coverage matrix / 业务场景覆盖矩阵','','[JSON](../data/coverage-matrix.json) · [CSV](../data/coverage-matrix.csv) · [Quality grades](data-quality-tiers.md) · [Roadmap](dataset-roadmap.md)','','Each count is a distinct catalog source within that scenario, not sample count, completeness or fitness. Areas overlap; totals must not be added. Grades E describe data type; V describes verification evidence.','每行统计场景内不重复的资源，不代表原始数据样本数或场景已满足；不同场景和板块可共享同一资源。','',
  '| Area / 板块 | Scenarios / 场景 | Distinct resources / 关联资源 |','| --- | ---: | ---: |']
  for r in totals:md.append(f"| {r['area_zh']} | {r['scenario_count']} | {r['distinct_resources']} |")
- md+=['','## P0/P1 target requirements / 优先缺口','','`metadata_match` = published metadata matches stated target, not independently validated bytes; `partial` = meaningful partial coverage; `gap` = exact target not verified.','','| Priority | Target / 目标 | Status | Direct / 直接匹配 | Proxies / 参考 | Limitation / 限制 |','| --- | --- | --- | --- | --- | --- |']
- def links(ids):return ' · '.join(f'[{i}](../README.md#dataset-{i})' for i in ids) or '—'
- for t in targets:md.append(f"| {t['priority']} | {t['target_zh']} | {t['status']} | {links(t['direct_ids'])} | {links(t['proxy_ids'])} | {t['limitation_zh']} |")
  for g in groups:
   md+=['',f"## {g['zh']} / {g['en']}",'','| Scenario / 场景 | Resources | E1 | E2 | E3 | E4 | E5 | EU | V1 | V2 | V3 | Request |','| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
   for r in rows:

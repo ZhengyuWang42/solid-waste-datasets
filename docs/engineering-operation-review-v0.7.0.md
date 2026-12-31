@@ -1,4 +1,4 @@
-# Priority engineering data review / v0.7.0 优先场景专项核查
+# Engineering data source verification / 工程数据来源核查
 
 Reviewed 2026-12-31. Scope: English/Chinese journal and data-repository discovery, national and regional open-data portals, operator/environmental monitoring reports, GitHub file objects, and existing 157-entry catalog comparison. Keywords included predictive maintenance (fault, vibration, work order, bearing, conveyor, sorting), dedicated food waste AD (SCADA, DCS, historian, second/minute sampling), landfill geotechnical safety (inclinometer, SAA, pore pressure, settlement, InSAR), MRF process purity and quality, transfer station weighbridge, recycling process, odor/H2S/VOC, manifests and facility operations. Research portals included publisher data availability, Zenodo, Mendeley Data, institutional repositories and government portals. This is a targeted web review, not an exhaustive discovery claim.
 
@@ -23,17 +23,4 @@ Reviewed 2026-12-31. Scope: English/Chinese journal and data-repository discover
 - The [AGPGA Git audit](../data/file-digest-audit-v0.7.0.json) pins a non-truncated recursive tree and compares all 8,651 blob objects under Dataset_* directories. No duplicate Git blob hash groups within this scope and no shared Git blob hash with the v0.5.0 observed Git file objects. 6,386 objects shorter than 250 bytes may be LFS pointers; different Git objects do **not** prove different underlying image contents. Pinned manifest SHA-256 is a digest of the sorted path/hash/size metadata, not file data. No independent payload SHA-256, no perceptual duplicate or row-level deduplication in this round. Do not count modalities and labels as independent samples.
 - The v0.5.0 independently checked subset and v0.6.0 publisher MD5 evidence remain valid historical evidence only. The NBS raw-file and post-login audit gap remains; no access restriction was circumvented.
 
-## Deferred candidates and scope / 暂缓纳入与缺口
-
-| Candidate / lead | Review decision |
-| --- | --- |
-| Full-scale Michigan AD study, [article DOI](https://doi.org/10.1016/j.biortech.2025.132940) | Promising longer co-digestion process study, but a retrievable original data deposit not established; do not claim dedicated food waste plant or second/minute DCS. |
-| Swedish full-scale AD microbiome/field studies | Sampling campaigns can be useful; no confirmed open synchronized second/minute plant historian. Existing seven Chinese plants and European plants remain discoverable. |
-| Sorting-line predictive maintenance / industrial asset logs | Candidate generic bearing, automotive and synthetic failure benchmarks lack solid-waste-specific engineering provenance. No new full-scale fault-labelled historian verified. |
-| Post-consumer PP multi-criteria decision data ([candidate](https://data.mendeley.com/datasets/p5mjkjfx42/1)) | Engineering-trial scale and original file accessibility not independently established; defer rather than assert continuous plant operations. |
-| Clyde transfer-station [annual report](https://www.anz.veolia.com/sites/g/files/dvc2011/files/document/2021/08/Clyde%20AEMR%202020-2021%20%20%281%29.pdf) | Monthly aggregate totals, SAP microdata not confirmed. Seattle dataset offers clearer daily data entry. |
-| China mainland hazardous-waste manifest transaction data | Official business systems and reporting standards establish fields/workflows, but no openly retrievable transaction-level data confirmed. Regulatory records from other jurisdictions are reference only. |
-| Raw geotechnical SAA, pore pressure, settlement and alarms | Maine report proves instrumentation and field spreadsheet evidence, not synchronized numerical sensor history. InSAR is complementary, not equivalent. |
-| Facility-level synchronized energy, costs, material flow and maintenance | Existing facility surveys and reports provide partial proxies only. |
-
-The [priority-gap matrix](coverage-matrix.md) explicitly separates direct metadata matches, partial proxies and unclosed targets. P0 strict targets remain unverified despite new useful sources; P1 transfer-station daily aggregates match the defined daily target at metadata level. No resource is made “high quality” merely by obtaining a DOI or being openly indexed.
+See [engineering operation data](engineering-data.md) for application-oriented source guidance.
