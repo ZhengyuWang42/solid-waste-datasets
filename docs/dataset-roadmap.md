@@ -31,7 +31,7 @@ flowchart TD
   I --> J[工程验证与AI应用反馈 / Application feedback]
 ```
 
-The six roadmap areas are now the canonical business architecture in [business_scenarios.json](../data/business_scenarios.json): 55 mapped scenarios and 167 distinct resources (v0.7.0). The [technical taxonomy](../data/categories.json) retains 12 mutually exclusive catalog categories. Cross-area recommendations do not create new resource entries. See [coverage matrix](coverage-matrix.md) for scenario counts and [quality grades](data-quality-tiers.md) for engineering type and verification evidence.
+The six roadmap areas are now the canonical business architecture in [business_scenarios.json](../data/business_scenarios.json): 55 mapped scenarios; current resource counts are available in the [coverage matrix](coverage-matrix.md). The [technical taxonomy](../data/categories.json) retains 12 mutually exclusive catalog categories. Cross-area recommendations do not create new resource entries. See [coverage matrix](coverage-matrix.md) for scenario counts and [data types and verification levels](data-types-and-verification.md) for engineering type and verification evidence.
 
 六大板块正式统一为业务架构，与技术分类分离。源头与环卫收运、智能分类与分选、处理与安全处置、资源化利用、环境监测与监管、低碳与综合运营是跨类别检索入口。
 
@@ -59,7 +59,7 @@ The six roadmap areas are now the canonical business architecture in [business_s
 | 环境监测与监管 | 非法倾倒遥感；固废现场核查；危废联单；新污染物；恶臭及场界；多介质溯源；风险预警 | 中国大陆逐笔联单、恶臭与工况/气象历史联动 |
 | 低碳与综合运营 | 物质流；生命周期评价；能耗与排放；设施产能；吨处理成本；运营绩效 | 同厂、同周期跨业务指标关联 |
 
-**建设实施流程 / Implementation:** 场景与需求定义 → 数据源及采集单元确认 → 数据标准化、清洗与关联 → 工程类型及核查证据标记 → 质量评价和版本去重 → 授权共享与AI应用反馈。按 [data-quality-tiers.md](data-quality-tiers.md) 区分工程类型 E 与核查证据 V；按 [coverage-matrix.md](coverage-matrix.md) 查询场景关联资源的类型及证据分布。新增入口包括分选设施输入输出质量、转运日收运量与车次、填埋场场界 H₂S、InSAR 形变与工程安全监测报告；不得将其误写成原始连续 DCS/SCADA。
+**建设实施流程 / Implementation:** 场景与需求定义 → 数据源及采集单元确认 → 数据标准化、清洗与关联 → 工程类型及核查证据标记 → 质量评价和版本去重 → 授权共享与AI应用反馈。按 [data-types-and-verification.md](data-types-and-verification.md) 区分工程类型 E 与核查证据 V；按 [coverage-matrix.md](coverage-matrix.md) 查询场景关联资源的类型及证据分布。新增入口包括分选设施输入输出质量、转运日收运量与车次、填埋场场界 H₂S、InSAR 形变与工程安全监测报告；不得将其误写成原始连续 DCS/SCADA。
 
 ## 3. Chinese public references / 国内参考文件
 
@@ -99,4 +99,4 @@ The six roadmap areas are now the canonical business architecture in [business_s
 
 - [Engineering operation data / 工程运行数据](engineering-data.md): equipment condition, AD plant monitoring, landfill geotechnical measurements and sorting material quality.
 - [Business coverage matrix](coverage-matrix.md) · [CSV](../data/coverage-matrix.csv) · [JSON](../data/coverage-matrix.json).
-- [Data quality grades](data-quality-tiers.md): engineering type, verification evidence and metadata documentation.
+- [Data Types & Verification Levels](data-types-and-verification.md): engineering type, verification evidence and metadata documentation.

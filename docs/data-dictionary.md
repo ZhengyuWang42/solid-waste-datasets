@@ -87,14 +87,15 @@ The canonical data file preserves separate `provenance` and `access` fields; `re
 [data/file-digest-audit-v0.6.0.json](../data/file-digest-audit-v0.6.0.json) records publisher MD5 by release URL and path, publisher-displayed size, repeated hash groups, preferred occurrence and source-family decisions. Independent SHA-256 is null for all new audited objects. Current-release file count includes published ZIP bundles but never multiplies catalog or measurement counts. Survey benchmark counts, event counts and engineered rows are identified explicitly in textual metadata, not interpreted as independently confirmed tabular rows. Earlier v0.5.0 digest manifest remains historical.
 
 
-## v0.7.0 business architecture and grading / 业务架构及质量分级
+## Business architecture, data types and verification levels / 业务架构、数据类型与核查等级
 
 | Field | Meaning |
 | --- | --- |
 | engineering_grade | E1/E2/E3/E4/E5/EU — engineering data type derived from data_kind, not a quality score |
 | verification_grade | V1/V2/V3 — evidence level derived from reviewed directory/digests and independent checked file subset |
+| engineering_type_label, verification_level_label | English display labels derived from the multilingual [level definitions JSON](../data/level-definitions.json) and [CSV](../data/level-definitions.csv). Existing code fields are preserved; both dimensions are independent. |
 | metadata_fields_known, metadata_fields_total | Integer count of documented fields in the ten-field metadata profile, not data quality or applicability |
 | business_area_ids | Semicolon-separated distinct IDs of all mapped areas, derived from business_scenarios.json; both JSON and CSV |
 | scenario_ids | CSV-only joined scenario IDs; canonical scenarios in business_scenarios.json |
 
-See [grading details](data-quality-tiers.md). Six stable business area IDs: upstream, sorting, treatment, resources, management, assessment. [Coverage matrix JSON](../data/coverage-matrix.json) includes area summaries and scenario rows with grade distributions; CSV is its flat scenario table. Each scenario count is distinct catalog IDs, not measurements or comprehensive coverage. Areas overlap. The [v0.7.0 Git object audit](../data/file-digest-audit-v0.7.0.json) pins tree, scope, object count, directory counts and canonical path/hash/size manifest digest; it does not assert underlying LFS payload verification.
+See [level definitions](data-types-and-verification.md). Six stable business area IDs: upstream, sorting, treatment, resources, management, assessment. [Coverage matrix JSON](../data/coverage-matrix.json) includes area summaries and scenario rows with data-type and verification-level distributions; CSV is its flat scenario table. Each scenario count is distinct catalog IDs, not measurements or comprehensive coverage. Areas overlap. The [v0.7.0 Git object audit](../data/file-digest-audit-v0.7.0.json) pins tree, scope, object count, directory counts and canonical path/hash/size manifest digest; it does not assert underlying LFS payload verification.

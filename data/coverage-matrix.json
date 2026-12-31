@@ -1,5 +1,5 @@
 {
-  "version": "v0.8.0",
+  "version": "v0.8.1",
   "resource_count": 170,
   "area_count": 6,
   "scenario_count": 55,
@@ -1782,5 +1782,6 @@
         "wales-materials-facilities"
       ]
     }
-  ]
+  ],
+  "level_definitions_path": "level-definitions.json"
 }

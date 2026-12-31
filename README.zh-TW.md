@@ -4,14 +4,15 @@
 
 **Language**: [English](README.md) | [简体中文](README.zh-CN.md) | **繁體中文** | [日本語](README.ja.md)
 
-[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [高品質資料集建設路徑](docs/dataset-roadmap.md) | [業務情境覆蓋矩陣](docs/coverage-matrix.md) | [資料品質分級](docs/data-quality-tiers.md) | [工程運轉資料](docs/engineering-data.md) | [貢獻指南](CONTRIBUTING.md) | [來源查核](docs/source-review.md)
+[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [高品質資料集建設路徑](docs/dataset-roadmap.md) | [業務情境覆蓋矩陣](docs/coverage-matrix.md) | [資料類型與查核等級](docs/data-types-and-verification.md) | [工程運轉資料](docs/engineering-data.md) | [貢獻指南](CONTRIBUTING.md) | [來源查核](docs/source-review.md)
 
 面向固體廢棄物科研、工程應用與人工智慧的公開資料資源索引，涵蓋環衛清運、智慧分選、處理處置、資源化利用及環境評估全流程。
 
-**v0.8.0 · 更新日期: 2026-12-31 · 170 項資料資源 · 12 個技術類別 · 55 個業務情境 · 6 大業務板塊.**
+**v0.8.1 · 更新日期: 2026-12-31 · 170 項資料資源 · 12 個技術類別 · 55 個業務情境 · 6 大業務板塊.**
 
 ## 分類目錄
 
+- [資料類型與查核等級](#data-types-verification)
 - [依任務快速選資料](#quick-start)
 - [固廢產生量、組成與清冊](#stats) (11)
 - [環衛清運、運輸與調度](#collection) (13)
@@ -36,17 +37,38 @@
 - **存取方式**: 公開資料入口 / 資料平臺 / 須申請.
 - **授權 / 格式**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). 受限檔案須向資料提供者申請。
 - **[採樣與工程中繼資料](docs/data-dictionary.md)**: JSON/CSV 區分原始採集、發布資料間隔及報告週期，提供採樣時間跨度、工程規模、變數／紀錄數量、資料集及論文 DOI、關聯發布系列等欄位；未知值留空。報表頻率不是感測器採樣頻率。
-- **[資料品質分級](docs/data-quality-tiers.md)**: E1 真實運轉時序；E2 現場實測或申報臺帳；E3 工程／中試；E4 實驗室；E5 混合／衍生／模型；EU 類型待查核。V3 部分檔案獨立雜湊；V2 發布方目錄或摘要；V1 中繼資料查核。工程類型不等於AI可用性，證據等級不等於開放授權。
 - [業務情境覆蓋矩陣](docs/coverage-matrix.md) · [CSV](data/coverage-matrix.csv) · [JSON](data/coverage-matrix.json)
+
+<a id="data-types-verification"></a>
+## 資料類型與查核等級
+
+E 表示資料產生方式，並非品質排序；V 表示來源查核證據的深度，並非資料準確性、完整性、開放性或 AI 訓練適用性的評價。每項資源分別對應一個 E 標籤及一個 V 標籤，兩組數量獨立統計。
+[資料類型與查核等級](docs/data-types-and-verification.md) · [等級字典 (CSV)](data/level-definitions.csv) · [等級字典 (JSON)](data/level-definitions.json)
+
+### E — 資料類型
+
+| 標籤 | 資料類型 / 查核等級 | 含義 | 資源數 |
+| --- | --- | --- | --- |
+| `E1` | 真實工程運轉時序 | 來自實際運轉的感測器或事件時序，包含處理或彙總發布的資料；不保證原始、連續、高頻或工業全規模。 | 18 |
+| `E2` | 現場實測與業務紀錄 | 現場採樣、監測、調查、運轉臺帳、監管或行政紀錄；報表週期不等於感測器採樣週期。 | 63 |
+| `E3` | 工程與中試試驗 | 工程示範、中試或受控現場、工業試驗；不等同於常態生產運轉。 | 18 |
+| `E4` | 實驗室實驗 | 實驗室及受控材料、工藝實驗；非工業生產運轉歷史。 | 21 |
+| `E5` | 彙編、衍生、混合或模擬資料 | 彙編、衍生、混合、模型或模擬資源；不得將混合資源整體視為實測資料。 | 48 |
+| `EU` | 資料類型待查核 | 現有證據不足以確認資料採集或產生方式。 | 2 |
+
+### V — 查核等級
+
+| 標籤 | 資料類型 / 查核等級 | 含義 | 資源數 |
+| --- | --- | --- | --- |
+| `V3` | 部分原始檔案獨立查核 | 已取得部分原始檔案並獨立查核、記錄 SHA-256；僅適用於已查核子集，不代表全量或資料品質已驗證。 | 2 |
+| `V2` | 發布方檔案目錄或雜湊摘要查核 | 已查核發布方檔案清單或檔案物件雜湊摘要；未獨立確認原始內容完整性或語意去重。 | 23 |
+| `V1` | 來源中繼資料查核 | 已查核發布方中繼資料、官方平臺或論文資料可用性聲明；原始檔案內容與下載成功情形尚未獨立查核。 | 145 |
 
 <a id="quick-start"></a>
 ## 依任務快速選資料
 
 涵蓋源頭與環衛清運、智慧分類與分選、處理與安全處置、資源化利用、環境監測與監管、低碳與綜合營運六大板塊。每項資源在技術分類中僅收錄一次，跨情境推薦不重複計數。
 [依任務快速選資料 (JSON)](data/business_scenarios.json)
-
-E1: 18 · E2: 63 · E3: 18 · E4: 21 · E5: 48 · EU: 2
-V3: 2 · V2: 23 · V1: 145
 
 ### 源頭與環衛清運
 

@@ -49,8 +49,21 @@ class QualityMatrixTests(unittest.TestCase):
         self.assertEqual(self.lookup['nir-mfco']['engineering_grade'],'E3')
         self.assertIsNone(self.lookup['nir-mfco']['acquisition_interval'])
         matrix=json.loads(qp.coverage(self.ds,self.groups)['data/coverage-matrix.json'])
-        self.assertEqual(set(matrix),{'version','resource_count','area_count','scenario_count','area_summary','scenarios'})
+        self.assertEqual(set(matrix),{'version','resource_count','area_count','scenario_count','area_summary','scenarios','level_definitions_path'})
         self.assertEqual(len(self.lookup),len(self.ds))
+
+    def test_multilingual_level_glossary_and_derived_labels(self):
+        qp.validate_levels()
+        glossary=list(csv.DictReader(io.StringIO(qp.glossary_csv())))
+        self.assertEqual(glossary,qp.LEVELS)
+        self.assertEqual(len(glossary),9)
+        for d in self.ds:
+            self.assertEqual(d['engineering_type_label'],qp.LEVEL_BY_CODE[d['engineering_grade']]['label_en'])
+            self.assertEqual(d['verification_level_label'],qp.LEVEL_BY_CODE[d['verification_grade']]['label_en'])
+        modified=copy.deepcopy(self.ds)
+        modified[0]['engineering_type_label']='incorrect'
+        with self.assertRaises(AssertionError):
+            qp.validate(modified,self.groups)
 
     def test_git_object_audit_scope(self):
         a=qp.load('file-digest-audit-v0.7.0.json')

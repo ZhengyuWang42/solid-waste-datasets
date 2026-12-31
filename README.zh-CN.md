@@ -4,14 +4,15 @@
 
 **Language**: [English](README.md) | **简体中文** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
-[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [高质量数据集建设路径](docs/dataset-roadmap.md) | [业务场景覆盖矩阵](docs/coverage-matrix.md) | [数据质量分级](docs/data-quality-tiers.md) | [工程运行数据](docs/engineering-data.md) | [贡献指南](CONTRIBUTING.md) | [来源核查](docs/source-review.md)
+[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [高质量数据集建设路径](docs/dataset-roadmap.md) | [业务场景覆盖矩阵](docs/coverage-matrix.md) | [数据类型与核查等级](docs/data-types-and-verification.md) | [工程运行数据](docs/engineering-data.md) | [贡献指南](CONTRIBUTING.md) | [来源核查](docs/source-review.md)
 
 面向固体废弃物科研、工程应用与人工智能的公开数据资源索引，覆盖环卫收运、智能分选、处理处置、资源化利用及环境评价全链条。
 
-**v0.8.0 · 更新日期: 2026-12-31 · 170 项数据资源 · 12 个技术类别 · 55 个业务场景 · 6 大业务板块.**
+**v0.8.1 · 更新日期: 2026-12-31 · 170 项数据资源 · 12 个技术类别 · 55 个业务场景 · 6 大业务板块.**
 
 ## 分类目录
 
+- [数据类型与核查等级](#data-types-verification)
 - [按任务快速选数据](#quick-start)
 - [固废产生量、组分与清单](#stats) (11)
 - [环卫收集、运输与调度](#collection) (13)
@@ -36,17 +37,38 @@
 - **访问方式**: 公开数据入口 / 数据平台 / 需申请.
 - **许可 / 格式**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). 受限文件须向数据提供方申请。
 - **[采样与工程元数据](docs/data-dictionary.md)**: JSON/CSV 区分原始采集、发布数据间隔及报告周期，提供采样时间跨度、工程规模、变量/记录数量、数据集及论文 DOI、关联发布系列等字段；未知值留空。报表频率不是传感器采样频率。
-- **[数据质量分级](docs/data-quality-tiers.md)**: E1 真实运行时序；E2 现场实测或申报台账；E3 工程/中试；E4 实验室；E5 混合/衍生/模型；EU 类型待核实。V3 部分文件独立哈希；V2 发布方目录或摘要；V1 元数据核查。工程类型不等于AI可用性，证据等级不等于开放许可。
 - [业务场景覆盖矩阵](docs/coverage-matrix.md) · [CSV](data/coverage-matrix.csv) · [JSON](data/coverage-matrix.json)
+
+<a id="data-types-verification"></a>
+## 数据类型与核查等级
+
+E 表示数据产生方式，并非质量排序；V 表示来源核查证据的深度，并非数据准确性、完整性、开放性或 AI 训练适用性的评价。每项资源分别对应一个 E 标签及一个 V 标签，两组数量独立统计。
+[数据类型与核查等级](docs/data-types-and-verification.md) · [等级字典 (CSV)](data/level-definitions.csv) · [等级字典 (JSON)](data/level-definitions.json)
+
+### E — 数据类型
+
+| 标签 | 数据类型 / 核查等级 | 含义 | 资源数 |
+| --- | --- | --- | --- |
+| `E1` | 真实工程运行时序 | 来自实际运行的传感器或事件时序，包含处理或聚合发布的数据；不保证原始、连续、高频或工业全规模。 | 18 |
+| `E2` | 现场实测与业务记录 | 现场采样、监测、调查、运行台账、监管或行政记录；报表周期不等于传感器采样周期。 | 63 |
+| `E3` | 工程与中试试验 | 工程示范、中试或受控现场、工业试验；不等同于常态生产运行。 | 18 |
+| `E4` | 实验室实验 | 实验室及受控材料、工艺实验；非工业生产运行历史。 | 21 |
+| `E5` | 汇编、衍生、混合或仿真数据 | 汇编、衍生、混合、模型或仿真资源；不得将混合资源整体视为实测数据。 | 48 |
+| `EU` | 数据类型待核实 | 现有证据不足以确认数据采集或产生方式。 | 2 |
+
+### V — 核查等级
+
+| 标签 | 数据类型 / 核查等级 | 含义 | 资源数 |
+| --- | --- | --- | --- |
+| `V3` | 部分原始文件独立核验 | 已获取部分原始文件并独立核验、记录 SHA-256；仅适用于已核验子集，不代表全量或数据质量已验证。 | 2 |
+| `V2` | 发布方文件目录或哈希摘要核查 | 已核查发布方文件清单或文件对象哈希摘要；未独立确认原始载荷完整性或语义去重。 | 23 |
+| `V1` | 来源元数据核查 | 已核查发布方元数据、官方平台或论文数据可用性声明；原始文件内容与下载成功情况尚未独立核验。 | 145 |
 
 <a id="quick-start"></a>
 ## 按任务快速选数据
 
 覆盖源头与环卫收运、智能分类与分选、处理与安全处置、资源化利用、环境监测与监管、低碳与综合运营六大板块。每项资源在技术分类中仅收录一次，跨场景推荐不重复计数。
 [按任务快速选数据 (JSON)](data/business_scenarios.json)
-
-E1: 18 · E2: 63 · E3: 18 · E4: 21 · E5: 48 · EU: 2
-V3: 2 · V2: 23 · V1: 145
 
 ### 源头与环卫收运
 

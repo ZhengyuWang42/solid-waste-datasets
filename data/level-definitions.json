@@ -1,0 +1,110 @@
+[
+  {
+    "dimension": "engineering_type",
+    "code": "E1",
+    "label_en": "Real operational time series",
+    "definition_en": "Actual operating sensor or event time series, including processed or aggregated releases; does not imply raw, continuous, high-frequency or full-scale data.",
+    "label_zh": "真实工程运行时序",
+    "definition_zh": "来自实际运行的传感器或事件时序，包含处理或聚合发布的数据；不保证原始、连续、高频或工业全规模。",
+    "label_tw": "真實工程運轉時序",
+    "definition_tw": "來自實際運轉的感測器或事件時序，包含處理或彙總發布的資料；不保證原始、連續、高頻或工業全規模。",
+    "label_ja": "実運転時系列",
+    "definition_ja": "実際の運転センサー・イベント時系列。処理・集計値を含み、未加工・連続・高頻度・実規模を保証しない。"
+  },
+  {
+    "dimension": "engineering_type",
+    "code": "E2",
+    "label_en": "Field measurements and business records",
+    "definition_en": "Field sampling, measurements, surveys, operating ledgers, regulatory or administrative reports; reporting intervals are not sensor sampling intervals.",
+    "label_zh": "现场实测与业务记录",
+    "definition_zh": "现场采样、监测、调查、运行台账、监管或行政记录；报表周期不等于传感器采样周期。",
+    "label_tw": "現場實測與業務紀錄",
+    "definition_tw": "現場採樣、監測、調查、運轉臺帳、監管或行政紀錄；報表週期不等於感測器採樣週期。",
+    "label_ja": "現地観測・業務記録",
+    "definition_ja": "現地採取・観測・調査、運転台帳、行政・規制報告。報告周期はセンサー計測間隔とは異なる。"
+  },
+  {
+    "dimension": "engineering_type",
+    "code": "E3",
+    "label_en": "Engineering and pilot trials",
+    "definition_en": "Engineering demonstrations, pilot studies or controlled field/industrial trials; not necessarily routine production.",
+    "label_zh": "工程与中试试验",
+    "definition_zh": "工程示范、中试或受控现场、工业试验；不等同于常态生产运行。",
+    "label_tw": "工程與中試試驗",
+    "definition_tw": "工程示範、中試或受控現場、工業試驗；不等同於常態生產運轉。",
+    "label_ja": "実証・パイロット試験",
+    "definition_ja": "実証・パイロット・管理された現地または産業試験。通常の生産運転とは限らない。"
+  },
+  {
+    "dimension": "engineering_type",
+    "code": "E4",
+    "label_en": "Laboratory experiments",
+    "definition_en": "Laboratory and controlled material/process experiments; not an industrial operating history.",
+    "label_zh": "实验室实验",
+    "definition_zh": "实验室及受控材料、工艺实验；非工业生产运行历史。",
+    "label_tw": "實驗室實驗",
+    "definition_tw": "實驗室及受控材料、工藝實驗；非工業生產運轉歷史。",
+    "label_ja": "室内実験",
+    "definition_ja": "室内の材料・プロセス実験。産業設備の運転履歴ではない。"
+  },
+  {
+    "dimension": "engineering_type",
+    "code": "E5",
+    "label_en": "Compiled, derived, mixed or simulated data",
+    "definition_en": "Compiled, derived, mixed, modeled or simulated resources; mixed records must not be treated as entirely measured.",
+    "label_zh": "汇编、衍生、混合或仿真数据",
+    "definition_zh": "汇编、衍生、混合、模型或仿真资源；不得将混合资源整体视为实测数据。",
+    "label_tw": "彙編、衍生、混合或模擬資料",
+    "definition_tw": "彙編、衍生、混合、模型或模擬資源；不得將混合資源整體視為實測資料。",
+    "label_ja": "集約・派生・混合・シミュレーションデータ",
+    "definition_ja": "集約・派生・混合・モデル・シミュレーション資源。混合資料全体を実測とはみなさない。"
+  },
+  {
+    "dimension": "engineering_type",
+    "code": "EU",
+    "label_en": "Unconfirmed data type",
+    "definition_en": "Acquisition or generation type not established from available evidence.",
+    "label_zh": "数据类型待核实",
+    "definition_zh": "现有证据不足以确认数据采集或产生方式。",
+    "label_tw": "資料類型待查核",
+    "definition_tw": "現有證據不足以確認資料採集或產生方式。",
+    "label_ja": "データ種別未確認",
+    "definition_ja": "利用可能な根拠から取得・生成方法を確認できていない。"
+  },
+  {
+    "dimension": "verification_level",
+    "code": "V3",
+    "label_en": "Independent verification of selected file bytes",
+    "definition_en": "Selected retrieved file bytes independently checked and SHA-256 recorded; applies to the checked subset only, not the complete collection or its quality.",
+    "label_zh": "部分原始文件独立核验",
+    "definition_zh": "已获取部分原始文件并独立核验、记录 SHA-256；仅适用于已核验子集，不代表全量或数据质量已验证。",
+    "label_tw": "部分原始檔案獨立查核",
+    "definition_tw": "已取得部分原始檔案並獨立查核、記錄 SHA-256；僅適用於已查核子集，不代表全量或資料品質已驗證。",
+    "label_ja": "一部ファイルの独立検証",
+    "definition_ja": "取得した一部ファイルを独立に検証し SHA-256 を記録。検証済み部分のみを対象とし、全体や品質を保証しない。"
+  },
+  {
+    "dimension": "verification_level",
+    "code": "V2",
+    "label_en": "Publisher file listing or digest reviewed",
+    "definition_en": "Publisher file listing or file-object digest reviewed; raw payload integrity or semantic duplicates have not been independently established.",
+    "label_zh": "发布方文件目录或哈希摘要核查",
+    "definition_zh": "已核查发布方文件清单或文件对象哈希摘要；未独立确认原始载荷完整性或语义去重。",
+    "label_tw": "發布方檔案目錄或雜湊摘要查核",
+    "definition_tw": "已查核發布方檔案清單或檔案物件雜湊摘要；未獨立確認原始內容完整性或語意去重。",
+    "label_ja": "公開元ファイル一覧・ダイジェスト確認",
+    "definition_ja": "公開元のファイル一覧又はオブジェクトのダイジェストを確認。実データの完全性・意味的重複は独立検証していない。"
+  },
+  {
+    "dimension": "verification_level",
+    "code": "V1",
+    "label_en": "Source metadata reviewed",
+    "definition_en": "Publisher metadata, official portal or publication data-availability statement reviewed; actual file contents and successful retrieval remain unverified.",
+    "label_zh": "来源元数据核查",
+    "definition_zh": "已核查发布方元数据、官方平台或论文数据可用性声明；原始文件内容与下载成功情况尚未独立核验。",
+    "label_tw": "來源中繼資料查核",
+    "definition_tw": "已查核發布方中繼資料、官方平臺或論文資料可用性聲明；原始檔案內容與下載成功情形尚未獨立查核。",
+    "label_ja": "出典メタデータ確認",
+    "definition_ja": "公開元メタデータ、公式ポータル又は論文のデータ利用可能性記載を確認。実ファイル内容・取得成功は独立検証していない。"
+  }
+]

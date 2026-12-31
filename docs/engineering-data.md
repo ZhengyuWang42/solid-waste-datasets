@@ -1,6 +1,6 @@
 # Engineering operation data / 工程运行数据
 
-This guide connects operational telemetry, field monitoring and engineering trials to practical solid-waste research tasks. See the [data catalog](../data/datasets.json), [business coverage matrix](coverage-matrix.md) and [data quality grades](data-quality-tiers.md) for source types, access and evidence levels.
+This guide connects operational telemetry, field monitoring and engineering trials to practical solid-waste research tasks. See the [data catalog](../data/datasets.json), [business coverage matrix](coverage-matrix.md) and [data types and verification levels](data-types-and-verification.md) for source types, access and evidence levels.
 
 本页按工程应用组织数据资源，区分现场运行时序、长期现场观测、工程试验与运行报表。链接指向原始发布方或论文补充材料；元数据和许可见目录条目。
 

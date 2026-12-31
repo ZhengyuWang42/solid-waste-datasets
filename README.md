@@ -4,14 +4,15 @@
 
 **Language**: **English** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
-[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [Dataset construction roadmap](docs/dataset-roadmap.md) | [Business coverage matrix](docs/coverage-matrix.md) | [Data quality grades](docs/data-quality-tiers.md) | [Engineering operation data](docs/engineering-data.md) | [Contributing](CONTRIBUTING.md) | [Source review](docs/source-review.md)
+[CSV](data/datasets.csv) | [JSON](data/datasets.json) | [Dataset construction roadmap](docs/dataset-roadmap.md) | [Business coverage matrix](docs/coverage-matrix.md) | [Data Types & Verification Levels](docs/data-types-and-verification.md) | [Engineering operation data](docs/engineering-data.md) | [Contributing](CONTRIBUTING.md) | [Source review](docs/source-review.md)
 
 A curated index of research datasets and public data resources for solid waste management, resource recovery and AI, from collection and sorting to treatment, recycling and environmental assessment.
 
-**v0.8.0 · Updated: 2026-12-31 · 170 resources · 12 technical categories · 55 business scenarios · 6 business areas.**
+**v0.8.1 · Updated: 2026-12-31 · 170 resources · 12 technical categories · 55 business scenarios · 6 business areas.**
 
 ## Contents
 
+- [Data Types & Verification Levels](#data-types-verification)
 - [Find data by task](#quick-start)
 - [Waste generation, composition & inventories](#stats) (11)
 - [Collection, transport & sanitation](#collection) (13)
@@ -36,17 +37,38 @@ A curated index of research datasets and public data resources for solid waste m
 - **Access**: Public data entry / Data portal / Request required.
 - **License / Format**: [CSV](data/datasets.csv) / [JSON](data/datasets.json). Restricted files require permission from the provider.
 - **[Sampling and engineering metadata](docs/data-dictionary.md)**: The machine-readable catalog distinguishes original acquisition, released interval and reporting frequency, observation period, facility scale, variables/records, dataset and paper DOI, and related release families. Missing metadata stays null (blank in CSV); a reporting interval is not a sensor interval.
-- **[Data quality grades](docs/data-quality-tiers.md)**: E1 real operational telemetry; E2 field measurements or reported records; E3 engineering/pilot trials; E4 laboratory; E5 mixed/derived/model; EU unconfirmed. V3 selected independently hashed bytes; V2 publisher file directory/digest; V1 metadata only. Engineering grade ≠ AI readiness; verification grade ≠ license.
 - [Business coverage matrix](docs/coverage-matrix.md) · [CSV](data/coverage-matrix.csv) · [JSON](data/coverage-matrix.json)
+
+<a id="data-types-verification"></a>
+## Data Types & Verification Levels
+
+E identifies how data were generated, not a quality ranking. V describes source-verification evidence, not data accuracy, completeness, openness or suitability for AI. Each resource has one E and one V label; counts are separate.
+[Data Types & Verification Levels](docs/data-types-and-verification.md) · [Level definitions (CSV)](data/level-definitions.csv) · [Level definitions (JSON)](data/level-definitions.json)
+
+### E — Data types
+
+| Label | Type or verification level | Meaning | Resources |
+| --- | --- | --- | --- |
+| `E1` | Real operational time series | Actual operating sensor or event time series, including processed or aggregated releases; does not imply raw, continuous, high-frequency or full-scale data. | 18 |
+| `E2` | Field measurements and business records | Field sampling, measurements, surveys, operating ledgers, regulatory or administrative reports; reporting intervals are not sensor sampling intervals. | 63 |
+| `E3` | Engineering and pilot trials | Engineering demonstrations, pilot studies or controlled field/industrial trials; not necessarily routine production. | 18 |
+| `E4` | Laboratory experiments | Laboratory and controlled material/process experiments; not an industrial operating history. | 21 |
+| `E5` | Compiled, derived, mixed or simulated data | Compiled, derived, mixed, modeled or simulated resources; mixed records must not be treated as entirely measured. | 48 |
+| `EU` | Unconfirmed data type | Acquisition or generation type not established from available evidence. | 2 |
+
+### V — Verification levels
+
+| Label | Type or verification level | Meaning | Resources |
+| --- | --- | --- | --- |
+| `V3` | Independent verification of selected file bytes | Selected retrieved file bytes independently checked and SHA-256 recorded; applies to the checked subset only, not the complete collection or its quality. | 2 |
+| `V2` | Publisher file listing or digest reviewed | Publisher file listing or file-object digest reviewed; raw payload integrity or semantic duplicates have not been independently established. | 23 |
+| `V1` | Source metadata reviewed | Publisher metadata, official portal or publication data-availability statement reviewed; actual file contents and successful retrieval remain unverified. | 145 |
 
 <a id="quick-start"></a>
 ## Find data by task
 
 Six business areas, one technical source index. Cross-scenario recommendations do not increase the total.
 [Find data by task (JSON)](data/business_scenarios.json)
-
-E1: 18 · E2: 63 · E3: 18 · E4: 21 · E5: 48 · EU: 2
-V3: 2 · V2: 23 · V1: 145
 
 ### Source & sanitation collection
 

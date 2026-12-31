@@ -1,9 +1,9 @@
 # Business coverage matrix / 业务场景覆盖矩阵
 
-[JSON](../data/coverage-matrix.json) · [CSV](../data/coverage-matrix.csv) · [Quality grades](data-quality-tiers.md) · [Roadmap](dataset-roadmap.md)
+[JSON](../data/coverage-matrix.json) · [CSV](../data/coverage-matrix.csv) · [Data types and verification levels](data-types-and-verification.md) · [Level definitions CSV](../data/level-definitions.csv) · [Roadmap](dataset-roadmap.md)
 
-Each count is a distinct catalog source within that scenario, not sample count, completeness or fitness. Areas overlap; totals must not be added. Grades E describe data type; V describes verification evidence.
-每行统计场景内不重复的资源，不代表原始数据样本数或场景已满足；不同场景和板块可共享同一资源。
+Each count is a distinct catalog source within that scenario, not sample count, completeness or fitness. Areas overlap; totals must not be added. E describes the data generation type (not quality rank); V describes the depth of verification evidence (not data quality or access).
+每行统计场景内不重复的资源，不代表原始数据样本数或场景已满足；不同场景和板块可共享同一资源。E表示数据类型，V表示核查证据程度，两者均不代表质量评分。
 
 | Area / 板块 | Scenarios / 场景 | Distinct resources / 关联资源 |
 | --- | ---: | ---: |

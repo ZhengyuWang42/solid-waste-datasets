@@ -39,7 +39,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;assessment"
+    "business_area_ids": "upstream;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -81,7 +83,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -123,7 +127,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -165,7 +171,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -207,7 +215,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -249,7 +259,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;treatment"
+    "business_area_ids": "upstream;treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -291,7 +303,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -333,7 +347,9 @@
     "verification_grade": "V3",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;treatment"
+    "business_area_ids": "upstream;treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Independent verification of selected file bytes"
   },
   {
     "category": "collection",
@@ -375,7 +391,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -417,7 +435,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;treatment"
+    "business_area_ids": "sorting;treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -459,7 +479,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -501,7 +523,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -543,7 +567,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -585,7 +611,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -627,7 +655,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -669,7 +699,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Unconfirmed data type",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -711,7 +743,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -753,7 +787,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -795,7 +831,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -837,7 +875,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -879,7 +919,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -921,7 +963,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -963,7 +1007,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1005,7 +1051,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1047,7 +1095,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1089,7 +1139,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1131,7 +1183,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1173,7 +1227,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1215,7 +1271,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1257,7 +1315,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1299,7 +1359,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1341,7 +1403,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1383,7 +1447,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1425,7 +1491,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1467,7 +1535,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1509,7 +1579,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1551,7 +1623,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1593,7 +1667,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1635,7 +1711,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1677,7 +1755,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1719,7 +1799,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1761,7 +1843,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "wte",
@@ -1803,7 +1887,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1845,7 +1931,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -1887,7 +1975,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -1929,7 +2019,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -1971,7 +2063,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2013,7 +2107,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2055,7 +2151,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2097,7 +2195,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2139,7 +2239,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2181,7 +2283,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -2223,7 +2327,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2265,7 +2371,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2307,7 +2415,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2349,7 +2459,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2391,7 +2503,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2433,7 +2547,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2475,7 +2591,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -2517,7 +2635,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -2559,7 +2679,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;resources"
+    "business_area_ids": "sorting;resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -2601,7 +2723,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -2643,7 +2767,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -2685,7 +2811,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -2727,7 +2855,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -2769,7 +2899,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -2811,7 +2943,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -2853,7 +2987,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -2895,7 +3031,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -2937,7 +3075,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -2979,7 +3119,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -3021,7 +3163,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -3063,7 +3207,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -3105,7 +3251,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -3147,7 +3295,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -3189,7 +3339,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -3231,7 +3383,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -3273,7 +3427,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3315,7 +3471,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3357,7 +3515,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3399,7 +3559,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources;assessment"
+    "business_area_ids": "resources;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3441,7 +3603,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3483,7 +3647,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -3525,7 +3691,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Unconfirmed data type",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -3567,7 +3735,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -3609,7 +3779,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -3651,7 +3823,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -3693,7 +3867,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -3735,7 +3911,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -3777,7 +3955,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3819,7 +3999,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "lca",
@@ -3861,7 +4043,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "assessment"
+    "business_area_ids": "assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -3903,7 +4087,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -3945,7 +4131,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -3987,7 +4175,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -4029,7 +4219,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 7,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -4071,7 +4263,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -4113,7 +4307,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -4155,7 +4351,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -4197,7 +4395,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -4239,7 +4439,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -4281,7 +4483,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -4323,7 +4527,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -4365,7 +4571,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -4407,7 +4615,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;assessment"
+    "business_area_ids": "upstream;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4449,7 +4659,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4491,7 +4703,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources;management"
+    "business_area_ids": "resources;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4533,7 +4747,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4575,7 +4791,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4617,7 +4835,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4659,7 +4879,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -4701,7 +4923,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;management"
+    "business_area_ids": "upstream;management",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -4743,7 +4967,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;assessment"
+    "business_area_ids": "upstream;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -4785,7 +5011,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -4827,7 +5055,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources;management"
+    "business_area_ids": "resources;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -4869,7 +5099,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management;assessment"
+    "business_area_ids": "treatment;management;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -4911,7 +5143,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;sorting"
+    "business_area_ids": "upstream;sorting",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -4953,7 +5187,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -4995,7 +5231,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;treatment"
+    "business_area_ids": "sorting;treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -5037,7 +5275,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "residue",
@@ -5079,7 +5319,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;treatment;resources"
+    "business_area_ids": "upstream;treatment;resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "wte",
@@ -5121,7 +5363,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;assessment"
+    "business_area_ids": "treatment;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -5163,7 +5407,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -5205,7 +5451,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management;assessment"
+    "business_area_ids": "treatment;management;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -5247,7 +5495,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -5289,7 +5539,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -5331,7 +5583,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "resources"
+    "business_area_ids": "resources",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -5373,7 +5627,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;management"
+    "business_area_ids": "treatment;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -5415,7 +5671,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -5457,7 +5715,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;resources"
+    "business_area_ids": "treatment;resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -5499,7 +5759,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -5541,7 +5803,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 0,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -5583,7 +5847,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -5625,7 +5891,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;assessment"
+    "business_area_ids": "upstream;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -5667,7 +5935,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;management"
+    "business_area_ids": "upstream;management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -5709,7 +5979,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 1,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "stats",
@@ -5751,7 +6023,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;treatment;assessment"
+    "business_area_ids": "upstream;treatment;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "construction",
@@ -5793,7 +6067,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment;resources"
+    "business_area_ids": "treatment;resources",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -5835,7 +6111,9 @@
     "verification_grade": "V3",
     "metadata_fields_known": 8,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Independent verification of selected file bytes"
   },
   {
     "category": "organic",
@@ -5877,7 +6155,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -5919,7 +6199,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -5961,7 +6243,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -6003,7 +6287,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;treatment"
+    "business_area_ids": "upstream;treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6045,7 +6331,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "landfill",
@@ -6087,7 +6375,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 7,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -6129,7 +6419,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "collection",
@@ -6171,7 +6463,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream"
+    "business_area_ids": "upstream",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6213,7 +6507,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6255,7 +6551,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6297,7 +6595,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6339,7 +6639,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6381,7 +6683,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6423,7 +6727,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -6465,7 +6771,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -6507,7 +6815,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -6549,7 +6859,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "organic",
@@ -6591,7 +6903,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "collection",
@@ -6633,7 +6947,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "upstream;assessment"
+    "business_area_ids": "upstream;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -6675,7 +6991,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "environment",
@@ -6717,7 +7035,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -6759,7 +7079,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "landfill",
@@ -6801,7 +7123,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 6,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "sorting",
@@ -6843,7 +7167,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting"
+    "business_area_ids": "sorting",
+    "engineering_type_label": "Laboratory experiments",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "sorting",
@@ -6885,7 +7211,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;assessment"
+    "business_area_ids": "sorting;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "sorting",
@@ -6927,7 +7255,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;assessment"
+    "business_area_ids": "sorting;assessment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "recycling",
@@ -6969,7 +7299,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 3,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;resources;assessment"
+    "business_area_ids": "sorting;resources;assessment",
+    "engineering_type_label": "Compiled, derived, mixed or simulated data",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "hazard",
@@ -7011,7 +7343,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 2,
     "metadata_fields_total": 10,
-    "business_area_ids": "management"
+    "business_area_ids": "management",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "organic",
@@ -7053,7 +7387,9 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Real operational time series",
+    "verification_level_label": "Source metadata reviewed"
   },
   {
     "category": "landfill",
@@ -7095,7 +7431,9 @@
     "verification_grade": "V2",
     "metadata_fields_known": 5,
     "metadata_fields_total": 10,
-    "business_area_ids": "treatment"
+    "business_area_ids": "treatment",
+    "engineering_type_label": "Field measurements and business records",
+    "verification_level_label": "Publisher file listing or digest reviewed"
   },
   {
     "category": "sorting",
@@ -7137,6 +7475,8 @@
     "verification_grade": "V1",
     "metadata_fields_known": 4,
     "metadata_fields_total": 10,
-    "business_area_ids": "sorting;resources"
+    "business_area_ids": "sorting;resources",
+    "engineering_type_label": "Engineering and pilot trials",
+    "verification_level_label": "Source metadata reviewed"
   }
 ]

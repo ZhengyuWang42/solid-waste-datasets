@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.8.1 — 2026-12-31
+
+- Renamed the public data-quality terminology to **Data Types & Verification Levels / 数据类型与核查等级** in all four languages, clarifying that E is a categorical source type and V reflects verification evidence only. Neither measures dataset quality, completeness or AI readiness.
+- Added a multilingual [level glossary](data/level-definitions.json) and [CSV](data/level-definitions.csv), with definitions and resource counts presented directly in the four READMEs. Added derived English display labels to dataset CSV/JSON, preserving existing E/V fields, codes, assignments, and access and license fields.
+- Updated the coverage matrix, data dictionary, engineering guide, roadmap, source review and contributor instructions. Kept the old guide URL as a compatibility link; added deterministic glossary and data-label validation. No new datasets or source re-verification in this documentation and metadata patch.
+
 ## v0.8.0 — 2026-12-31
 
 - Expanded engineering-data discovery from 167 to 170 resources: Synergy Biogas operational aggregates, Ste. Sophie landfill long-term temperature/settlement field research, and NIR-MFCO controlled conveyor composition trials. Distinguished operating data, field observations and engineering experiments.

@@ -25,7 +25,7 @@ The catalog indexes distinct resources, not mirrored files. Source checks use pr
 - See [v0.6.0 focused engineering review](engineering-operation-review-v0.6.0.md) and [publisher MD5 evidence](../data/file-digest-audit-v0.6.0.json): two equal-digest groups; no independent bytes or complete record-level deduplication.
 - See [v0.5.0 engineering data and digest review](engineering-operation-review-v0.5.0.md) and [file-digest evidence](../data/file-digest-audit-v0.5.0.json).
 - See [v0.4.0 source-family review and file deduplication](deduplication-v0.4.0.md). New groups are catalog-level conservative merges; files not retrieved, no raw hashes asserted.
-- See [Engineering source verification](engineering-operation-review-v0.7.0.md), [coverage matrix](coverage-matrix.md) and [data quality grades](data-quality-tiers.md). AGPGA Git object identities are not independent underlying LFS hashes.
+- See [Engineering source verification](engineering-operation-review-v0.7.0.md), [coverage matrix](coverage-matrix.md) and [data types and verification levels](data-types-and-verification.md). AGPGA Git object identities are not independent underlying LFS hashes.
 - See [engineering operation data](engineering-data.md) and [dataset roadmap](dataset-roadmap.md).
 
 | ID / source | Origin | Type | Access | License | Related source |
